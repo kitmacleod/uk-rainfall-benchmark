@@ -1,0 +1,72 @@
+---
+title: Results
+description: Where four rainfall products for Great Britain agree, and where they do not
+format:
+  html:
+    page-layout: full
+---
+
+Four rainfall products were compared with each other for 671 catchments, from October 2006 to September 2016. All share rain gauges, so this shows **where they disagree, not which one is right** ([methods](methods.qmd)).
+
+## Main findings
+
+1. **For daily rain, CEH-GEAR and HadUK-Grid are nearly the same.** HadUK-Grid has 1.4% more rain in the median catchment. The gap is over 5% in about one catchment in eight, most often in East Scotland.
+2. **GRaD-GB, which blends radar with gauges, has 11% more rain than CEH-GEAR.** The gap is over 10% in more than half of catchments, and runs from 25% less to 69% more.
+3. **Most of that extra falls on light days.** Days under 5 mm hold 24% of the rain but 78% of the extra. On days of 20 mm or more the two agree to about 1%. On patchy days, when under half of a region's catchments are wet, GRaD-GB has about half as much rain again.
+4. **The gap is larger in spring and summer** (about 14%) than in autumn and winter (about 8%).
+5. **Hour by hour, GRaD-GB has 23% more wet hours than CEH-GEAR1hr, with 13% less rain in each.** Its heaviest hours are about 5% lighter, but 15% heavier on patchy days.
+6. **Scale matters most for hourly data.** Hourly correlation is 0.97 for catchments over 1,000 km², and 0.89 for those under 50 km².
+
+Finding 3 has two possible causes, and this comparison cannot separate them. Gauges can miss a local shower that radar sees. Radar also tends to read light rain too high ([Qiu 2026](https://doi.org/10.1016/j.jhydrol.2025.134755)). Gauges that neither product used are needed to settle it.
+
+## Explore
+
+```{=html}
+<div id="explorer" data-base=""><noscript>The interactive map needs JavaScript. The tables on this page give the main numbers.</noscript></div>
+<script src="assets/vendor/d3.min.js"></script>
+<script src="assets/vendor/plot.umd.min.js"></script>
+<script src="assets/explorer.js"></script>
+```
+
+Each dot is a river gauge, and stands for the catchment above it. In the charts, the dot is the median catchment and the bar covers the middle 80%. Patchy, mixed and widespread rain are defined in the [methods](methods.qmd#groups).
+
+## Tables
+
+In the tables split by season and type of rain, brackets hold the middle 80% of catchments.
+
+### Daily rain, all year
+
+{{< include results/tables/overall.md >}}
+
+### Where GRaD-GB's extra rain falls
+
+{{< include results/tables/day-size.md >}}
+
+The size of a day is the average of the two products. The result for patchy days holds whichever product is used to decide which days are patchy: GRaD-GB has 51% to 57% more rain on them.
+
+### HadUK-Grid against CEH-GEAR, daily
+
+{{< include results/tables/daily-haduk.md >}}
+
+### GRaD-GB against CEH-GEAR, daily
+
+{{< include results/tables/daily-grad.md >}}
+
+### GRaD-GB against CEH-GEAR1hr, hourly
+
+{{< include results/tables/hourly.md >}}
+
+## What to do with this now
+
+- **For daily work with gauge products,** the choice between CEH-GEAR and HadUK-Grid rarely matters for totals. Check it in East Scotland and other uplands.
+- **For hourly work, or with GRaD-GB,** run your analysis with both products. If the answer changes, say so.
+- **Do not swap one for the other in a fitted model** without fitting it again, because 11% more rain is a large change.
+
+These are cautions, not verdicts. Verdicts need independent gauges, which come next.
+
+## Download
+
+- [Scores for every catchment](results/agreement-by-catchment.csv)
+- [Summary by group](results/agreement-summary.csv)
+- [Where the extra rain falls](results/extra-rain.csv)
+- [Catchments and their groups](results/catchments.csv)

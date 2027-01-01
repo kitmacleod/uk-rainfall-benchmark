@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - results.qmd
+    - methods.qmd
+    - datasets.qmd
+    - changelog.qmd
+    - docs/adr/*.md
+  resources:
+    - results/*.csv
+    - assets/*.json
+    - assets/*.js
+    - assets/vendor/*
+
+website:
+  title: "Which rainfall data, for which question?"
+  description: "An open comparison of rainfall datasets for Great Britain"
+  site-url: https://kitmacleod.github.io/uk-rainfall-benchmark/
+  repo-url: https://github.com/kitmacleod/uk-rainfall-benchmark
+  page-navigation: false
+  search: true
+  navbar:
+    left:
+      - text: Results
+        href: results.qmd
+      - text: Datasets
+        href: datasets.qmd
+      - text: Methods
+        href: methods.qmd
+      - text: Decisions
+        href: docs/adr/index.md
+      - text: Changelog
+        href: changelog.qmd
+  page-footer:
+    left: "Code under the MIT licence. Data keep their own licences."
+    right: "[Code on GitHub](https://github.com/kitmacleod/uk-rainfall-benchmark)"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: assets/explorer.css
+    toc: true
+lang: en-GB

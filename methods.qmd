@@ -1,0 +1,65 @@
+---
+title: Methods
+description: How the comparison is done, and what it can and cannot show
+---
+
+## What this can show
+
+Version 0.1.0 compares products with each other. It shows **where and when they disagree**, and by how much. It cannot show which one is right. All four share rain gauges, so two can agree and both be wrong ([record 0003](docs/adr/0003-no-dataset-is-the-truth.md)).
+
+This is an exploratory run. It leads to no recommendation, so no threshold for a verdict was set beforehand ([record 0007](docs/adr/0007-rules-before-results.md)).
+
+## Data
+
+- **Catchments:** all 671 in [CAMELS-GB v2](https://doi.org/10.5194/essd-18-4345-2026). Many lie inside one another, so they are not 671 separate pieces of evidence. Northern Ireland is not covered.
+- **Period:** October 2006 to September 2016. Later years stay locked for a final check ([record 0005](docs/adr/0005-periods.md)).
+- **Days used:** only days on which every product has all its hours. GRaD-GB has gaps, so its missing days are dropped for all products.
+
+## Time labels
+
+An error of one hour or one day in the labels would look like a bad product, so they were tested first.
+
+- British rain days run from 09:00 to 09:00 UTC. The hourly CEH-GEAR1hr adds up to the daily CEH-GEAR only when the day's first hour is the one labelled 10:00. So **hours in CAMELS-GB v2 are labelled by their end**.
+- GRaD-GB and CEH-GEAR1hr agree best with no shift, so they are in step with each other.
+- HadUK-Grid and CEH-GEAR also agree best with no shift.
+
+{{< include results/tables/time-labels.md >}}
+
+The first check is the average size of the difference, so lower is better. For the others, higher is better. Each value is the median over catchments.
+
+## Measures
+
+| Measure | Meaning |
+| --- | --- |
+| Difference in total rain | How much more or less rain the first product has over all shared days |
+| Rain that does not match | The sum of the differences, day by day or hour by hour, as a share of the rain in both. 0% means identical, and 100% means they never rain together |
+| Correlation | Whether the two rise and fall together. 1 is perfect |
+| Wet hours | Hours with at least 0.1 mm averaged over the catchment |
+| Rain per wet hour | Average rain in those hours |
+| Heaviest hours | Average of the heaviest 0.1% of hours, about nine a year |
+
+Correlation rewards getting the large falls in the right place, and ignores a steady bias. That is why it is shown with the other two.
+
+## Groups
+
+Results are split by season, region, catchment area, average height and type of rain ([record 0010](docs/adr/0010-rate-by-conditions.md)).
+
+**Regions** are nine groups of neighbouring hydrometric areas, the river areas used to number British gauges.
+
+**Type of rain** is a stand-in for now. For each region and day, the share of catchments with at least 1 mm is worked out from the average of the three daily products:
+
+- **Widespread:** at least 80% are wet.
+- **Mixed:** 50% to 80%.
+- **Patchy:** some, but under 50%.
+
+{{< include results/tables/rain-type-days.md >}}
+
+The table shows the share of days of each kind. Patchy days are not the same as convective ones. The edge of a front also gives patchy rain, and a day of many showers can wet a whole region. ERA5 separates convective rain from the rest, and will replace this.
+
+## Uncertainty
+
+Tables give the median catchment and the middle 80% of catchments. The 95% range for a median comes from resampling the nine regions 1,000 times, because neighbouring catchments share weather. Nine is few, so treat these ranges as rough. Groups with fewer than 10 catchments are left out.
+
+## Repeat it
+
+The commands are in the [README](https://github.com/kitmacleod/uk-rainfall-benchmark#run-it). Each downloaded file is checked against its published checksum.

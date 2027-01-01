@@ -1,0 +1,26 @@
+[project]
+name = "ukrain"
+version = "0.1.0"
+license = "MIT"
+license-files = ["LICENSE"]
+description = "Which rainfall data, for which question? Comparing rainfall datasets for Great Britain"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2", "pandas>=2.2", "pyarrow>=17"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+docs = ["jupyter-client>=8", "ipykernel>=6", "matplotlib>=3.10", "nbclient>=0.10", "nbformat>=5"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ukrain"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

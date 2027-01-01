@@ -1,0 +1,34 @@
+---
+title: "Which rainfall data, for which question?"
+subtitle: "An open comparison of rainfall datasets for Great Britain"
+toc: false
+---
+
+Rainfall datasets for Great Britain do not agree, and the best one depends on the question. This project compares them by season, scale, place and type of rain. It will say which to use, which are as good as each other, and which to avoid.
+
+::: {.callout-note title="First results, 1 January 2027"}
+Four products have been compared with each other, for 671 catchments over ten years.
+
+- CEH-GEAR and HadUK-Grid give almost the same daily rain.
+- GRaD-GB, which blends radar with gauges, has 11% more than CEH-GEAR in the median catchment. Most of the extra falls on days under 5 mm.
+- On days of 20 mm or more, GRaD-GB and CEH-GEAR agree to about 1%.
+
+This shows where products disagree, not which one is right. [See the results and map](results.qmd).
+:::
+
+## Where things are
+
+- [Results](results.qmd): the findings, and a map you can explore
+- [Datasets](datasets.qmd): what is compared now, and what comes next
+- [Methods](methods.qmd): how it is done, and what it cannot show
+- [Decisions](docs/adr/index.md): why it is done this way
+- [Changelog](changelog.qmd): what changed in each version
+
+## What comes next
+
+1. Add ERA5 and its relatives, which many people use, and use them to tell frontal from convective rain.
+2. Add radar and gauges that no product used, which makes it possible to say which product is better, and where.
+3. Add the Met Office's UKV model, for 2022 to 2025.
+4. Run the rain through river models, starting with the GR models and HBV.
+
+To suggest a dataset, or say that a result does not match what you see, [open an issue](https://github.com/kitmacleod/uk-rainfall-benchmark/issues).

@@ -1,9 +1,9 @@
 [project]
 name = "ukrain"
-version = "0.1.0"
+version = "0.2.0"
 license = "MIT"
 license-files = ["LICENSE"]
-description = "Which rainfall data, for which question? Comparing rainfall datasets for Great Britain"
+description = "Which rainfall data, for which question? Comparing rainfall datasets for the UK and Ireland"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

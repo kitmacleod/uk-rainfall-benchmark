@@ -7,10 +7,10 @@ description: What this project sets out to answer, and how far it has got
 
 | Question | So far |
 | --- | --- |
-| **1. How much rain falls here?** Totals for months, seasons and years | [First results](results.qmd) for Great Britain |
-| **2. How well does each dataset capture intense rain?** The heaviest hours and days, and wet periods of several days | Started: the heaviest hours are in the [results](results.qmd). For [the wettest day and five days of each year](grid.qmd), the two gauge products agree closely. Radar comes next |
+| **1. How much rain falls here?** Totals for months, seasons and years | First results for [catchments in Great Britain](results.qmd), and for [both islands](islands.qmd) |
+| **2. How well does each dataset capture intense rain?** The heaviest hours and days, and wet periods of several days | Started: the heaviest hours are in the [results](results.qmd), where ERA5 is about 40% too light. For [the wettest day and five days of each year](grid.qmd), the two gauge products agree closely. Radar's heaviest hours come next |
 | **3. How small an area can I trust it for?** | Started: results by [catchment size](results.qmd), and for [squares of 5 to 50 km](grid.qmd) |
-| **4. Which dataset performs best in which years?** One may do best in the 1980s and another in the 1990s | Started: [two gauge products, 1961 to 2016](grid.qmd). They differ by about 1% in every decade |
+| **4. Which dataset performs best in which years?** One may do best in the 1980s and another in the 1990s | Started: [two gauge products, 1961 to 2016](grid.qmd). They differ by about 1% in every decade. [Radar](islands.qmd) changes a lot from 2006 to 2016 |
 
 Each question is asked by season, region, scale and type of rain. Saying which dataset is *best* needs rain gauges that the datasets did not use. Until those are added, results show only where datasets disagree.
 
@@ -24,9 +24,9 @@ These follow at a later stage:
 
 ## What comes next
 
-1. Add ERA5 and its relatives, which many people use, and use them to tell frontal from convective rain.
-2. Add Ireland to the squares, first with ERA5 and then with Met Éireann's gauge product.
-3. Add radar, and gauges that no product used. That makes it possible to say which product is better, and where.
+1. Add gauges that no product used. That makes it possible to say which product is better, and where.
+2. Add Met Éireann's gauge product for Ireland.
+3. Add ERA5-Land and CERRA-Land, which give more detail than ERA5.
 4. Add the Met Office's UKV model, for 2022 to 2025.
 5. Run the rain through river models, starting with the GR models and HBV.
 

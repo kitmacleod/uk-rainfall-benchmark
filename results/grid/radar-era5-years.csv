@@ -1,0 +1,502 @@
+water_year,region,measure,squares,median,tenth,ninetieth
+2006,East England,correlation,296,0.725,0.627,0.822
+2006,East England,mismatch_pct,296,31.056,27.786,35.347
+2006,East England,total_diff_pct,296,-7.885,-26.925,16.293
+2006,East Scotland,correlation,390,0.819,0.763,0.878
+2006,East Scotland,mismatch_pct,390,26.874,23.873,30.212
+2006,East Scotland,total_diff_pct,390,8.529,-9.78,31.509
+2006,Everywhere,correlation,2945,0.789,0.68,0.868
+2006,Everywhere,mismatch_pct,2945,28.641,23.789,35.293
+2006,Everywhere,total_diff_pct,2945,1.064,-32.861,34.028
+2006,Ireland,correlation,518,0.727,0.632,0.826
+2006,Ireland,mismatch_pct,518,33.088,26.391,45.715
+2006,Ireland,total_diff_pct,518,-29.58,-53.761,-5.253
+2006,Midlands and Severn,correlation,202,0.79,0.72,0.868
+2006,Midlands and Severn,mismatch_pct,202,29.5,26.165,32.448
+2006,Midlands and Severn,total_diff_pct,202,12.8,-3.295,41.906
+2006,North-east England,correlation,231,0.754,0.676,0.835
+2006,North-east England,mismatch_pct,231,29.932,25.829,33.926
+2006,North-east England,total_diff_pct,231,-4.659,-20.576,23.446
+2006,North-west England,correlation,137,0.821,0.748,0.888
+2006,North-west England,mismatch_pct,137,26.035,21.993,31.28
+2006,North-west England,total_diff_pct,137,3.767,-26.429,34.206
+2006,Northern Ireland,correlation,140,0.787,0.743,0.832
+2006,Northern Ireland,mismatch_pct,140,26.765,24.892,30.766
+2006,Northern Ireland,total_diff_pct,140,14.066,-14.441,40.592
+2006,South-east England,correlation,222,0.787,0.691,0.864
+2006,South-east England,mismatch_pct,222,28.802,24.79,33.228
+2006,South-east England,total_diff_pct,222,7.789,-19.542,40.631
+2006,South-west England,correlation,205,0.766,0.693,0.832
+2006,South-west England,mismatch_pct,205,28.205,24.931,32.068
+2006,South-west England,total_diff_pct,205,10.581,-8.965,36.372
+2006,Wales,correlation,224,0.848,0.754,0.885
+2006,Wales,mismatch_pct,224,26.703,22.341,31.427
+2006,Wales,total_diff_pct,224,17.006,-18.669,47.973
+2006,West Scotland,correlation,380,0.849,0.787,0.88
+2006,West Scotland,mismatch_pct,380,24.964,21.21,34.136
+2006,West Scotland,total_diff_pct,380,0.15,-35.553,51.375
+2007,East England,correlation,296,0.81,0.729,0.852
+2007,East England,mismatch_pct,296,28.131,25.191,32.115
+2007,East England,total_diff_pct,296,0.8,-18.514,24.087
+2007,East Scotland,correlation,390,0.837,0.769,0.892
+2007,East Scotland,mismatch_pct,390,26.335,22.875,30.846
+2007,East Scotland,total_diff_pct,390,5.305,-11.354,36.767
+2007,Everywhere,correlation,2948,0.81,0.728,0.87
+2007,Everywhere,mismatch_pct,2948,27.41,23.556,33.433
+2007,Everywhere,total_diff_pct,2948,3.41,-23.654,34.116
+2007,Ireland,correlation,521,0.774,0.681,0.829
+2007,Ireland,mismatch_pct,521,28.581,25.21,39.662
+2007,Ireland,total_diff_pct,521,-11.963,-40.134,5.736
+2007,Midlands and Severn,correlation,202,0.817,0.751,0.855
+2007,Midlands and Severn,mismatch_pct,202,27.724,24.59,30.783
+2007,Midlands and Severn,total_diff_pct,202,16.835,0.708,32.958
+2007,North-east England,correlation,231,0.794,0.727,0.853
+2007,North-east England,mismatch_pct,231,28.738,25.199,33.841
+2007,North-east England,total_diff_pct,231,-0.109,-24.025,19.889
+2007,North-west England,correlation,137,0.825,0.758,0.88
+2007,North-west England,mismatch_pct,137,27.43,22.818,30.964
+2007,North-west England,total_diff_pct,137,2.449,-25.783,30.371
+2007,Northern Ireland,correlation,140,0.784,0.748,0.834
+2007,Northern Ireland,mismatch_pct,140,27.098,24.877,32.392
+2007,Northern Ireland,total_diff_pct,140,20.213,-0.863,56.824
+2007,South-east England,correlation,222,0.78,0.696,0.856
+2007,South-east England,mismatch_pct,222,29.914,25.09,35.351
+2007,South-east England,total_diff_pct,222,10.406,-15.243,49.229
+2007,South-west England,correlation,205,0.829,0.793,0.868
+2007,South-west England,mismatch_pct,205,26.576,23.51,29.892
+2007,South-west England,total_diff_pct,205,13.153,-3.381,35.773
+2007,Wales,correlation,224,0.828,0.751,0.884
+2007,Wales,mismatch_pct,224,27.013,23.083,30.822
+2007,Wales,total_diff_pct,224,17.474,-7.07,42.347
+2007,West Scotland,correlation,380,0.828,0.776,0.881
+2007,West Scotland,mismatch_pct,380,24.763,21.687,30.904
+2007,West Scotland,total_diff_pct,380,-0.742,-28.052,35.848
+2008,East England,correlation,296,0.817,0.727,0.872
+2008,East England,mismatch_pct,296,30.099,26.198,36.811
+2008,East England,total_diff_pct,296,-13.578,-32.761,13.34
+2008,East Scotland,correlation,390,0.819,0.733,0.862
+2008,East Scotland,mismatch_pct,390,27.772,23.483,32.853
+2008,East Scotland,total_diff_pct,390,6.248,-14.185,39.236
+2008,Everywhere,correlation,2948,0.816,0.729,0.868
+2008,Everywhere,mismatch_pct,2948,28.247,24.11,35.045
+2008,Everywhere,total_diff_pct,2948,-0.33,-31.876,33.843
+2008,Ireland,correlation,521,0.782,0.651,0.839
+2008,Ireland,mismatch_pct,521,30.598,25.449,41.19
+2008,Ireland,total_diff_pct,521,-21.65,-46.295,2.889
+2008,Midlands and Severn,correlation,202,0.825,0.766,0.868
+2008,Midlands and Severn,mismatch_pct,202,27.052,24.502,30.297
+2008,Midlands and Severn,total_diff_pct,202,9.938,-6.389,29.509
+2008,North-east England,correlation,231,0.803,0.752,0.85
+2008,North-east England,mismatch_pct,231,28.594,25.721,32.784
+2008,North-east England,total_diff_pct,231,4.639,-11.702,28.511
+2008,North-west England,correlation,137,0.797,0.706,0.854
+2008,North-west England,mismatch_pct,137,28.976,24.418,34.315
+2008,North-west England,total_diff_pct,137,-3.083,-37.846,26.25
+2008,Northern Ireland,correlation,140,0.795,0.747,0.825
+2008,Northern Ireland,mismatch_pct,140,27.12,25.33,29.492
+2008,Northern Ireland,total_diff_pct,140,12.015,-11.068,40.883
+2008,South-east England,correlation,222,0.839,0.784,0.884
+2008,South-east England,mismatch_pct,222,28.457,25.619,32.214
+2008,South-east England,total_diff_pct,222,3.768,-31.429,33.374
+2008,South-west England,correlation,205,0.858,0.8,0.895
+2008,South-west England,mismatch_pct,205,29.667,24.789,34.467
+2008,South-west England,total_diff_pct,205,27.501,-7.715,58.829
+2008,Wales,correlation,224,0.839,0.733,0.884
+2008,Wales,mismatch_pct,224,27.358,24.322,33.115
+2008,Wales,total_diff_pct,224,10.979,-16.097,38.463
+2008,West Scotland,correlation,380,0.827,0.738,0.865
+2008,West Scotland,mismatch_pct,380,25.279,21.45,33.689
+2008,West Scotland,total_diff_pct,380,-5.886,-34.567,34.564
+2009,East England,correlation,296,0.815,0.761,0.858
+2009,East England,mismatch_pct,296,27.479,24.611,32.466
+2009,East England,total_diff_pct,296,-11.582,-30.258,9.28
+2009,East Scotland,correlation,390,0.842,0.763,0.885
+2009,East Scotland,mismatch_pct,390,27.624,24.545,32.169
+2009,East Scotland,total_diff_pct,390,10.895,-15.891,48.758
+2009,Everywhere,correlation,2948,0.827,0.741,0.878
+2009,Everywhere,mismatch_pct,2948,27.264,23.459,35.57
+2009,Everywhere,total_diff_pct,2948,0.204,-34.054,38.436
+2009,Ireland,correlation,521,0.783,0.642,0.871
+2009,Ireland,mismatch_pct,521,33.552,23.866,45.643
+2009,Ireland,total_diff_pct,521,-28.6,-50.053,3.44
+2009,Midlands and Severn,correlation,202,0.816,0.763,0.849
+2009,Midlands and Severn,mismatch_pct,202,25.958,23.93,28.56
+2009,Midlands and Severn,total_diff_pct,202,5.256,-11.074,29.469
+2009,North-east England,correlation,231,0.809,0.755,0.844
+2009,North-east England,mismatch_pct,231,28.3,25.08,32.087
+2009,North-east England,total_diff_pct,231,15.855,-7.793,44.455
+2009,North-west England,correlation,137,0.786,0.724,0.852
+2009,North-west England,mismatch_pct,137,27.802,25.426,33.346
+2009,North-west England,total_diff_pct,137,3.173,-31.42,40.843
+2009,Northern Ireland,correlation,140,0.875,0.83,0.902
+2009,Northern Ireland,mismatch_pct,140,24.187,21.523,27.699
+2009,Northern Ireland,total_diff_pct,140,6.007,-14.821,40.551
+2009,South-east England,correlation,222,0.83,0.771,0.868
+2009,South-east England,mismatch_pct,222,26.974,24.456,32.397
+2009,South-east England,total_diff_pct,222,1.869,-31.195,36.195
+2009,South-west England,correlation,205,0.831,0.783,0.868
+2009,South-west England,mismatch_pct,205,26.133,23.672,29.559
+2009,South-west England,total_diff_pct,205,8.17,-14.983,43.014
+2009,Wales,correlation,224,0.858,0.803,0.905
+2009,Wales,mismatch_pct,224,25.161,20.556,29.066
+2009,Wales,total_diff_pct,224,13.477,-21.935,39.819
+2009,West Scotland,correlation,380,0.838,0.765,0.876
+2009,West Scotland,mismatch_pct,380,26.962,22.948,34.865
+2009,West Scotland,total_diff_pct,380,1.894,-28.91,57.382
+2010,East England,correlation,296,0.787,0.674,0.844
+2010,East England,mismatch_pct,296,30.272,26.576,36.166
+2010,East England,total_diff_pct,296,-12.075,-34.386,15.726
+2010,East Scotland,correlation,390,0.803,0.704,0.865
+2010,East Scotland,mismatch_pct,390,27.168,23.446,31.092
+2010,East Scotland,total_diff_pct,390,15.057,-6.979,46.332
+2010,Everywhere,correlation,2948,0.79,0.675,0.857
+2010,Everywhere,mismatch_pct,2948,29.045,23.863,35.815
+2010,Everywhere,total_diff_pct,2948,4.756,-30.708,43.584
+2010,Ireland,correlation,521,0.753,0.673,0.842
+2010,Ireland,mismatch_pct,521,32.133,24.198,42.098
+2010,Ireland,total_diff_pct,521,-18.87,-44.522,29.392
+2010,Midlands and Severn,correlation,202,0.754,0.503,0.827
+2010,Midlands and Severn,mismatch_pct,202,30.696,28.111,35.121
+2010,Midlands and Severn,total_diff_pct,202,7.1,-12.983,30.971
+2010,North-east England,correlation,231,0.756,0.683,0.823
+2010,North-east England,mismatch_pct,231,30.694,27.484,34.348
+2010,North-east England,total_diff_pct,231,12.254,-8.001,47.816
+2010,North-west England,correlation,137,0.799,0.67,0.864
+2010,North-west England,mismatch_pct,137,27.831,24.075,33.962
+2010,North-west England,total_diff_pct,137,-0.259,-32.96,38.22
+2010,Northern Ireland,correlation,140,0.813,0.73,0.862
+2010,Northern Ireland,mismatch_pct,140,25.358,21.653,30.858
+2010,Northern Ireland,total_diff_pct,140,15.62,-10.807,45.067
+2010,South-east England,correlation,222,0.793,0.611,0.865
+2010,South-east England,mismatch_pct,222,30.175,26.535,37.675
+2010,South-east England,total_diff_pct,222,-3.547,-39.439,44.708
+2010,South-west England,correlation,205,0.812,0.72,0.855
+2010,South-west England,mismatch_pct,205,29.243,26.394,33.129
+2010,South-west England,total_diff_pct,205,16.83,-5.701,44.983
+2010,Wales,correlation,224,0.789,0.684,0.841
+2010,Wales,mismatch_pct,224,28.469,24.89,33.682
+2010,Wales,total_diff_pct,224,12.819,-21.861,44.648
+2010,West Scotland,correlation,380,0.825,0.746,0.882
+2010,West Scotland,mismatch_pct,380,25.38,21.134,33.388
+2010,West Scotland,total_diff_pct,380,10.754,-24.296,63.009
+2011,East England,correlation,296,0.8,0.733,0.839
+2011,East England,mismatch_pct,296,28.357,25.067,33.611
+2011,East England,same_wettest_day_pct,40,0.0,0.0,0.0
+2011,East England,total_diff_pct,296,-12.143,-30.302,3.766
+2011,East England,wettest_day_diff_pct,40,-23.083,-44.937,2.146
+2011,East England,wettest_five_diff_pct,40,-17.271,-27.173,5.699
+2011,East Scotland,correlation,390,0.797,0.695,0.853
+2011,East Scotland,mismatch_pct,390,28.093,24.453,33.656
+2011,East Scotland,total_diff_pct,390,13.067,-5.146,50.472
+2011,Everywhere,correlation,3119,0.821,0.75,0.866
+2011,Everywhere,mismatch_pct,3119,26.783,23.379,32.995
+2011,Everywhere,same_wettest_day_pct,1050,0.0,0.0,100.0
+2011,Everywhere,total_diff_pct,3119,4.57,-23.972,46.026
+2011,Everywhere,wettest_day_diff_pct,1050,-1.046,-41.005,57.546
+2011,Everywhere,wettest_five_diff_pct,1050,1.513,-24.256,53.688
+2011,Ireland,correlation,692,0.826,0.759,0.868
+2011,Ireland,mismatch_pct,692,26.981,23.236,34.324
+2011,Ireland,same_wettest_day_pct,174,0.0,0.0,100.0
+2011,Ireland,total_diff_pct,692,-1.525,-32.232,50.187
+2011,Ireland,wettest_day_diff_pct,174,-6.167,-31.99,41.606
+2011,Ireland,wettest_five_diff_pct,174,-5.04,-26.976,30.761
+2011,Midlands and Severn,correlation,202,0.809,0.758,0.849
+2011,Midlands and Severn,mismatch_pct,202,25.957,24.155,29.056
+2011,Midlands and Severn,same_wettest_day_pct,161,100.0,0.0,100.0
+2011,Midlands and Severn,total_diff_pct,202,-2.098,-14.379,16.105
+2011,Midlands and Severn,wettest_day_diff_pct,161,-20.135,-46.383,40.654
+2011,Midlands and Severn,wettest_five_diff_pct,161,-11.603,-26.556,8.987
+2011,North-east England,correlation,231,0.834,0.795,0.867
+2011,North-east England,mismatch_pct,231,26.719,24.334,29.889
+2011,North-east England,same_wettest_day_pct,9,0.0,0.0,0.0
+2011,North-east England,total_diff_pct,231,7.14,-11.7,43.333
+2011,North-east England,wettest_day_diff_pct,9,47.589,32.121,59.938
+2011,North-east England,wettest_five_diff_pct,9,18.937,12.939,32.569
+2011,North-west England,correlation,137,0.825,0.761,0.872
+2011,North-west England,mismatch_pct,137,25.623,22.029,32.571
+2011,North-west England,same_wettest_day_pct,79,0.0,0.0,100.0
+2011,North-west England,total_diff_pct,137,2.022,-28.08,35.811
+2011,North-west England,wettest_day_diff_pct,79,18.048,-16.262,102.806
+2011,North-west England,wettest_five_diff_pct,79,6.823,-13.901,83.953
+2011,Northern Ireland,correlation,140,0.846,0.815,0.873
+2011,Northern Ireland,mismatch_pct,140,23.874,21.867,28.181
+2011,Northern Ireland,same_wettest_day_pct,92,0.0,0.0,100.0
+2011,Northern Ireland,total_diff_pct,140,11.25,-17.188,41.596
+2011,Northern Ireland,wettest_day_diff_pct,92,15.493,-17.133,46.5
+2011,Northern Ireland,wettest_five_diff_pct,92,13.221,-9.611,47.742
+2011,South-east England,correlation,222,0.827,0.743,0.868
+2011,South-east England,mismatch_pct,222,26.658,24.012,33.669
+2011,South-east England,same_wettest_day_pct,83,0.0,0.0,100.0
+2011,South-east England,total_diff_pct,222,-8.008,-33.644,29.775
+2011,South-east England,wettest_day_diff_pct,83,-37.269,-58.111,4.522
+2011,South-east England,wettest_five_diff_pct,83,-17.71,-35.694,6.923
+2011,South-west England,correlation,205,0.832,0.775,0.885
+2011,South-west England,mismatch_pct,205,26.27,24.027,29.302
+2011,South-west England,same_wettest_day_pct,195,0.0,0.0,100.0
+2011,South-west England,total_diff_pct,205,17.825,-4.298,38.07
+2011,South-west England,wettest_day_diff_pct,195,-8.204,-42.306,34.063
+2011,South-west England,wettest_five_diff_pct,195,14.726,-17.56,57.138
+2011,Wales,correlation,224,0.831,0.759,0.866
+2011,Wales,mismatch_pct,224,25.732,22.861,30.42
+2011,Wales,same_wettest_day_pct,153,100.0,0.0,100.0
+2011,Wales,total_diff_pct,224,10.196,-16.27,39.492
+2011,Wales,wettest_day_diff_pct,153,27.243,-17.8,86.806
+2011,Wales,wettest_five_diff_pct,153,14.688,-14.416,57.462
+2011,West Scotland,correlation,380,0.813,0.743,0.869
+2011,West Scotland,mismatch_pct,380,26.99,22.54,35.551
+2011,West Scotland,same_wettest_day_pct,64,0.0,0.0,100.0
+2011,West Scotland,total_diff_pct,380,23.628,-10.997,79.44
+2011,West Scotland,wettest_day_diff_pct,64,44.117,-11.69,108.695
+2011,West Scotland,wettest_five_diff_pct,64,63.395,-2.621,123.613
+2012,East England,correlation,296,0.744,0.669,0.842
+2012,East England,mismatch_pct,296,28.764,24.622,32.992
+2012,East England,same_wettest_day_pct,296,0.0,0.0,0.0
+2012,East England,total_diff_pct,296,-1.198,-18.175,16.923
+2012,East England,wettest_day_diff_pct,296,16.135,-25.731,99.609
+2012,East England,wettest_five_diff_pct,296,6.017,-16.274,50.447
+2012,East Scotland,correlation,390,0.813,0.742,0.869
+2012,East Scotland,mismatch_pct,390,27.588,23.927,31.588
+2012,East Scotland,same_wettest_day_pct,390,0.0,0.0,100.0
+2012,East Scotland,total_diff_pct,390,14.163,-5.904,38.0
+2012,East Scotland,wettest_day_diff_pct,390,15.748,-15.105,60.816
+2012,East Scotland,wettest_five_diff_pct,390,12.866,-20.777,65.073
+2012,Everywhere,correlation,3119,0.83,0.731,0.88
+2012,Everywhere,mismatch_pct,3119,26.481,22.72,32.058
+2012,Everywhere,same_wettest_day_pct,2884,0.0,0.0,100.0
+2012,Everywhere,total_diff_pct,3119,11.253,-12.17,44.585
+2012,Everywhere,wettest_day_diff_pct,2884,18.779,-21.351,71.355
+2012,Everywhere,wettest_five_diff_pct,2884,13.222,-15.222,64.514
+2012,Ireland,correlation,692,0.788,0.708,0.847
+2012,Ireland,mismatch_pct,692,28.342,25.382,35.606
+2012,Ireland,same_wettest_day_pct,499,0.0,0.0,100.0
+2012,Ireland,total_diff_pct,692,9.853,-19.916,57.87
+2012,Ireland,wettest_day_diff_pct,499,15.941,-25.53,77.002
+2012,Ireland,wettest_five_diff_pct,499,21.082,-14.259,84.575
+2012,Midlands and Severn,correlation,202,0.862,0.822,0.886
+2012,Midlands and Severn,mismatch_pct,202,24.162,22.268,26.198
+2012,Midlands and Severn,same_wettest_day_pct,202,0.0,0.0,100.0
+2012,Midlands and Severn,total_diff_pct,202,7.37,-4.245,22.417
+2012,Midlands and Severn,wettest_day_diff_pct,202,4.417,-40.122,49.349
+2012,Midlands and Severn,wettest_five_diff_pct,202,2.197,-11.534,25.197
+2012,North-east England,correlation,231,0.841,0.787,0.874
+2012,North-east England,mismatch_pct,231,26.598,23.611,31.359
+2012,North-east England,same_wettest_day_pct,231,0.0,0.0,100.0
+2012,North-east England,total_diff_pct,231,12.676,-3.39,48.663
+2012,North-east England,wettest_day_diff_pct,231,23.482,-5.386,63.994
+2012,North-east England,wettest_five_diff_pct,231,21.082,-11.901,61.844
+2012,North-west England,correlation,137,0.861,0.82,0.887
+2012,North-west England,mismatch_pct,137,23.915,21.285,27.943
+2012,North-west England,same_wettest_day_pct,137,0.0,0.0,100.0
+2012,North-west England,total_diff_pct,137,4.059,-19.653,41.614
+2012,North-west England,wettest_day_diff_pct,137,23.224,-14.33,81.658
+2012,North-west England,wettest_five_diff_pct,137,9.221,-11.113,58.611
+2012,Northern Ireland,correlation,140,0.809,0.767,0.83
+2012,Northern Ireland,mismatch_pct,140,28.563,25.164,33.193
+2012,Northern Ireland,same_wettest_day_pct,140,0.0,0.0,100.0
+2012,Northern Ireland,total_diff_pct,140,23.09,-3.896,65.855
+2012,Northern Ireland,wettest_day_diff_pct,140,27.371,-17.533,81.488
+2012,Northern Ireland,wettest_five_diff_pct,140,29.968,-9.623,97.983
+2012,South-east England,correlation,222,0.842,0.792,0.881
+2012,South-east England,mismatch_pct,222,25.204,21.94,28.123
+2012,South-east England,same_wettest_day_pct,202,0.0,0.0,100.0
+2012,South-east England,total_diff_pct,222,3.728,-15.371,32.448
+2012,South-east England,wettest_day_diff_pct,202,9.244,-23.213,56.264
+2012,South-east England,wettest_five_diff_pct,202,0.927,-17.048,34.709
+2012,South-west England,correlation,205,0.867,0.832,0.886
+2012,South-west England,mismatch_pct,205,24.496,22.608,27.315
+2012,South-west England,same_wettest_day_pct,205,0.0,0.0,100.0
+2012,South-west England,total_diff_pct,205,18.562,1.579,39.72
+2012,South-west England,wettest_day_diff_pct,205,19.038,-11.609,58.875
+2012,South-west England,wettest_five_diff_pct,205,16.208,-8.101,44.524
+2012,Wales,correlation,224,0.879,0.815,0.907
+2012,Wales,mismatch_pct,224,24.608,21.874,30.004
+2012,Wales,same_wettest_day_pct,224,50.0,0.0,100.0
+2012,Wales,total_diff_pct,224,22.867,-3.411,54.265
+2012,Wales,wettest_day_diff_pct,224,32.113,0.261,106.859
+2012,Wales,wettest_five_diff_pct,224,12.142,-17.151,55.2
+2012,West Scotland,correlation,380,0.844,0.787,0.877
+2012,West Scotland,mismatch_pct,380,25.252,21.586,31.645
+2012,West Scotland,same_wettest_day_pct,358,0.0,0.0,100.0
+2012,West Scotland,total_diff_pct,380,16.35,-13.337,50.498
+2012,West Scotland,wettest_day_diff_pct,358,19.694,-22.458,63.755
+2012,West Scotland,wettest_five_diff_pct,358,16.134,-16.372,81.278
+2013,East England,correlation,296,0.788,0.731,0.838
+2013,East England,mismatch_pct,296,28.52,25.803,32.657
+2013,East England,same_wettest_day_pct,296,0.0,0.0,100.0
+2013,East England,total_diff_pct,296,-7.981,-27.782,8.538
+2013,East England,wettest_day_diff_pct,296,3.138,-21.379,50.616
+2013,East England,wettest_five_diff_pct,296,8.5,-24.562,41.924
+2013,East Scotland,correlation,390,0.813,0.659,0.87
+2013,East Scotland,mismatch_pct,390,27.979,22.125,36.359
+2013,East Scotland,same_wettest_day_pct,387,100.0,0.0,100.0
+2013,East Scotland,total_diff_pct,390,4.75,-16.947,41.483
+2013,East Scotland,wettest_day_diff_pct,387,7.818,-39.413,94.728
+2013,East Scotland,wettest_five_diff_pct,387,14.845,-27.399,68.469
+2013,Everywhere,correlation,3119,0.808,0.731,0.86
+2013,Everywhere,mismatch_pct,3119,26.676,22.943,32.948
+2013,Everywhere,same_wettest_day_pct,2890,0.0,0.0,100.0
+2013,Everywhere,total_diff_pct,3119,8.439,-18.85,44.583
+2013,Everywhere,wettest_day_diff_pct,2890,17.629,-23.662,84.439
+2013,Everywhere,wettest_five_diff_pct,2890,24.629,-14.095,78.977
+2013,Ireland,correlation,692,0.801,0.734,0.848
+2013,Ireland,mismatch_pct,692,26.767,23.696,32.568
+2013,Ireland,same_wettest_day_pct,521,0.0,0.0,0.0
+2013,Ireland,total_diff_pct,692,16.779,-14.48,59.536
+2013,Ireland,wettest_day_diff_pct,521,24.717,-13.104,90.213
+2013,Ireland,wettest_five_diff_pct,521,30.296,-3.964,83.846
+2013,Midlands and Severn,correlation,202,0.804,0.756,0.838
+2013,Midlands and Severn,mismatch_pct,202,26.003,23.949,28.858
+2013,Midlands and Severn,same_wettest_day_pct,202,0.0,0.0,100.0
+2013,Midlands and Severn,total_diff_pct,202,10.408,-2.552,31.931
+2013,Midlands and Severn,wettest_day_diff_pct,202,12.303,-9.242,42.111
+2013,Midlands and Severn,wettest_five_diff_pct,202,28.544,9.712,67.393
+2013,North-east England,correlation,231,0.778,0.733,0.822
+2013,North-east England,mismatch_pct,231,27.207,24.368,30.453
+2013,North-east England,same_wettest_day_pct,231,0.0,0.0,100.0
+2013,North-east England,total_diff_pct,231,0.102,-18.426,29.165
+2013,North-east England,wettest_day_diff_pct,231,-3.3,-35.152,61.37
+2013,North-east England,wettest_five_diff_pct,231,12.569,-21.427,45.488
+2013,North-west England,correlation,137,0.802,0.727,0.863
+2013,North-west England,mismatch_pct,137,27.102,22.49,32.815
+2013,North-west England,same_wettest_day_pct,137,0.0,0.0,100.0
+2013,North-west England,total_diff_pct,137,-3.592,-41.601,24.128
+2013,North-west England,wettest_day_diff_pct,137,-16.07,-40.321,48.104
+2013,North-west England,wettest_five_diff_pct,137,0.706,-29.163,54.438
+2013,Northern Ireland,correlation,140,0.809,0.755,0.841
+2013,Northern Ireland,mismatch_pct,140,26.832,24.127,33.385
+2013,Northern Ireland,same_wettest_day_pct,140,0.0,0.0,0.0
+2013,Northern Ireland,total_diff_pct,140,18.788,-26.92,51.064
+2013,Northern Ireland,wettest_day_diff_pct,140,42.95,-1.265,114.377
+2013,Northern Ireland,wettest_five_diff_pct,140,43.154,-8.327,99.745
+2013,South-east England,correlation,222,0.819,0.775,0.845
+2013,South-east England,mismatch_pct,222,26.22,23.427,28.857
+2013,South-east England,same_wettest_day_pct,221,0.0,0.0,100.0
+2013,South-east England,total_diff_pct,222,8.421,-6.333,30.743
+2013,South-east England,wettest_day_diff_pct,221,15.741,-13.07,56.479
+2013,South-east England,wettest_five_diff_pct,221,26.722,3.355,60.46
+2013,South-west England,correlation,205,0.831,0.772,0.872
+2013,South-west England,mismatch_pct,205,25.01,22.635,27.981
+2013,South-west England,same_wettest_day_pct,205,100.0,0.0,100.0
+2013,South-west England,total_diff_pct,205,12.072,-6.982,32.019
+2013,South-west England,wettest_day_diff_pct,205,35.155,-1.913,91.837
+2013,South-west England,wettest_five_diff_pct,205,28.157,0.903,57.891
+2013,Wales,correlation,224,0.828,0.761,0.867
+2013,Wales,mismatch_pct,224,25.346,22.607,29.862
+2013,Wales,same_wettest_day_pct,224,0.0,0.0,100.0
+2013,Wales,total_diff_pct,224,19.301,-14.825,46.212
+2013,Wales,wettest_day_diff_pct,224,29.659,-5.57,76.905
+2013,Wales,wettest_five_diff_pct,224,51.228,-0.037,113.365
+2013,West Scotland,correlation,380,0.832,0.668,0.876
+2013,West Scotland,mismatch_pct,380,26.54,21.276,37.445
+2013,West Scotland,same_wettest_day_pct,326,0.0,0.0,100.0
+2013,West Scotland,total_diff_pct,380,14.726,-26.056,71.198
+2013,West Scotland,wettest_day_diff_pct,326,34.926,-19.814,115.301
+2013,West Scotland,wettest_five_diff_pct,326,37.066,-7.082,110.409
+2014,East England,correlation,296,0.82,0.737,0.866
+2014,East England,mismatch_pct,296,26.832,23.594,30.851
+2014,East England,same_wettest_day_pct,296,0.0,0.0,100.0
+2014,East England,total_diff_pct,296,-2.781,-20.252,23.142
+2014,East England,wettest_day_diff_pct,296,-1.476,-27.451,38.345
+2014,East England,wettest_five_diff_pct,296,0.062,-19.139,49.905
+2014,East Scotland,correlation,390,0.836,0.689,0.895
+2014,East Scotland,mismatch_pct,390,27.595,22.369,35.042
+2014,East Scotland,same_wettest_day_pct,390,0.0,0.0,100.0
+2014,East Scotland,total_diff_pct,390,18.831,-7.422,53.033
+2014,East Scotland,wettest_day_diff_pct,390,35.557,-1.091,126.629
+2014,East Scotland,wettest_five_diff_pct,390,39.163,1.488,99.033
+2014,Everywhere,correlation,3119,0.827,0.741,0.878
+2014,Everywhere,mismatch_pct,3119,26.44,22.553,32.831
+2014,Everywhere,same_wettest_day_pct,2837,0.0,0.0,100.0
+2014,Everywhere,total_diff_pct,3119,12.986,-12.342,58.467
+2014,Everywhere,wettest_day_diff_pct,2837,12.101,-25.817,86.24
+2014,Everywhere,wettest_five_diff_pct,2837,17.557,-16.805,78.394
+2014,Ireland,correlation,692,0.833,0.75,0.868
+2014,Ireland,mismatch_pct,692,26.448,22.751,34.308
+2014,Ireland,same_wettest_day_pct,492,0.0,0.0,100.0
+2014,Ireland,total_diff_pct,692,22.207,-3.414,81.442
+2014,Ireland,wettest_day_diff_pct,492,10.163,-30.952,69.938
+2014,Ireland,wettest_five_diff_pct,492,24.773,-11.023,75.957
+2014,Midlands and Severn,correlation,202,0.8,0.749,0.836
+2014,Midlands and Severn,mismatch_pct,202,26.946,24.671,29.3
+2014,Midlands and Severn,same_wettest_day_pct,202,0.0,0.0,100.0
+2014,Midlands and Severn,total_diff_pct,202,1.851,-9.062,22.818
+2014,Midlands and Severn,wettest_day_diff_pct,202,0.569,-38.252,38.892
+2014,Midlands and Severn,wettest_five_diff_pct,202,-4.259,-24.607,19.635
+2014,North-east England,correlation,231,0.787,0.684,0.844
+2014,North-east England,mismatch_pct,231,28.12,24.953,32.101
+2014,North-east England,same_wettest_day_pct,229,0.0,0.0,0.0
+2014,North-east England,total_diff_pct,231,7.661,-8.958,36.664
+2014,North-east England,wettest_day_diff_pct,229,40.889,2.73,112.317
+2014,North-east England,wettest_five_diff_pct,229,28.557,-0.041,86.418
+2014,North-west England,correlation,137,0.833,0.761,0.877
+2014,North-west England,mismatch_pct,137,25.022,21.365,29.784
+2014,North-west England,same_wettest_day_pct,137,0.0,0.0,100.0
+2014,North-west England,total_diff_pct,137,-0.87,-23.704,41.908
+2014,North-west England,wettest_day_diff_pct,137,31.699,-14.445,119.929
+2014,North-west England,wettest_five_diff_pct,137,25.783,-15.339,100.787
+2014,Northern Ireland,correlation,140,0.833,0.794,0.873
+2014,Northern Ireland,mismatch_pct,140,25.974,23.275,33.099
+2014,Northern Ireland,same_wettest_day_pct,94,0.0,0.0,100.0
+2014,Northern Ireland,total_diff_pct,140,23.488,-29.648,60.163
+2014,Northern Ireland,wettest_day_diff_pct,94,29.701,-17.39,67.843
+2014,Northern Ireland,wettest_five_diff_pct,94,24.704,-39.108,57.338
+2014,South-east England,correlation,222,0.82,0.778,0.857
+2014,South-east England,mismatch_pct,222,25.713,23.341,28.634
+2014,South-east England,same_wettest_day_pct,218,0.0,0.0,100.0
+2014,South-east England,total_diff_pct,222,2.055,-12.2,20.407
+2014,South-east England,wettest_day_diff_pct,218,-15.815,-34.053,2.818
+2014,South-east England,wettest_five_diff_pct,218,4.831,-22.371,34.438
+2014,South-west England,correlation,205,0.843,0.812,0.884
+2014,South-west England,mismatch_pct,205,24.674,22.224,27.272
+2014,South-west England,same_wettest_day_pct,205,0.0,0.0,100.0
+2014,South-west England,total_diff_pct,205,9.164,-5.07,32.066
+2014,South-west England,wettest_day_diff_pct,205,2.866,-28.06,53.896
+2014,South-west England,wettest_five_diff_pct,205,-3.958,-19.067,20.413
+2014,Wales,correlation,224,0.815,0.764,0.853
+2014,Wales,mismatch_pct,224,27.023,22.836,31.726
+2014,Wales,same_wettest_day_pct,224,0.0,0.0,100.0
+2014,Wales,total_diff_pct,224,14.129,-14.143,42.202
+2014,Wales,wettest_day_diff_pct,224,-2.279,-29.836,32.429
+2014,Wales,wettest_five_diff_pct,224,3.035,-27.521,34.691
+2014,West Scotland,correlation,380,0.86,0.746,0.899
+2014,West Scotland,mismatch_pct,380,25.934,20.612,37.286
+2014,West Scotland,same_wettest_day_pct,350,0.0,0.0,100.0
+2014,West Scotland,total_diff_pct,380,31.122,-5.673,88.386
+2014,West Scotland,wettest_day_diff_pct,350,31.275,-12.326,126.542
+2014,West Scotland,wettest_five_diff_pct,350,50.392,2.776,120.718
+2015,East England,correlation,296,0.776,0.717,0.833
+2015,East England,mismatch_pct,296,28.043,25.256,31.223
+2015,East England,total_diff_pct,296,-5.732,-17.206,12.156
+2015,East Scotland,correlation,390,0.821,0.731,0.88
+2015,East Scotland,mismatch_pct,390,27.545,22.926,34.121
+2015,East Scotland,total_diff_pct,390,20.246,-3.637,55.354
+2015,Everywhere,correlation,3119,0.821,0.74,0.873
+2015,Everywhere,mismatch_pct,3119,26.863,22.869,32.752
+2015,Everywhere,total_diff_pct,3119,11.193,-12.412,59.905
+2015,Ireland,correlation,692,0.823,0.743,0.87
+2015,Ireland,mismatch_pct,692,26.258,22.682,36.107
+2015,Ireland,total_diff_pct,692,16.135,-11.816,75.787
+2015,Midlands and Severn,correlation,202,0.82,0.769,0.857
+2015,Midlands and Severn,mismatch_pct,202,26.64,23.371,29.004
+2015,Midlands and Severn,total_diff_pct,202,-0.364,-12.825,27.799
+2015,North-east England,correlation,231,0.823,0.751,0.865
+2015,North-east England,mismatch_pct,231,26.562,23.816,31.197
+2015,North-east England,total_diff_pct,231,9.063,-7.987,42.25
+2015,North-west England,correlation,137,0.817,0.733,0.88
+2015,North-west England,mismatch_pct,137,25.594,21.796,31.259
+2015,North-west England,total_diff_pct,137,8.275,-16.374,55.067
+2015,Northern Ireland,correlation,140,0.778,0.707,0.849
+2015,Northern Ireland,mismatch_pct,140,27.51,24.15,31.961
+2015,Northern Ireland,total_diff_pct,140,23.462,-18.102,56.991
+2015,South-east England,correlation,222,0.801,0.743,0.849
+2015,South-east England,mismatch_pct,222,27.117,25.004,29.613
+2015,South-east England,total_diff_pct,222,6.128,-10.611,21.786
+2015,South-west England,correlation,205,0.837,0.782,0.874
+2015,South-west England,mismatch_pct,205,26.294,23.214,30.367
+2015,South-west England,total_diff_pct,205,12.251,-2.65,35.774
+2015,Wales,correlation,224,0.837,0.758,0.869
+2015,Wales,mismatch_pct,224,27.059,22.943,32.288
+2015,Wales,total_diff_pct,224,14.192,-16.699,59.022
+2015,West Scotland,correlation,380,0.855,0.761,0.889
+2015,West Scotland,mismatch_pct,380,26.695,20.719,37.043
+2015,West Scotland,total_diff_pct,380,27.103,-9.731,86.674

@@ -1,0 +1,721 @@
+size_km,period,season,region,measure,squares,median,tenth,ninetieth
+5,Main period,All year,East England,correlation,1169,0.761,0.693,0.799
+5,Main period,All year,East England,mismatch_pct,1169,29.353,27.508,33.746
+5,Main period,All year,East England,total_diff_pct,1169,-7.792,-21.437,8.446
+5,Main period,All year,East Scotland,correlation,1562,0.786,0.709,0.837
+5,Main period,All year,East Scotland,mismatch_pct,1562,29.042,25.414,33.382
+5,Main period,All year,East Scotland,total_diff_pct,1562,11.981,-7.651,40.279
+5,Main period,All year,Everywhere,correlation,12503,0.784,0.715,0.83
+5,Main period,All year,Everywhere,mismatch_pct,12503,28.499,25.302,33.634
+5,Main period,All year,Everywhere,total_diff_pct,12503,6.127,-16.12,41.021
+5,Main period,All year,Ireland,correlation,2798,0.762,0.68,0.819
+5,Main period,All year,Ireland,mismatch_pct,2798,29.71,25.575,36.171
+5,Main period,All year,Ireland,total_diff_pct,2798,0.154,-22.859,46.469
+5,Main period,All year,Midlands and Severn,correlation,817,0.787,0.749,0.822
+5,Main period,All year,Midlands and Severn,mismatch_pct,817,27.885,25.967,29.544
+5,Main period,All year,Midlands and Severn,total_diff_pct,817,6.545,-5.46,23.668
+5,Main period,All year,North-east England,correlation,918,0.777,0.74,0.816
+5,Main period,All year,North-east England,mismatch_pct,918,28.934,26.698,32.181
+5,Main period,All year,North-east England,total_diff_pct,918,4.635,-9.3,35.568
+5,Main period,All year,North-west England,correlation,544,0.782,0.74,0.848
+5,Main period,All year,North-west England,mismatch_pct,544,27.803,23.894,32.147
+5,Main period,All year,North-west England,total_diff_pct,544,3.325,-24.326,37.69
+5,Main period,All year,Northern Ireland,correlation,568,0.789,0.755,0.814
+5,Main period,All year,Northern Ireland,mismatch_pct,568,27.479,25.458,32.514
+5,Main period,All year,Northern Ireland,total_diff_pct,568,16.36,-16.658,46.102
+5,Main period,All year,South-east England,correlation,886,0.782,0.73,0.818
+5,Main period,All year,South-east England,mismatch_pct,886,28.399,26.287,31.638
+5,Main period,All year,South-east England,total_diff_pct,886,2.665,-18.182,29.862
+5,Main period,All year,South-west England,correlation,825,0.811,0.784,0.831
+5,Main period,All year,South-west England,mismatch_pct,825,27.471,25.615,30.068
+5,Main period,All year,South-west England,total_diff_pct,825,15.623,-3.985,35.295
+5,Main period,All year,Wales,correlation,874,0.817,0.753,0.848
+5,Main period,All year,Wales,mismatch_pct,874,27.34,24.217,30.979
+5,Main period,All year,Wales,total_diff_pct,874,16.25,-8.162,44.713
+5,Main period,All year,West Scotland,correlation,1542,0.799,0.726,0.842
+5,Main period,All year,West Scotland,mismatch_pct,1542,27.217,23.917,35.897
+5,Main period,All year,West Scotland,total_diff_pct,1542,16.954,-13.841,65.324
+5,Main period,Winter,East England,correlation,1169,0.814,0.729,0.856
+5,Main period,Winter,East England,mismatch_pct,1169,25.978,23.497,31.602
+5,Main period,Winter,East England,total_diff_pct,1169,1.463,-19.936,24.351
+5,Main period,Winter,East Scotland,correlation,1562,0.8,0.7,0.858
+5,Main period,Winter,East Scotland,mismatch_pct,1562,28.778,23.478,33.967
+5,Main period,Winter,East Scotland,total_diff_pct,1562,22.248,-2.639,55.983
+5,Main period,Winter,Everywhere,correlation,12503,0.81,0.711,0.865
+5,Main period,Winter,Everywhere,mismatch_pct,12503,26.646,22.719,33.541
+5,Main period,Winter,Everywhere,total_diff_pct,12503,18.143,-11.698,60.632
+5,Main period,Winter,Ireland,correlation,2798,0.771,0.669,0.837
+5,Main period,Winter,Ireland,mismatch_pct,2798,28.307,24.02,36.116
+5,Main period,Winter,Ireland,total_diff_pct,2798,9.886,-20.493,66.81
+5,Main period,Winter,Midlands and Severn,correlation,817,0.828,0.783,0.859
+5,Main period,Winter,Midlands and Severn,mismatch_pct,817,25.904,22.846,28.544
+5,Main period,Winter,Midlands and Severn,total_diff_pct,817,20.062,1.423,45.152
+5,Main period,Winter,North-east England,correlation,918,0.814,0.739,0.861
+5,Main period,Winter,North-east England,mismatch_pct,918,26.769,23.769,32.617
+5,Main period,Winter,North-east England,total_diff_pct,918,13.121,-7.296,50.812
+5,Main period,Winter,North-west England,correlation,544,0.82,0.756,0.876
+5,Main period,Winter,North-west England,mismatch_pct,544,25.501,21.357,31.339
+5,Main period,Winter,North-west England,total_diff_pct,544,11.798,-22.852,51.481
+5,Main period,Winter,Northern Ireland,correlation,568,0.759,0.707,0.81
+5,Main period,Winter,Northern Ireland,mismatch_pct,568,28.86,25.673,34.189
+5,Main period,Winter,Northern Ireland,total_diff_pct,568,36.147,-16.087,76.156
+5,Main period,Winter,South-east England,correlation,886,0.853,0.805,0.88
+5,Main period,Winter,South-east England,mismatch_pct,886,24.333,21.98,28.065
+5,Main period,Winter,South-east England,total_diff_pct,886,18.582,-6.939,49.661
+5,Main period,Winter,South-west England,correlation,825,0.848,0.813,0.878
+5,Main period,Winter,South-west England,mismatch_pct,825,24.582,22.255,29.673
+5,Main period,Winter,South-west England,total_diff_pct,825,28.906,4.804,57.536
+5,Main period,Winter,Wales,correlation,874,0.839,0.777,0.878
+5,Main period,Winter,Wales,mismatch_pct,874,25.945,21.938,31.131
+5,Main period,Winter,Wales,total_diff_pct,874,33.258,1.464,68.88
+5,Main period,Winter,West Scotland,correlation,1542,0.802,0.712,0.858
+5,Main period,Winter,West Scotland,mismatch_pct,1542,26.293,21.969,36.6
+5,Main period,Winter,West Scotland,total_diff_pct,1542,27.4,-8.829,79.729
+5,Main period,Spring,East England,correlation,1169,0.804,0.702,0.84
+5,Main period,Spring,East England,mismatch_pct,1169,28.057,26.066,33.377
+5,Main period,Spring,East England,total_diff_pct,1169,-5.908,-22.882,10.277
+5,Main period,Spring,East Scotland,correlation,1562,0.792,0.706,0.847
+5,Main period,Spring,East Scotland,mismatch_pct,1562,28.27,24.657,32.618
+5,Main period,Spring,East Scotland,total_diff_pct,1562,5.37,-12.715,32.46
+5,Main period,Spring,Everywhere,correlation,12503,0.812,0.71,0.858
+5,Main period,Spring,Everywhere,mismatch_pct,12503,27.521,24.346,33.558
+5,Main period,Spring,Everywhere,total_diff_pct,12503,3.012,-17.708,35.052
+5,Main period,Spring,Ireland,correlation,2798,0.762,0.653,0.844
+5,Main period,Spring,Ireland,mismatch_pct,2798,29.789,24.697,37.482
+5,Main period,Spring,Ireland,total_diff_pct,2798,-0.013,-23.932,43.094
+5,Main period,Spring,Midlands and Severn,correlation,817,0.835,0.794,0.864
+5,Main period,Spring,Midlands and Severn,mismatch_pct,817,25.846,24.059,28.12
+5,Main period,Spring,Midlands and Severn,total_diff_pct,817,0.685,-8.913,15.472
+5,Main period,Spring,North-east England,correlation,918,0.822,0.769,0.858
+5,Main period,Spring,North-east England,mismatch_pct,918,27.703,24.643,31.622
+5,Main period,Spring,North-east England,total_diff_pct,918,2.778,-10.86,32.091
+5,Main period,Spring,North-west England,correlation,544,0.818,0.761,0.857
+5,Main period,Spring,North-west England,mismatch_pct,544,26.566,23.839,32.208
+5,Main period,Spring,North-west England,total_diff_pct,544,-4.119,-26.586,24.271
+5,Main period,Spring,Northern Ireland,correlation,568,0.814,0.755,0.843
+5,Main period,Spring,Northern Ireland,mismatch_pct,568,27.101,24.763,32.007
+5,Main period,Spring,Northern Ireland,total_diff_pct,568,12.868,-17.101,46.088
+5,Main period,Spring,South-east England,correlation,886,0.823,0.76,0.853
+5,Main period,Spring,South-east England,mismatch_pct,886,27.279,25.105,30.602
+5,Main period,Spring,South-east England,total_diff_pct,886,-1.019,-19.472,23.065
+5,Main period,Spring,South-west England,correlation,825,0.841,0.813,0.864
+5,Main period,Spring,South-west England,mismatch_pct,825,26.642,24.832,28.966
+5,Main period,Spring,South-west England,total_diff_pct,825,5.009,-12.706,22.084
+5,Main period,Spring,Wales,correlation,874,0.834,0.759,0.875
+5,Main period,Spring,Wales,mismatch_pct,874,26.693,23.923,30.754
+5,Main period,Spring,Wales,total_diff_pct,874,9.719,-10.082,34.433
+5,Main period,Spring,West Scotland,correlation,1542,0.823,0.736,0.876
+5,Main period,Spring,West Scotland,mismatch_pct,1542,26.682,22.947,34.555
+5,Main period,Spring,West Scotland,total_diff_pct,1542,17.044,-13.263,57.881
+5,Main period,Summer,East England,correlation,1169,0.705,0.638,0.759
+5,Main period,Summer,East England,mismatch_pct,1169,33.268,30.355,37.527
+5,Main period,Summer,East England,total_diff_pct,1169,-15.481,-29.271,-1.359
+5,Main period,Summer,East Scotland,correlation,1562,0.758,0.661,0.831
+5,Main period,Summer,East Scotland,mismatch_pct,1562,29.793,25.933,34.501
+5,Main period,Summer,East Scotland,total_diff_pct,1562,-2.251,-18.283,22.535
+5,Main period,Summer,Everywhere,correlation,12503,0.742,0.663,0.807
+5,Main period,Summer,Everywhere,mismatch_pct,12503,30.823,26.941,35.875
+5,Main period,Summer,Everywhere,total_diff_pct,12503,-6.314,-25.7,21.294
+5,Main period,Summer,Ireland,correlation,2798,0.734,0.655,0.784
+5,Main period,Summer,Ireland,mismatch_pct,2798,31.433,27.933,37.045
+5,Main period,Summer,Ireland,total_diff_pct,2798,-10.471,-30.036,24.231
+5,Main period,Summer,Midlands and Severn,correlation,817,0.741,0.666,0.804
+5,Main period,Summer,Midlands and Severn,mismatch_pct,817,30.214,27.822,32.794
+5,Main period,Summer,Midlands and Severn,total_diff_pct,817,-4.105,-14.207,8.515
+5,Main period,Summer,North-east England,correlation,918,0.724,0.667,0.776
+5,Main period,Summer,North-east England,mismatch_pct,918,31.271,28.67,33.525
+5,Main period,Summer,North-east England,total_diff_pct,918,-8.69,-19.883,14.399
+5,Main period,Summer,North-west England,correlation,544,0.732,0.659,0.801
+5,Main period,Summer,North-west England,mismatch_pct,544,30.653,26.846,35.073
+5,Main period,Summer,North-west England,total_diff_pct,544,-7.178,-30.295,21.125
+5,Main period,Summer,Northern Ireland,correlation,568,0.768,0.73,0.797
+5,Main period,Summer,Northern Ireland,mismatch_pct,568,27.515,25.98,32.55
+5,Main period,Summer,Northern Ireland,total_diff_pct,568,-0.723,-21.814,24.6
+5,Main period,Summer,South-east England,correlation,886,0.708,0.642,0.782
+5,Main period,Summer,South-east England,mismatch_pct,886,33.413,30.188,38.539
+5,Main period,Summer,South-east England,total_diff_pct,886,-11.804,-29.761,10.645
+5,Main period,Summer,South-west England,correlation,825,0.775,0.715,0.819
+5,Main period,Summer,South-west England,mismatch_pct,825,30.088,28.105,32.694
+5,Main period,Summer,South-west England,total_diff_pct,825,4.837,-11.372,21.563
+5,Main period,Summer,Wales,correlation,874,0.79,0.686,0.833
+5,Main period,Summer,Wales,mismatch_pct,874,28.447,25.91,33.21
+5,Main period,Summer,Wales,total_diff_pct,874,-3.793,-21.563,21.167
+5,Main period,Summer,West Scotland,correlation,1542,0.757,0.688,0.815
+5,Main period,Summer,West Scotland,mismatch_pct,1542,29.561,25.477,36.68
+5,Main period,Summer,West Scotland,total_diff_pct,1542,-0.083,-27.564,46.369
+5,Main period,Autumn,East England,correlation,1169,0.79,0.735,0.827
+5,Main period,Autumn,East England,mismatch_pct,1169,29.107,27.266,33.463
+5,Main period,Autumn,East England,total_diff_pct,1169,-5.639,-18.208,13.551
+5,Main period,Autumn,East Scotland,correlation,1562,0.816,0.742,0.856
+5,Main period,Autumn,East Scotland,mismatch_pct,1562,29.521,25.571,34.669
+5,Main period,Autumn,East Scotland,total_diff_pct,1562,23.326,-2.578,60.0
+5,Main period,Autumn,Everywhere,correlation,12503,0.808,0.742,0.854
+5,Main period,Autumn,Everywhere,mismatch_pct,12503,28.619,24.815,33.998
+5,Main period,Autumn,Everywhere,total_diff_pct,12503,12.466,-15.061,55.007
+5,Main period,Autumn,Ireland,correlation,2798,0.792,0.719,0.855
+5,Main period,Autumn,Ireland,mismatch_pct,2798,29.268,24.846,35.642
+5,Main period,Autumn,Ireland,total_diff_pct,2798,1.398,-22.797,52.767
+5,Main period,Autumn,Midlands and Severn,correlation,817,0.8,0.758,0.839
+5,Main period,Autumn,Midlands and Severn,mismatch_pct,817,28.682,26.492,30.883
+5,Main period,Autumn,Midlands and Severn,total_diff_pct,817,12.794,-2.976,39.085
+5,Main period,Autumn,North-east England,correlation,918,0.811,0.77,0.836
+5,Main period,Autumn,North-east England,mismatch_pct,918,29.284,26.759,33.884
+5,Main period,Autumn,North-east England,total_diff_pct,918,17.594,0.066,56.523
+5,Main period,Autumn,North-west England,correlation,544,0.812,0.758,0.863
+5,Main period,Autumn,North-west England,mismatch_pct,544,27.238,23.09,32.711
+5,Main period,Autumn,North-west England,total_diff_pct,544,12.255,-18.972,57.222
+5,Main period,Autumn,Northern Ireland,correlation,568,0.835,0.788,0.863
+5,Main period,Autumn,Northern Ireland,mismatch_pct,568,26.35,23.836,32.744
+5,Main period,Autumn,Northern Ireland,total_diff_pct,568,20.77,-21.846,52.859
+5,Main period,Autumn,South-east England,correlation,886,0.804,0.751,0.844
+5,Main period,Autumn,South-east England,mismatch_pct,886,28.376,25.816,31.363
+5,Main period,Autumn,South-east England,total_diff_pct,886,8.621,-17.357,40.635
+5,Main period,Autumn,South-west England,correlation,825,0.809,0.77,0.839
+5,Main period,Autumn,South-west England,mismatch_pct,825,28.044,25.659,31.329
+5,Main period,Autumn,South-west England,total_diff_pct,825,23.973,-2.397,47.81
+5,Main period,Autumn,Wales,correlation,874,0.834,0.779,0.867
+5,Main period,Autumn,Wales,mismatch_pct,874,27.81,23.919,31.856
+5,Main period,Autumn,Wales,total_diff_pct,874,26.213,-4.717,59.23
+5,Main period,Autumn,West Scotland,correlation,1542,0.812,0.73,0.862
+5,Main period,Autumn,West Scotland,mismatch_pct,1542,27.224,23.345,36.412
+5,Main period,Autumn,West Scotland,total_diff_pct,1542,22.486,-14.535,80.044
+10,Main period,All year,East England,correlation,296,0.776,0.72,0.814
+10,Main period,All year,East England,mismatch_pct,296,28.398,26.727,32.372
+10,Main period,All year,East England,total_diff_pct,296,-7.556,-20.289,8.483
+10,Main period,All year,East Scotland,correlation,390,0.807,0.731,0.847
+10,Main period,All year,East Scotland,mismatch_pct,390,27.607,24.587,32.076
+10,Main period,All year,East Scotland,total_diff_pct,390,14.516,-4.805,38.77
+10,Main period,All year,Everywhere,correlation,3119,0.799,0.736,0.843
+10,Main period,All year,Everywhere,mismatch_pct,3119,27.47,24.443,32.34
+10,Main period,All year,Everywhere,total_diff_pct,3119,6.752,-15.174,38.532
+10,Main period,All year,Ireland,correlation,692,0.775,0.703,0.832
+10,Main period,All year,Ireland,mismatch_pct,692,28.712,24.811,34.432
+10,Main period,All year,Ireland,total_diff_pct,692,1.73,-20.948,44.536
+10,Main period,All year,Midlands and Severn,correlation,202,0.799,0.77,0.833
+10,Main period,All year,Midlands and Severn,mismatch_pct,202,27.009,25.19,28.262
+10,Main period,All year,Midlands and Severn,total_diff_pct,202,7.225,-3.081,21.258
+10,Main period,All year,North-east England,correlation,231,0.791,0.762,0.826
+10,Main period,All year,North-east England,mismatch_pct,231,27.988,25.872,30.939
+10,Main period,All year,North-east England,total_diff_pct,231,5.33,-6.852,32.504
+10,Main period,All year,North-west England,correlation,137,0.796,0.761,0.856
+10,Main period,All year,North-west England,mismatch_pct,137,26.839,23.014,30.738
+10,Main period,All year,North-west England,total_diff_pct,137,2.207,-25.48,33.273
+10,Main period,All year,Northern Ireland,correlation,140,0.806,0.776,0.826
+10,Main period,All year,Northern Ireland,mismatch_pct,140,26.409,24.598,31.566
+10,Main period,All year,Northern Ireland,total_diff_pct,140,18.341,-11.198,48.164
+10,Main period,All year,South-east England,correlation,222,0.799,0.756,0.826
+10,Main period,All year,South-east England,mismatch_pct,222,27.445,25.596,30.08
+10,Main period,All year,South-east England,total_diff_pct,222,3.097,-17.269,28.136
+10,Main period,All year,South-west England,correlation,205,0.824,0.799,0.842
+10,Main period,All year,South-west England,mismatch_pct,205,26.35,24.908,28.674
+10,Main period,All year,South-west England,total_diff_pct,205,15.181,-1.79,32.179
+10,Main period,All year,Wales,correlation,224,0.827,0.769,0.858
+10,Main period,All year,Wales,mismatch_pct,224,26.464,23.61,30.053
+10,Main period,All year,Wales,total_diff_pct,224,16.328,-11.439,40.889
+10,Main period,All year,West Scotland,correlation,380,0.815,0.748,0.854
+10,Main period,All year,West Scotland,mismatch_pct,380,26.236,23.091,34.009
+10,Main period,All year,West Scotland,total_diff_pct,380,15.788,-16.364,58.831
+10,Main period,Winter,East England,correlation,296,0.825,0.741,0.863
+10,Main period,Winter,East England,mismatch_pct,296,25.211,22.63,30.322
+10,Main period,Winter,East England,total_diff_pct,296,1.387,-16.094,23.53
+10,Main period,Winter,East Scotland,correlation,390,0.817,0.722,0.864
+10,Main period,Winter,East Scotland,mismatch_pct,390,27.487,22.895,32.841
+10,Main period,Winter,East Scotland,total_diff_pct,390,24.025,0.163,55.982
+10,Main period,Winter,Everywhere,correlation,3119,0.822,0.73,0.873
+10,Main period,Winter,Everywhere,mismatch_pct,3119,25.863,22.133,32.347
+10,Main period,Winter,Everywhere,total_diff_pct,3119,18.537,-11.08,57.502
+10,Main period,Winter,Ireland,correlation,692,0.781,0.689,0.846
+10,Main period,Winter,Ireland,mismatch_pct,692,27.5,23.258,34.577
+10,Main period,Winter,Ireland,total_diff_pct,692,10.77,-18.625,66.364
+10,Main period,Winter,Midlands and Severn,correlation,202,0.837,0.796,0.864
+10,Main period,Winter,Midlands and Severn,mismatch_pct,202,25.298,22.434,27.505
+10,Main period,Winter,Midlands and Severn,total_diff_pct,202,20.398,3.436,41.759
+10,Main period,Winter,North-east England,correlation,231,0.825,0.758,0.868
+10,Main period,Winter,North-east England,mismatch_pct,231,26.086,23.281,31.174
+10,Main period,Winter,North-east England,total_diff_pct,231,14.662,-4.061,50.309
+10,Main period,Winter,North-west England,correlation,137,0.823,0.774,0.883
+10,Main period,Winter,North-west England,mismatch_pct,137,24.571,20.903,29.667
+10,Main period,Winter,North-west England,total_diff_pct,137,9.858,-22.895,45.358
+10,Main period,Winter,Northern Ireland,correlation,140,0.771,0.724,0.817
+10,Main period,Winter,Northern Ireland,mismatch_pct,140,27.859,25.301,33.749
+10,Main period,Winter,Northern Ireland,total_diff_pct,140,37.335,-9.658,74.459
+10,Main period,Winter,South-east England,correlation,222,0.861,0.821,0.886
+10,Main period,Winter,South-east England,mismatch_pct,222,23.386,21.568,27.328
+10,Main period,Winter,South-east England,total_diff_pct,222,18.221,-7.29,49.02
+10,Main period,Winter,South-west England,correlation,205,0.857,0.825,0.885
+10,Main period,Winter,South-west England,mismatch_pct,205,23.846,21.639,28.189
+10,Main period,Winter,South-west England,total_diff_pct,205,27.9,6.654,50.726
+10,Main period,Winter,Wales,correlation,224,0.849,0.791,0.887
+10,Main period,Winter,Wales,mismatch_pct,224,25.256,21.509,30.231
+10,Main period,Winter,Wales,total_diff_pct,224,33.785,-4.855,62.813
+10,Main period,Winter,West Scotland,correlation,380,0.815,0.74,0.863
+10,Main period,Winter,West Scotland,mismatch_pct,380,25.242,21.414,34.957
+10,Main period,Winter,West Scotland,total_diff_pct,380,25.251,-12.066,78.211
+10,Main period,Spring,East England,correlation,296,0.819,0.731,0.849
+10,Main period,Spring,East England,mismatch_pct,296,27.071,25.177,31.902
+10,Main period,Spring,East England,total_diff_pct,296,-5.791,-21.581,9.691
+10,Main period,Spring,East Scotland,correlation,390,0.81,0.732,0.86
+10,Main period,Spring,East Scotland,mismatch_pct,390,26.926,23.577,31.14
+10,Main period,Spring,East Scotland,total_diff_pct,390,6.831,-10.968,28.773
+10,Main period,Spring,Everywhere,correlation,3119,0.827,0.734,0.869
+10,Main period,Spring,Everywhere,mismatch_pct,3119,26.481,23.455,32.043
+10,Main period,Spring,Everywhere,total_diff_pct,3119,3.343,-16.561,32.412
+10,Main period,Spring,Ireland,correlation,692,0.774,0.67,0.855
+10,Main period,Spring,Ireland,mismatch_pct,692,28.696,23.705,35.499
+10,Main period,Spring,Ireland,total_diff_pct,692,0.771,-22.201,41.624
+10,Main period,Spring,Midlands and Severn,correlation,202,0.85,0.812,0.871
+10,Main period,Spring,Midlands and Severn,mismatch_pct,202,24.833,23.222,26.691
+10,Main period,Spring,Midlands and Severn,total_diff_pct,202,1.186,-7.638,13.476
+10,Main period,Spring,North-east England,correlation,231,0.832,0.78,0.866
+10,Main period,Spring,North-east England,mismatch_pct,231,26.7,23.692,30.471
+10,Main period,Spring,North-east England,total_diff_pct,231,2.661,-10.093,29.477
+10,Main period,Spring,North-west England,correlation,137,0.83,0.781,0.869
+10,Main period,Spring,North-west England,mismatch_pct,137,25.332,22.806,31.157
+10,Main period,Spring,North-west England,total_diff_pct,137,-4.059,-26.807,19.031
+10,Main period,Spring,Northern Ireland,correlation,140,0.827,0.783,0.854
+10,Main period,Spring,Northern Ireland,mismatch_pct,140,25.686,24.089,30.11
+10,Main period,Spring,Northern Ireland,total_diff_pct,140,14.155,-13.783,44.979
+10,Main period,Spring,South-east England,correlation,222,0.836,0.782,0.86
+10,Main period,Spring,South-east England,mismatch_pct,222,26.267,24.227,29.105
+10,Main period,Spring,South-east England,total_diff_pct,222,1.894,-18.679,21.203
+10,Main period,Spring,South-west England,correlation,205,0.853,0.826,0.875
+10,Main period,Spring,South-west England,mismatch_pct,205,25.555,23.774,27.738
+10,Main period,Spring,South-west England,total_diff_pct,205,4.503,-11.235,20.116
+10,Main period,Spring,Wales,correlation,224,0.848,0.775,0.886
+10,Main period,Spring,Wales,mismatch_pct,224,25.866,23.059,29.654
+10,Main period,Spring,Wales,total_diff_pct,224,9.762,-11.185,29.895
+10,Main period,Spring,West Scotland,correlation,380,0.839,0.754,0.887
+10,Main period,Spring,West Scotland,mismatch_pct,380,25.704,22.199,32.528
+10,Main period,Spring,West Scotland,total_diff_pct,380,15.779,-13.671,54.189
+10,Main period,Summer,East England,correlation,296,0.724,0.663,0.778
+10,Main period,Summer,East England,mismatch_pct,296,31.985,29.196,36.114
+10,Main period,Summer,East England,total_diff_pct,296,-15.505,-28.023,-2.738
+10,Main period,Summer,East Scotland,correlation,390,0.78,0.693,0.846
+10,Main period,Summer,East Scotland,mismatch_pct,390,28.155,24.653,32.717
+10,Main period,Summer,East Scotland,total_diff_pct,390,-1.152,-16.63,17.762
+10,Main period,Summer,Everywhere,correlation,3119,0.761,0.691,0.823
+10,Main period,Summer,Everywhere,mismatch_pct,3119,29.495,25.677,34.21
+10,Main period,Summer,Everywhere,total_diff_pct,3119,-5.575,-24.925,18.446
+10,Main period,Summer,Ireland,correlation,692,0.751,0.678,0.797
+10,Main period,Summer,Ireland,mismatch_pct,692,30.247,26.937,35.368
+10,Main period,Summer,Ireland,total_diff_pct,692,-9.853,-28.368,21.482
+10,Main period,Summer,Midlands and Severn,correlation,202,0.763,0.701,0.817
+10,Main period,Summer,Midlands and Severn,mismatch_pct,202,28.946,26.67,31.208
+10,Main period,Summer,Midlands and Severn,total_diff_pct,202,-3.354,-13.323,6.812
+10,Main period,Summer,North-east England,correlation,231,0.742,0.692,0.791
+10,Main period,Summer,North-east England,mismatch_pct,231,30.014,27.525,32.036
+10,Main period,Summer,North-east England,total_diff_pct,231,-8.6,-18.237,13.743
+10,Main period,Summer,North-west England,correlation,137,0.749,0.693,0.813
+10,Main period,Summer,North-west England,mismatch_pct,137,29.531,25.241,34.282
+10,Main period,Summer,North-west England,total_diff_pct,137,-6.709,-31.125,16.56
+10,Main period,Summer,Northern Ireland,correlation,140,0.787,0.754,0.814
+10,Main period,Summer,Northern Ireland,mismatch_pct,140,26.074,24.681,30.256
+10,Main period,Summer,Northern Ireland,total_diff_pct,140,0.728,-15.641,23.083
+10,Main period,Summer,South-east England,correlation,222,0.73,0.675,0.794
+10,Main period,Summer,South-east England,mismatch_pct,222,32.083,29.075,37.324
+10,Main period,Summer,South-east England,total_diff_pct,222,-10.618,-28.721,10.573
+10,Main period,Summer,South-west England,correlation,205,0.789,0.736,0.83
+10,Main period,Summer,South-west England,mismatch_pct,205,28.698,27.258,31.341
+10,Main period,Summer,South-west England,total_diff_pct,205,2.987,-9.18,19.817
+10,Main period,Summer,Wales,correlation,224,0.806,0.713,0.845
+10,Main period,Summer,Wales,mismatch_pct,224,27.468,24.946,32.203
+10,Main period,Summer,Wales,total_diff_pct,224,-3.05,-24.46,17.442
+10,Main period,Summer,West Scotland,correlation,380,0.778,0.72,0.833
+10,Main period,Summer,West Scotland,mismatch_pct,380,28.234,24.316,34.198
+10,Main period,Summer,West Scotland,total_diff_pct,380,-1.021,-27.483,38.448
+10,Main period,Autumn,East England,correlation,296,0.801,0.75,0.835
+10,Main period,Autumn,East England,mismatch_pct,296,28.199,26.527,32.221
+10,Main period,Autumn,East England,total_diff_pct,296,-5.403,-15.95,13.769
+10,Main period,Autumn,East Scotland,correlation,390,0.829,0.768,0.866
+10,Main period,Autumn,East Scotland,mismatch_pct,390,28.546,24.883,32.836
+10,Main period,Autumn,East Scotland,total_diff_pct,390,26.484,2.395,60.35
+10,Main period,Autumn,Everywhere,correlation,3119,0.82,0.761,0.863
+10,Main period,Autumn,Everywhere,mismatch_pct,3119,27.77,24.037,32.493
+10,Main period,Autumn,Everywhere,total_diff_pct,3119,13.049,-14.352,52.136
+10,Main period,Autumn,Ireland,correlation,692,0.806,0.737,0.863
+10,Main period,Autumn,Ireland,mismatch_pct,692,28.303,24.152,34.123
+10,Main period,Autumn,Ireland,total_diff_pct,692,2.628,-20.474,53.416
+10,Main period,Autumn,Midlands and Severn,correlation,202,0.812,0.773,0.846
+10,Main period,Autumn,Midlands and Severn,mismatch_pct,202,27.886,25.932,29.75
+10,Main period,Autumn,Midlands and Severn,total_diff_pct,202,12.649,-0.367,36.796
+10,Main period,Autumn,North-east England,correlation,231,0.819,0.79,0.843
+10,Main period,Autumn,North-east England,mismatch_pct,231,28.507,26.065,32.269
+10,Main period,Autumn,North-east England,total_diff_pct,231,20.606,2.635,51.215
+10,Main period,Autumn,North-west England,correlation,137,0.825,0.781,0.872
+10,Main period,Autumn,North-west England,mismatch_pct,137,26.125,22.442,31.69
+10,Main period,Autumn,North-west England,total_diff_pct,137,10.471,-21.427,50.135
+10,Main period,Autumn,Northern Ireland,correlation,140,0.848,0.811,0.869
+10,Main period,Autumn,Northern Ireland,mismatch_pct,140,25.437,23.255,31.729
+10,Main period,Autumn,Northern Ireland,total_diff_pct,140,22.943,-15.003,54.901
+10,Main period,Autumn,South-east England,correlation,222,0.814,0.768,0.854
+10,Main period,Autumn,South-east England,mismatch_pct,222,27.407,24.969,30.17
+10,Main period,Autumn,South-east England,total_diff_pct,222,8.843,-16.615,39.219
+10,Main period,Autumn,South-west England,correlation,205,0.82,0.786,0.849
+10,Main period,Autumn,South-west England,mismatch_pct,205,27.006,25.038,29.958
+10,Main period,Autumn,South-west England,total_diff_pct,205,23.877,0.837,43.996
+10,Main period,Autumn,Wales,correlation,224,0.845,0.792,0.877
+10,Main period,Autumn,Wales,mismatch_pct,224,27.02,23.194,30.905
+10,Main period,Autumn,Wales,total_diff_pct,224,27.859,-12.085,55.661
+10,Main period,Autumn,West Scotland,correlation,380,0.826,0.755,0.872
+10,Main period,Autumn,West Scotland,mismatch_pct,380,26.008,22.596,34.638
+10,Main period,Autumn,West Scotland,total_diff_pct,380,20.621,-17.733,74.559
+25,Main period,All year,East England,correlation,45,0.805,0.758,0.835
+25,Main period,All year,East England,mismatch_pct,45,26.486,24.996,30.269
+25,Main period,All year,East England,total_diff_pct,45,-8.995,-18.384,7.297
+25,Main period,All year,East Scotland,correlation,63,0.829,0.776,0.864
+25,Main period,All year,East Scotland,mismatch_pct,63,25.324,22.625,29.322
+25,Main period,All year,East Scotland,total_diff_pct,63,13.466,-2.742,31.462
+25,Main period,All year,Everywhere,correlation,501,0.827,0.772,0.863
+25,Main period,All year,Everywhere,mismatch_pct,501,25.407,22.727,29.324
+25,Main period,All year,Everywhere,total_diff_pct,501,7.204,-13.201,33.316
+25,Main period,All year,Ireland,correlation,112,0.801,0.744,0.853
+25,Main period,All year,Ireland,mismatch_pct,112,26.756,23.324,30.993
+25,Main period,All year,Ireland,total_diff_pct,112,2.787,-15.475,35.04
+25,Main period,All year,Midlands and Severn,correlation,33,0.823,0.801,0.856
+25,Main period,All year,Midlands and Severn,mismatch_pct,33,25.178,23.441,25.946
+25,Main period,All year,Midlands and Severn,total_diff_pct,33,4.975,-0.336,21.97
+25,Main period,All year,North-east England,correlation,37,0.82,0.784,0.84
+25,Main period,All year,North-east England,mismatch_pct,37,25.979,24.275,28.665
+25,Main period,All year,North-east England,total_diff_pct,37,5.777,-4.576,26.858
+25,Main period,All year,North-west England,correlation,23,0.827,0.803,0.875
+25,Main period,All year,North-west England,mismatch_pct,23,24.21,21.205,26.605
+25,Main period,All year,North-west England,total_diff_pct,23,4.583,-17.964,26.446
+25,Main period,All year,Northern Ireland,correlation,22,0.83,0.816,0.842
+25,Main period,All year,Northern Ireland,mismatch_pct,22,24.486,22.516,27.426
+25,Main period,All year,Northern Ireland,total_diff_pct,22,19.203,-1.32,39.648
+25,Main period,All year,South-east England,correlation,36,0.831,0.789,0.85
+25,Main period,All year,South-east England,mismatch_pct,36,25.202,23.766,27.424
+25,Main period,All year,South-east England,total_diff_pct,36,3.284,-15.751,22.719
+25,Main period,All year,South-west England,correlation,35,0.85,0.834,0.864
+25,Main period,All year,South-west England,mismatch_pct,35,24.13,22.827,26.154
+25,Main period,All year,South-west England,total_diff_pct,35,14.017,2.989,25.84
+25,Main period,All year,Wales,correlation,36,0.849,0.815,0.875
+25,Main period,All year,Wales,mismatch_pct,36,24.24,22.551,26.63
+25,Main period,All year,Wales,total_diff_pct,36,16.343,-1.851,33.008
+25,Main period,All year,West Scotland,correlation,59,0.843,0.784,0.873
+25,Main period,All year,West Scotland,mismatch_pct,59,24.345,21.333,31.105
+25,Main period,All year,West Scotland,total_diff_pct,59,14.78,-9.932,52.35
+25,Main period,Winter,East England,correlation,45,0.841,0.762,0.878
+25,Main period,Winter,East England,mismatch_pct,45,24.418,21.308,29.171
+25,Main period,Winter,East England,total_diff_pct,45,1.931,-13.814,22.898
+25,Main period,Winter,East Scotland,correlation,63,0.838,0.758,0.877
+25,Main period,Winter,East Scotland,mismatch_pct,63,25.409,22.11,30.667
+25,Main period,Winter,East Scotland,total_diff_pct,63,24.737,0.966,50.815
+25,Main period,Winter,Everywhere,correlation,501,0.843,0.76,0.888
+25,Main period,Winter,Everywhere,mismatch_pct,501,24.287,20.663,30.226
+25,Main period,Winter,Everywhere,total_diff_pct,501,18.907,-8.126,52.613
+25,Main period,Winter,Ireland,correlation,112,0.803,0.724,0.857
+25,Main period,Winter,Ireland,mismatch_pct,112,26.198,22.045,31.331
+25,Main period,Winter,Ireland,total_diff_pct,112,10.609,-13.61,59.203
+25,Main period,Winter,Midlands and Severn,correlation,33,0.854,0.826,0.877
+25,Main period,Winter,Midlands and Severn,mismatch_pct,33,23.678,21.422,25.561
+25,Main period,Winter,Midlands and Severn,total_diff_pct,33,18.731,8.436,40.48
+25,Main period,Winter,North-east England,correlation,37,0.844,0.78,0.881
+25,Main period,Winter,North-east England,mismatch_pct,37,24.327,22.416,29.281
+25,Main period,Winter,North-east England,total_diff_pct,37,14.343,-0.018,47.087
+25,Main period,Winter,North-west England,correlation,23,0.847,0.803,0.898
+25,Main period,Winter,North-west England,mismatch_pct,23,22.146,19.845,25.532
+25,Main period,Winter,North-west England,total_diff_pct,23,12.774,-13.042,37.482
+25,Main period,Winter,Northern Ireland,correlation,22,0.795,0.757,0.83
+25,Main period,Winter,Northern Ireland,mismatch_pct,22,27.045,22.745,31.382
+25,Main period,Winter,Northern Ireland,total_diff_pct,22,39.169,8.98,66.638
+25,Main period,Winter,South-east England,correlation,36,0.879,0.853,0.902
+25,Main period,Winter,South-east England,mismatch_pct,36,22.108,20.096,24.393
+25,Main period,Winter,South-east England,total_diff_pct,36,18.206,-4.745,40.677
+25,Main period,Winter,South-west England,correlation,35,0.876,0.859,0.895
+25,Main period,Winter,South-west England,mismatch_pct,35,22.047,20.243,24.825
+25,Main period,Winter,South-west England,total_diff_pct,35,27.908,12.184,43.951
+25,Main period,Winter,Wales,correlation,36,0.868,0.829,0.899
+25,Main period,Winter,Wales,mismatch_pct,36,23.881,20.213,27.219
+25,Main period,Winter,Wales,total_diff_pct,36,35.231,3.204,56.202
+25,Main period,Winter,West Scotland,correlation,59,0.841,0.782,0.872
+25,Main period,Winter,West Scotland,mismatch_pct,59,24.31,20.124,32.313
+25,Main period,Winter,West Scotland,total_diff_pct,59,30.911,-4.048,75.832
+25,Main period,Spring,East England,correlation,45,0.838,0.774,0.871
+25,Main period,Spring,East England,mismatch_pct,45,25.165,23.435,28.759
+25,Main period,Spring,East England,total_diff_pct,45,-5.27,-19.607,5.687
+25,Main period,Spring,East Scotland,correlation,63,0.833,0.761,0.882
+25,Main period,Spring,East Scotland,mismatch_pct,63,24.819,22.41,27.873
+25,Main period,Spring,East Scotland,total_diff_pct,63,5.807,-7.583,21.889
+25,Main period,Spring,Everywhere,correlation,501,0.851,0.761,0.889
+25,Main period,Spring,Everywhere,mismatch_pct,501,24.317,21.547,28.994
+25,Main period,Spring,Everywhere,total_diff_pct,501,3.938,-14.862,27.475
+25,Main period,Spring,Ireland,correlation,112,0.804,0.702,0.872
+25,Main period,Spring,Ireland,mismatch_pct,112,26.612,21.818,31.845
+25,Main period,Spring,Ireland,total_diff_pct,112,2.702,-18.983,35.289
+25,Main period,Spring,Midlands and Severn,correlation,33,0.87,0.844,0.891
+25,Main period,Spring,Midlands and Severn,mismatch_pct,33,22.979,21.264,24.352
+25,Main period,Spring,Midlands and Severn,total_diff_pct,33,1.222,-5.228,10.71
+25,Main period,Spring,North-east England,correlation,37,0.858,0.819,0.885
+25,Main period,Spring,North-east England,mismatch_pct,37,24.897,21.805,28.071
+25,Main period,Spring,North-east England,total_diff_pct,37,3.703,-5.865,24.673
+25,Main period,Spring,North-west England,correlation,23,0.857,0.827,0.887
+25,Main period,Spring,North-west England,mismatch_pct,23,23.476,21.356,26.012
+25,Main period,Spring,North-west England,total_diff_pct,23,-3.46,-20.744,14.599
+25,Main period,Spring,Northern Ireland,correlation,22,0.846,0.81,0.873
+25,Main period,Spring,Northern Ireland,mismatch_pct,22,24.186,22.036,26.316
+25,Main period,Spring,Northern Ireland,total_diff_pct,22,15.059,-2.907,35.976
+25,Main period,Spring,South-east England,correlation,36,0.86,0.823,0.879
+25,Main period,Spring,South-east England,mismatch_pct,36,24.402,22.16,27.008
+25,Main period,Spring,South-east England,total_diff_pct,36,-0.35,-19.175,17.463
+25,Main period,Spring,South-west England,correlation,35,0.878,0.862,0.895
+25,Main period,Spring,South-west England,mismatch_pct,35,22.92,21.59,24.738
+25,Main period,Spring,South-west England,total_diff_pct,35,3.367,-8.017,12.76
+25,Main period,Spring,Wales,correlation,36,0.87,0.812,0.903
+25,Main period,Spring,Wales,mismatch_pct,36,23.539,21.599,26.999
+25,Main period,Spring,Wales,total_diff_pct,36,9.088,-6.546,21.928
+25,Main period,Spring,West Scotland,correlation,59,0.866,0.799,0.899
+25,Main period,Spring,West Scotland,mismatch_pct,59,23.701,20.501,28.536
+25,Main period,Spring,West Scotland,total_diff_pct,59,13.61,-8.672,45.317
+25,Main period,Summer,East England,correlation,45,0.761,0.72,0.81
+25,Main period,Summer,East England,mismatch_pct,45,29.851,27.4,33.515
+25,Main period,Summer,East England,total_diff_pct,45,-16.355,-25.207,-7.291
+25,Main period,Summer,East Scotland,correlation,63,0.813,0.734,0.871
+25,Main period,Summer,East Scotland,mismatch_pct,63,25.607,22.229,29.167
+25,Main period,Summer,East Scotland,total_diff_pct,63,-0.66,-11.428,14.121
+25,Main period,Summer,Everywhere,correlation,501,0.793,0.737,0.846
+25,Main period,Summer,Everywhere,mismatch_pct,501,26.958,23.301,31.096
+25,Main period,Summer,Everywhere,total_diff_pct,501,-5.113,-22.397,13.843
+25,Main period,Summer,Ireland,correlation,112,0.784,0.718,0.821
+25,Main period,Summer,Ireland,mismatch_pct,112,27.924,24.717,31.739
+25,Main period,Summer,Ireland,total_diff_pct,112,-9.086,-26.454,14.052
+25,Main period,Summer,Midlands and Severn,correlation,33,0.792,0.744,0.845
+25,Main period,Summer,Midlands and Severn,mismatch_pct,33,26.571,24.704,28.52
+25,Main period,Summer,Midlands and Severn,total_diff_pct,33,-3.333,-9.391,2.503
+25,Main period,Summer,North-east England,correlation,37,0.769,0.747,0.82
+25,Main period,Summer,North-east England,mismatch_pct,37,27.763,25.203,30.058
+25,Main period,Summer,North-east England,total_diff_pct,37,-8.181,-16.563,7.698
+25,Main period,Summer,North-west England,correlation,23,0.789,0.747,0.842
+25,Main period,Summer,North-west England,mismatch_pct,23,26.956,22.86,29.29
+25,Main period,Summer,North-west England,total_diff_pct,23,-9.366,-24.81,10.669
+25,Main period,Summer,Northern Ireland,correlation,22,0.822,0.804,0.839
+25,Main period,Summer,Northern Ireland,mismatch_pct,22,23.645,22.532,25.484
+25,Main period,Summer,Northern Ireland,total_diff_pct,22,3.092,-12.21,21.556
+25,Main period,Summer,South-east England,correlation,36,0.767,0.711,0.802
+25,Main period,Summer,South-east England,mismatch_pct,36,29.111,27.282,35.305
+25,Main period,Summer,South-east England,total_diff_pct,36,-10.187,-29.617,7.414
+25,Main period,Summer,South-west England,correlation,35,0.82,0.784,0.859
+25,Main period,Summer,South-west England,mismatch_pct,35,26.147,24.44,27.761
+25,Main period,Summer,South-west England,total_diff_pct,35,1.912,-6.011,10.2
+25,Main period,Summer,Wales,correlation,36,0.832,0.76,0.865
+25,Main period,Summer,Wales,mismatch_pct,36,24.834,23.127,28.155
+25,Main period,Summer,Wales,total_diff_pct,36,-3.698,-16.203,8.815
+25,Main period,Summer,West Scotland,correlation,59,0.81,0.764,0.863
+25,Main period,Summer,West Scotland,mismatch_pct,59,25.64,22.471,30.967
+25,Main period,Summer,West Scotland,total_diff_pct,59,-1.678,-27.126,25.102
+25,Main period,Autumn,East England,correlation,45,0.823,0.788,0.846
+25,Main period,Autumn,East England,mismatch_pct,45,26.605,25.245,29.79
+25,Main period,Autumn,East England,total_diff_pct,45,-6.24,-13.98,12.548
+25,Main period,Autumn,East Scotland,correlation,63,0.85,0.81,0.878
+25,Main period,Autumn,East Scotland,mismatch_pct,63,25.985,23.355,30.235
+25,Main period,Autumn,East Scotland,total_diff_pct,63,23.752,-0.614,49.861
+25,Main period,Autumn,Everywhere,correlation,501,0.843,0.792,0.877
+25,Main period,Autumn,Everywhere,mismatch_pct,501,25.909,22.362,29.388
+25,Main period,Autumn,Everywhere,total_diff_pct,501,13.887,-11.43,44.906
+25,Main period,Autumn,Ireland,correlation,112,0.832,0.769,0.875
+25,Main period,Autumn,Ireland,mismatch_pct,112,26.371,22.862,30.217
+25,Main period,Autumn,Ireland,total_diff_pct,112,3.891,-13.144,40.028
+25,Main period,Autumn,Midlands and Severn,correlation,33,0.829,0.797,0.861
+25,Main period,Autumn,Midlands and Severn,mismatch_pct,33,26.364,24.627,27.77
+25,Main period,Autumn,Midlands and Severn,total_diff_pct,33,13.177,2.27,37.417
+25,Main period,Autumn,North-east England,correlation,37,0.841,0.809,0.861
+25,Main period,Autumn,North-east England,mismatch_pct,37,26.553,24.89,30.05
+25,Main period,Autumn,North-east England,total_diff_pct,37,21.561,2.63,46.352
+25,Main period,Autumn,North-west England,correlation,23,0.855,0.829,0.878
+25,Main period,Autumn,North-west England,mismatch_pct,23,23.476,20.701,27.447
+25,Main period,Autumn,North-west England,total_diff_pct,23,13.355,-15.183,37.256
+25,Main period,Autumn,Northern Ireland,correlation,22,0.869,0.843,0.879
+25,Main period,Autumn,Northern Ireland,mismatch_pct,22,23.579,21.788,27.474
+25,Main period,Autumn,Northern Ireland,total_diff_pct,22,22.267,-7.929,41.964
+25,Main period,Autumn,South-east England,correlation,36,0.842,0.799,0.874
+25,Main period,Autumn,South-east England,mismatch_pct,36,25.414,23.455,27.124
+25,Main period,Autumn,South-east England,total_diff_pct,36,9.619,-14.496,32.379
+25,Main period,Autumn,South-west England,correlation,35,0.842,0.82,0.869
+25,Main period,Autumn,South-west England,mismatch_pct,35,24.717,22.918,27.733
+25,Main period,Autumn,South-west England,total_diff_pct,35,17.703,5.617,37.662
+25,Main period,Autumn,Wales,correlation,36,0.863,0.826,0.889
+25,Main period,Autumn,Wales,mismatch_pct,36,25.133,21.739,27.264
+25,Main period,Autumn,Wales,total_diff_pct,36,25.626,-2.799,47.49
+25,Main period,Autumn,West Scotland,correlation,59,0.851,0.792,0.887
+25,Main period,Autumn,West Scotland,mismatch_pct,59,24.707,21.202,31.805
+25,Main period,Autumn,West Scotland,total_diff_pct,59,19.109,-12.475,70.123
+50,Main period,All year,East England,correlation,13,0.84,0.785,0.861
+50,Main period,All year,East England,mismatch_pct,13,24.111,22.693,28.468
+50,Main period,All year,East England,total_diff_pct,13,-8.318,-17.539,-0.474
+50,Main period,All year,East Scotland,correlation,15,0.856,0.796,0.886
+50,Main period,All year,East Scotland,mismatch_pct,15,22.866,20.647,26.62
+50,Main period,All year,East Scotland,total_diff_pct,15,11.168,5.299,31.718
+50,Main period,All year,Everywhere,correlation,120,0.854,0.798,0.883
+50,Main period,All year,Everywhere,mismatch_pct,120,23.022,20.83,27.271
+50,Main period,All year,Everywhere,total_diff_pct,120,8.218,-12.19,26.548
+50,Main period,All year,Ireland,correlation,25,0.823,0.777,0.867
+50,Main period,All year,Ireland,mismatch_pct,25,24.375,21.137,28.007
+50,Main period,All year,Ireland,total_diff_pct,25,3.811,-12.621,20.34
+50,Main period,All year,Midlands and Severn,correlation,8,0.856,0.837,0.871
+50,Main period,All year,Midlands and Severn,mismatch_pct,8,22.926,22.247,23.314
+50,Main period,All year,Midlands and Severn,total_diff_pct,8,8.486,1.853,15.78
+50,Main period,All year,North-east England,correlation,9,0.85,0.834,0.875
+50,Main period,All year,North-east England,mismatch_pct,9,23.25,21.062,24.478
+50,Main period,All year,North-east England,total_diff_pct,9,3.78,-4.567,13.602
+50,Main period,All year,North-west England,correlation,5,0.862,0.838,0.882
+50,Main period,All year,North-west England,mismatch_pct,5,21.493,20.608,23.159
+50,Main period,All year,North-west England,total_diff_pct,5,8.358,-8.335,20.52
+50,Main period,All year,Northern Ireland,correlation,6,0.854,0.85,0.868
+50,Main period,All year,Northern Ireland,mismatch_pct,6,22.777,20.678,23.891
+50,Main period,All year,Northern Ireland,total_diff_pct,6,20.962,3.529,33.874
+50,Main period,All year,South-east England,correlation,8,0.862,0.85,0.874
+50,Main period,All year,South-east England,mismatch_pct,8,22.908,21.217,23.628
+50,Main period,All year,South-east England,total_diff_pct,8,8.067,-9.883,22.159
+50,Main period,All year,South-west England,correlation,7,0.872,0.867,0.885
+50,Main period,All year,South-west England,mismatch_pct,7,21.919,21.224,22.641
+50,Main period,All year,South-west England,total_diff_pct,7,11.15,8.176,17.493
+50,Main period,All year,Wales,correlation,11,0.871,0.806,0.89
+50,Main period,All year,Wales,mismatch_pct,11,22.2,20.61,27.555
+50,Main period,All year,Wales,total_diff_pct,11,10.251,-20.757,23.778
+50,Main period,All year,West Scotland,correlation,13,0.862,0.75,0.885
+50,Main period,All year,West Scotland,mismatch_pct,13,21.718,20.138,30.863
+50,Main period,All year,West Scotland,total_diff_pct,13,9.235,-27.03,38.64
+50,Main period,Winter,East England,correlation,13,0.865,0.782,0.897
+50,Main period,Winter,East England,mismatch_pct,13,21.707,19.319,27.361
+50,Main period,Winter,East England,total_diff_pct,13,0.173,-13.467,15.368
+50,Main period,Winter,East Scotland,correlation,15,0.862,0.777,0.891
+50,Main period,Winter,East Scotland,mismatch_pct,15,23.09,20.177,27.576
+50,Main period,Winter,East Scotland,total_diff_pct,15,24.288,7.023,52.925
+50,Main period,Winter,Everywhere,correlation,120,0.863,0.779,0.903
+50,Main period,Winter,Everywhere,mismatch_pct,120,21.968,19.185,27.967
+50,Main period,Winter,Everywhere,total_diff_pct,120,18.129,-8.495,43.958
+50,Main period,Winter,Ireland,correlation,25,0.827,0.756,0.876
+50,Main period,Winter,Ireland,mismatch_pct,25,23.93,20.617,28.336
+50,Main period,Winter,Ireland,total_diff_pct,25,12.713,-10.203,33.267
+50,Main period,Winter,Midlands and Severn,correlation,8,0.882,0.847,0.885
+50,Main period,Winter,Midlands and Severn,mismatch_pct,8,22.598,20.034,23.295
+50,Main period,Winter,Midlands and Severn,total_diff_pct,8,23.475,10.563,34.221
+50,Main period,Winter,North-east England,correlation,9,0.879,0.835,0.903
+50,Main period,Winter,North-east England,mismatch_pct,9,21.317,18.791,23.75
+50,Main period,Winter,North-east England,total_diff_pct,9,10.17,1.983,25.661
+50,Main period,Winter,North-west England,correlation,5,0.867,0.843,0.903
+50,Main period,Winter,North-west England,mismatch_pct,5,19.918,19.292,22.723
+50,Main period,Winter,North-west England,total_diff_pct,5,15.474,-2.623,31.48
+50,Main period,Winter,Northern Ireland,correlation,6,0.825,0.793,0.854
+50,Main period,Winter,Northern Ireland,mismatch_pct,6,25.701,21.197,27.928
+50,Main period,Winter,Northern Ireland,total_diff_pct,6,38.979,14.266,60.819
+50,Main period,Winter,South-east England,correlation,8,0.898,0.888,0.918
+50,Main period,Winter,South-east England,mismatch_pct,8,20.484,18.495,22.026
+50,Main period,Winter,South-east England,total_diff_pct,8,22.042,-0.756,37.314
+50,Main period,Winter,South-west England,correlation,7,0.896,0.888,0.904
+50,Main period,Winter,South-west England,mismatch_pct,7,20.584,19.249,22.349
+50,Main period,Winter,South-west England,total_diff_pct,7,24.279,20.443,32.806
+50,Main period,Winter,Wales,correlation,11,0.884,0.787,0.903
+50,Main period,Winter,Wales,mismatch_pct,11,21.794,18.877,26.004
+50,Main period,Winter,Wales,total_diff_pct,11,26.12,-21.845,41.375
+50,Main period,Winter,West Scotland,correlation,13,0.86,0.702,0.885
+50,Main period,Winter,West Scotland,mismatch_pct,13,22.813,18.4,31.586
+50,Main period,Winter,West Scotland,total_diff_pct,13,15.043,-24.485,57.774
+50,Main period,Spring,East England,correlation,13,0.868,0.816,0.894
+50,Main period,Spring,East England,mismatch_pct,13,22.51,20.962,27.685
+50,Main period,Spring,East England,total_diff_pct,13,-7.77,-18.252,3.425
+50,Main period,Spring,East Scotland,correlation,15,0.861,0.808,0.893
+50,Main period,Spring,East Scotland,mismatch_pct,15,22.969,20.05,24.924
+50,Main period,Spring,East Scotland,total_diff_pct,15,5.47,-1.962,22.949
+50,Main period,Spring,Everywhere,correlation,120,0.878,0.793,0.906
+50,Main period,Spring,Everywhere,mismatch_pct,120,21.811,19.553,26.411
+50,Main period,Spring,Everywhere,total_diff_pct,120,3.254,-12.944,21.013
+50,Main period,Spring,Ireland,correlation,25,0.823,0.741,0.886
+50,Main period,Spring,Ireland,mismatch_pct,25,24.629,19.493,29.323
+50,Main period,Spring,Ireland,total_diff_pct,25,3.817,-15.527,20.468
+50,Main period,Spring,Midlands and Severn,correlation,8,0.894,0.884,0.909
+50,Main period,Spring,Midlands and Severn,mismatch_pct,8,20.555,18.996,21.576
+50,Main period,Spring,Midlands and Severn,total_diff_pct,8,1.794,-1.691,10.538
+50,Main period,Spring,North-east England,correlation,9,0.882,0.86,0.906
+50,Main period,Spring,North-east England,mismatch_pct,9,21.765,19.394,23.61
+50,Main period,Spring,North-east England,total_diff_pct,9,2.411,-10.169,11.571
+50,Main period,Spring,North-west England,correlation,5,0.882,0.873,0.894
+50,Main period,Spring,North-west England,mismatch_pct,5,20.933,19.77,22.072
+50,Main period,Spring,North-west England,total_diff_pct,5,0.304,-10.457,10.883
+50,Main period,Spring,Northern Ireland,correlation,6,0.876,0.864,0.888
+50,Main period,Spring,Northern Ireland,mismatch_pct,6,22.171,20.218,22.836
+50,Main period,Spring,Northern Ireland,total_diff_pct,6,19.795,-0.621,30.233
+50,Main period,Spring,South-east England,correlation,8,0.892,0.865,0.9
+50,Main period,Spring,South-east England,mismatch_pct,8,21.185,19.974,22.893
+50,Main period,Spring,South-east England,total_diff_pct,8,4.833,-10.403,14.803
+50,Main period,Spring,South-west England,correlation,7,0.903,0.889,0.911
+50,Main period,Spring,South-west England,mismatch_pct,7,20.957,20.169,21.281
+50,Main period,Spring,South-west England,total_diff_pct,7,-0.842,-3.491,7.489
+50,Main period,Spring,Wales,correlation,11,0.871,0.829,0.92
+50,Main period,Spring,Wales,mismatch_pct,11,21.494,19.189,25.91
+50,Main period,Spring,Wales,total_diff_pct,11,4.984,-4.346,15.803
+50,Main period,Spring,West Scotland,correlation,13,0.88,0.762,0.9
+50,Main period,Spring,West Scotland,mismatch_pct,13,21.408,20.216,29.909
+50,Main period,Spring,West Scotland,total_diff_pct,13,11.455,-20.676,35.029
+50,Main period,Summer,East England,correlation,13,0.806,0.767,0.849
+50,Main period,Summer,East England,mismatch_pct,13,27.027,24.024,31.069
+50,Main period,Summer,East England,total_diff_pct,13,-16.08,-24.131,-9.058
+50,Main period,Summer,East Scotland,correlation,15,0.837,0.788,0.895
+50,Main period,Summer,East Scotland,mismatch_pct,15,23.018,19.656,25.926
+50,Main period,Summer,East Scotland,total_diff_pct,15,-0.655,-11.632,11.008
+50,Main period,Summer,Everywhere,correlation,120,0.829,0.786,0.87
+50,Main period,Summer,Everywhere,mismatch_pct,120,24.199,21.08,28.68
+50,Main period,Summer,Everywhere,total_diff_pct,120,-4.282,-20.737,6.811
+50,Main period,Summer,Ireland,correlation,25,0.812,0.772,0.846
+50,Main period,Summer,Ireland,mismatch_pct,25,25.214,22.093,29.648
+50,Main period,Summer,Ireland,total_diff_pct,25,-6.474,-23.645,5.785
+50,Main period,Summer,Midlands and Severn,correlation,8,0.821,0.792,0.878
+50,Main period,Summer,Midlands and Severn,mismatch_pct,8,23.67,22.393,25.411
+50,Main period,Summer,Midlands and Severn,total_diff_pct,8,-3.044,-8.623,1.462
+50,Main period,Summer,North-east England,correlation,9,0.816,0.798,0.852
+50,Main period,Summer,North-east England,mismatch_pct,9,24.807,22.66,25.962
+50,Main period,Summer,North-east England,total_diff_pct,9,-9.396,-16.461,3.41
+50,Main period,Summer,North-west England,correlation,5,0.826,0.804,0.843
+50,Main period,Summer,North-west England,mismatch_pct,5,24.166,21.253,25.407
+50,Main period,Summer,North-west England,total_diff_pct,5,-5.358,-16.744,5.356
+50,Main period,Summer,Northern Ireland,correlation,6,0.857,0.844,0.864
+50,Main period,Summer,Northern Ireland,mismatch_pct,6,20.905,20.094,21.925
+50,Main period,Summer,Northern Ireland,total_diff_pct,6,5.101,-6.761,12.088
+50,Main period,Summer,South-east England,correlation,8,0.812,0.796,0.836
+50,Main period,Summer,South-east England,mismatch_pct,8,25.648,24.384,27.471
+50,Main period,Summer,South-east England,total_diff_pct,8,-7.185,-19.997,6.37
+50,Main period,Summer,South-west England,correlation,7,0.859,0.836,0.883
+50,Main period,Summer,South-west England,mismatch_pct,7,23.142,21.374,24.042
+50,Main period,Summer,South-west England,total_diff_pct,7,0.985,-1.941,5.104
+50,Main period,Summer,Wales,correlation,11,0.835,0.79,0.88
+50,Main period,Summer,Wales,mismatch_pct,11,22.736,21.172,29.512
+50,Main period,Summer,Wales,total_diff_pct,11,-9.219,-22.039,1.002
+50,Main period,Summer,West Scotland,correlation,13,0.839,0.797,0.869
+50,Main period,Summer,West Scotland,mismatch_pct,13,23.084,19.894,31.347
+50,Main period,Summer,West Scotland,total_diff_pct,13,-3.176,-36.316,13.396
+50,Main period,Autumn,East England,correlation,13,0.851,0.787,0.868
+50,Main period,Autumn,East England,mismatch_pct,13,24.382,23.472,29.474
+50,Main period,Autumn,East England,total_diff_pct,13,-5.651,-17.946,6.764
+50,Main period,Autumn,East Scotland,correlation,15,0.873,0.817,0.89
+50,Main period,Autumn,East Scotland,mismatch_pct,15,24.071,21.335,27.678
+50,Main period,Autumn,East Scotland,total_diff_pct,15,24.521,15.927,48.583
+50,Main period,Autumn,Everywhere,correlation,120,0.866,0.817,0.897
+50,Main period,Autumn,Everywhere,mismatch_pct,120,23.784,20.224,26.898
+50,Main period,Autumn,Everywhere,total_diff_pct,120,14.194,-13.714,36.304
+50,Main period,Autumn,Ireland,correlation,25,0.858,0.802,0.895
+50,Main period,Autumn,Ireland,mismatch_pct,25,24.932,21.297,26.486
+50,Main period,Autumn,Ireland,total_diff_pct,25,5.983,-14.478,24.769
+50,Main period,Autumn,Midlands and Severn,correlation,8,0.853,0.839,0.869
+50,Main period,Autumn,Midlands and Severn,mismatch_pct,8,24.573,23.521,25.045
+50,Main period,Autumn,Midlands and Severn,total_diff_pct,8,14.76,6.975,30.267
+50,Main period,Autumn,North-east England,correlation,9,0.864,0.84,0.895
+50,Main period,Autumn,North-east England,mismatch_pct,9,23.521,21.802,26.111
+50,Main period,Autumn,North-east England,total_diff_pct,9,15.82,7.034,29.489
+50,Main period,Autumn,North-west England,correlation,5,0.878,0.857,0.898
+50,Main period,Autumn,North-west England,mismatch_pct,5,20.74,19.914,25.307
+50,Main period,Autumn,North-west England,total_diff_pct,5,23.529,-4.173,37.184
+50,Main period,Autumn,Northern Ireland,correlation,6,0.889,0.882,0.896
+50,Main period,Autumn,Northern Ireland,mismatch_pct,6,22.066,20.062,23.351
+50,Main period,Autumn,Northern Ireland,total_diff_pct,6,26.626,2.056,36.251
+50,Main period,Autumn,South-east England,correlation,8,0.871,0.852,0.892
+50,Main period,Autumn,South-east England,mismatch_pct,8,23.01,20.413,23.937
+50,Main period,Autumn,South-east England,total_diff_pct,8,12.387,-8.862,28.887
+50,Main period,Autumn,South-west England,correlation,7,0.866,0.841,0.877
+50,Main period,Autumn,South-west England,mismatch_pct,7,22.668,22.232,24.384
+50,Main period,Autumn,South-west England,total_diff_pct,7,20.393,13.541,26.31
+50,Main period,Autumn,Wales,correlation,11,0.881,0.839,0.908
+50,Main period,Autumn,Wales,mismatch_pct,11,22.304,20.628,28.752
+50,Main period,Autumn,Wales,total_diff_pct,11,15.17,-30.71,36.728
+50,Main period,Autumn,West Scotland,correlation,13,0.879,0.773,0.898
+50,Main period,Autumn,West Scotland,mismatch_pct,13,21.812,19.999,30.825
+50,Main period,Autumn,West Scotland,total_diff_pct,13,19.634,-29.876,53.477

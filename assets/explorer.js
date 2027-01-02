@@ -3,7 +3,7 @@
   const root = document.getElementById("explorer");
   root.classList.add("js");
 
-  const NAMES = {ceh_gear: "CEH-GEAR", haduk_grid: "HadUK-Grid", grad_gb: "GRaD-GB", ceh_gear1hr: "CEH-GEAR1hr", era5: "ERA5", era5_land: "ERA5-Land", radar: "Radar"};
+  const NAMES = {ceh_gear: "CEH-GEAR", haduk_grid: "HadUK-Grid", grad_gb: "GRaD-GB", ceh_gear1hr: "CEH-GEAR1hr", era5: "ERA5", era5_land: "ERA5-Land", radar: "radar"};
   const MEASURES = {
     total_diff_pct: "Difference in total rain",
     mismatch_pct: "Rain that does not match",
@@ -36,15 +36,21 @@
       catchments("Number of wet hours: GRaD-GB against CEH-GEAR1hr", "hour", "grad_gb", "ceh_gear1hr", "wet_hours_pct_diff_pct", ["when", "region"]),
       decades("Wettest day of the year: HadUK-Grid against CEH-GEAR", "wettest_day_diff_pct", ["decade", "place"]),
       decades("Wettest five days in a row: HadUK-Grid against CEH-GEAR", "wettest_five_diff_pct", ["decade", "place"]),
+      squares("Wettest day of the year, UK: ERA5 against HadUK-Grid", "era5", "haduk_grid", "wettest_day_diff_pct", ["place"]),
     ],
     area: [
       catchments("Every hour: GRaD-GB against CEH-GEAR1hr", "hour", "grad_gb", "ceh_gear1hr", "correlation", ["area", "height"]),
       catchments("Every hour: ERA5 against CEH-GEAR1hr", "hour", "era5", "ceh_gear1hr", "correlation", ["area", "height"]),
       catchments("Every day: GRaD-GB against CEH-GEAR", "day", "grad_gb", "ceh_gear", "mismatch_pct", ["area", "height"]),
       decades("Every day: HadUK-Grid against CEH-GEAR, in squares", "mismatch_pct", ["size", "place"]),
+      squares("Every day, UK: radar against HadUK-Grid, in squares", "radar", "haduk_grid", "mismatch_pct", ["size", "place"]),
+      squares("Every day, both islands: radar against ERA5, in squares", "radar", "era5", "mismatch_pct", ["size", "place"]),
     ],
     years: [
       decades("Total rain: HadUK-Grid against CEH-GEAR", "total_diff_pct", ["years", "decade"]),
+      squares("Both islands: radar against ERA5, 2006 to 2016", "radar", "era5", "total_diff_pct", ["years", "place"]),
+      squares("UK: radar against HadUK-Grid, 2006 to 2016", "radar", "haduk_grid", "total_diff_pct", ["years", "place"]),
+      squares("UK: ERA5 against HadUK-Grid, 2006 to 2016", "era5", "haduk_grid", "total_diff_pct", ["years", "place"]),
       decades("Wettest day of the year: HadUK-Grid against CEH-GEAR", "wettest_day_diff_pct", ["years", "decade"]),
       decades("Rain that does not match: HadUK-Grid against CEH-GEAR", "mismatch_pct", ["years", "decade"]),
     ],
@@ -79,7 +85,8 @@
 
   const state = {question: "rain", show: 0, when: ""};
   const choice = () => QUESTIONS[state.question][state.show];
-  const times = () => ({catchments: WHEN, squares: SEASONS, decades: PERIODS})[choice().kind];
+  const times = () => choice().kind === "squares" && choice().measure.startsWith("wettest") ? {"All year": "All year"} // found once a year
+    : ({catchments: WHEN, squares: SEASONS, decades: PERIODS})[choice().kind];
 
   function fromAddress() { // for example #years/0/1980s, so that a view can be shared
     const [q, s, w] = decodeURIComponent(location.hash.slice(1)).split("/");
@@ -125,11 +132,11 @@
     }));
   }
   function yearChart(rows, m) {
-    const f = number(m);
+    const f = number(m), [first, last] = d3.extent(rows, (d) => d.water_year), long = last - first > 20;
     return figure("By region and year", Plot.plot({
       width: chartWidth(), height: 320, marginLeft: 148, marginRight: 18, marginTop: 4, marginBottom: 40, style: style(),
       color: scale(m, rows.map((d) => d.median)), ariaLabel: `${unit(m)}, by region and year`,
-      x: {type: "band", domain: d3.range(1961, 2016), ticks: d3.range(1965, 2016, 10), tickFormat: "d", tickSize: 3, label: "Year starting in October", labelArrow: "none"},
+      x: {type: "band", domain: d3.range(first, last + 1), ticks: long ? d3.range(1965, last + 1, 10) : d3.range(first, last + 1, 2), tickFormat: "d", tickSize: 3, label: "Year starting in October", labelArrow: "none"},
       y: {domain: REGIONS.filter((r) => rows.some((d) => d.region === r)), label: null, tickSize: 0},
       marks: [
         Plot.cell(rows, {x: "water_year", y: "region", fill: "median", inset: 0.4}),

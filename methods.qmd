@@ -5,7 +5,7 @@ description: How the comparison is done, and what it can and cannot show
 
 ## What this can show
 
-Version 0.1.0 compares products with each other. It shows **where and when they disagree**, and by how much. It cannot show which one is right. All four share rain gauges, so two can agree and both be wrong ([record 0003](docs/adr/0003-no-dataset-is-the-truth.md)).
+Version 0.2.0 compares products with each other. It shows **where and when they disagree**, and by how much. It cannot show which one is right. Most share rain gauges, so two can agree and both be wrong ([record 0003](docs/adr/0003-no-dataset-is-the-truth.md)).
 
 This is an exploratory run. It leads to no recommendation, so no threshold for a verdict was set beforehand ([record 0007](docs/adr/0007-rules-before-results.md)).
 
@@ -20,7 +20,7 @@ This is an exploratory run. It leads to no recommendation, so no threshold for a
 An error of one hour or one day in the labels would look like a bad product, so they were tested first.
 
 - British rain days run from 09:00 to 09:00 UTC. The hourly CEH-GEAR1hr adds up to the daily CEH-GEAR only when the day's first hour is the one labelled 10:00. So **hours in CAMELS-GB v2 are labelled by their end**.
-- GRaD-GB and CEH-GEAR1hr agree best with no shift, so they are in step with each other.
+- GRaD-GB, ERA5 and CEH-GEAR1hr agree best with no shift, so they are in step with each other.
 - HadUK-Grid and CEH-GEAR also agree best with no shift.
 
 {{< include results/tables/time-labels.md >}}
@@ -46,15 +46,25 @@ Results are split by season, region, catchment area, average height and type of 
 
 **Regions** are nine groups of neighbouring hydrometric areas, the river areas used to number British gauges.
 
-**Type of rain** is a stand-in for now. For each region and day, the share of catchments with at least 1 mm is worked out from the average of the three daily products:
+**Type of rain** is sorted in two ways, for each region and day.
+
+*Where the rain came from* uses the share of ERA5's rain made by its convection scheme, on days with at least 1 mm in the average of the three daily gauge-based products:
+
+- **Mostly frontal:** under one third.
+- **Frontal and convective:** one third to two thirds.
+- **Mostly convective:** two thirds or more.
+
+*How widely it fell* uses the share of catchments with at least 1 mm:
 
 - **Widespread:** at least 80% are wet.
 - **Mixed:** 50% to 80%.
 - **Patchy:** some, but under 50%.
 
-{{< include results/tables/rain-type-days.md >}}
+{{< include results/tables/kinds-of-day.md >}}
 
-The table shows the share of days of each kind. Patchy days are not the same as convective ones. The edge of a front also gives patchy rain, and a day of many showers can wet a whole region. ERA5 separates convective rain from the rest, and will replace this.
+The table shows the share of days of each kind. The first three columns do not add up to 100%, because the rest are dry or nearly dry.
+
+The limits were set before any results were seen. ERA5 both sorts the days and is tested, so the sorting was checked against [Lamb weather types](https://crudata.uea.ac.uk/cru/data/lwt/), which come from air pressure alone. It behaves as expected. Winds from the north, which bring showers, give mostly convective rain on 53% of wet days. Winds from the south-west, which bring fronts, give it on 18%.
 
 ## Squares
 
@@ -72,9 +82,9 @@ CEH-GEAR is stored in blocks of 365 days, and the block for 2016 includes two lo
 
 Radar and ERA5 cover both islands, and are compared for October 2006 to September 2016.
 
-- **Radar:** the Met Office composite gives a rate every 5 minutes on a 1 km grid. The rates are averaged into 5 km squares and then into hours. An hour needs at least 10 of its 12 rates.
+- **Radar:** the Met Office composite gives a rate every 5 minutes on a 1 km grid. The rates are averaged into 5 km squares and then into hours. An hour needs at least 10 of its 12 rates. More than 92 mm in an hour over a 5 km square is treated as a radar fault, and that hour is left out for 100 km around. 92 mm is the highest hourly total measured at a UK gauge.
 - **ERA5:** each 5 km square takes the value of the ERA5 cell at its centre. ERA5 cells are about 28 by 17 km here, so neighbouring squares often share one value. That makes ERA5 smoother than the others, and its heaviest rain lighter.
-- **Days:** hours are added up from 09:00 to 09:00 UTC. A day with any missing hour is left out for both products.
+- **Days:** hours are added up from 09:00 to 09:00 UTC. A day with any missing hour is left out for both products. Radar has gaps, so its wettest days of the year are not compared.
 - **Independence:** radar amounts are [adjusted to hourly gauges](https://dap.ceda.ac.uk/badc/ukmo-nimrod/doc/nimrod_radar_processing.pdf), with one factor for each radar, at most once a week. Some of those gauges are also in the gauge products. ERA5 does not use these gauges directly.
 - **Ireland** is compared with radar and ERA5 only, until Met Éireann's gauge product can be added. Radar sees less well far from a radar site and behind hills.
 

@@ -244,6 +244,8 @@ def main(data, results, *wanted):
         else:
             both_islands = places(catchments, Path("assets/land.json"))
             single = {str(y): range(y, y + 1) for y in main_years}
+            if "haduk_grid" in (a, b):  # its squares on the border hold rain from the northern side
+                both_islands[both_islands == IRELAND] = NORTHERN_IRELAND
             compare(products, a, b, both_islands, {"Main period": main_years}, single, out)
         print(a, b, flush=True)
 

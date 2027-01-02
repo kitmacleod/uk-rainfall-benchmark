@@ -11,6 +11,7 @@ import gzip
 import io
 import sys
 import tarfile
+import zlib
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timedelta
 from itertools import repeat
@@ -78,7 +79,7 @@ def day_rates(day):
             packed = tar.extractfile(member).read()
             try:
                 when, value, east, north = decode(gzip.decompress(packed))
-            except (EOFError, OSError, ValueError) as error:  # empty or cut short: counts as a gap
+            except (EOFError, OSError, ValueError, zlib.error) as error:  # empty or cut short: counts as a gap
                 print("Left out", member.name, error, flush=True)
                 continue
             out[when] = to_squares(value, east, north)

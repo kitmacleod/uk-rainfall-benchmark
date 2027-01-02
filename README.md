@@ -8,6 +8,7 @@ Which rainfall data should you use for which question? This project compares gau
 
 - [Questions](questions.qmd), and how to [suggest your own](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/issues/new?template=question.yml)
 - [Results](results.qmd), also as [CSV files](results/)
+- [Years and scale](grid.qmd): two gauge products by decade, in squares of 5 to 50 km
 - [Datasets](datasets.qmd): what is tested now and what comes next
 - [Methods](methods.qmd)
 - [Decision records](docs/adr/index.md): why it is done this way
@@ -16,12 +17,14 @@ Which rainfall data should you use for which question? This project compares gau
 
 ## Run it
 
-You need [uv](https://docs.astral.sh/uv/) and about 1 GB of disk. The first command reads 11 GB and keeps only the part it needs.
+You need [uv](https://docs.astral.sh/uv/) and about 3 GB of disk. The first download reads 11 GB and keeps only the part it needs.
 
 ```
 uv sync
 uv run python -m ukrain.camels data        # download and cut, about 15 minutes
 uv run python -m ukrain.agreement data results
+uv run python -m ukrain.grid data 1961 2015   # squares: reads about 15 GB and keeps 1.5 GB, about 20 minutes
+uv run python -m ukrain.grid_scores data results
 uv run python -m ukrain.tables             # rebuild the tables on the results page
 uv run pytest
 ```

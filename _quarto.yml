@@ -5,6 +5,7 @@ project:
     - index.qmd
     - questions.qmd
     - results.qmd
+    - grid.qmd
     - methods.qmd
     - datasets.qmd
     - changelog.qmd
@@ -14,37 +15,54 @@ project:
     - assets/*.json
     - assets/*.js
     - assets/vendor/*
+    - fonts/*
 
 website:
-  title: "Which rainfall data, for which question?"
+  title: "Rainfall benchmark"
   description: "An open comparison of rainfall datasets for the UK and Ireland"
   site-url: https://kitmacleod.github.io/uk-ireland-rainfall-benchmark/
   repo-url: https://github.com/kitmacleod/uk-ireland-rainfall-benchmark
-  page-navigation: false
-  search: true
-  navbar:
-    left:
+  favicon: images/icon.svg
+  search: false
+  sidebar:
+    style: docked
+    collapse-level: 2
+    contents:
+      - text: Explore the results
+        href: index.qmd
+      - text: Rain in catchments
+        href: results.qmd
+      - text: Years and scale
+        href: grid.qmd
       - text: Questions
         href: questions.qmd
-      - text: Results
-        href: results.qmd
       - text: Datasets
         href: datasets.qmd
       - text: Methods
         href: methods.qmd
-      - text: Decisions
+      - text: Design decisions
         href: docs/adr/index.md
       - text: Changelog
         href: changelog.qmd
   page-footer:
-    left: "Code under the MIT licence. Data keep their own licences."
+    left: |
+      Visits are counted with [GoatCounter](https://uk-ireland-rainfall-benchmark.goatcounter.com/), without cookies. Code is under the MIT licence. Data keep their own licences.
     right: "[Code on GitHub](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark)"
+
+lang: en-GB
+author-meta: "Kit Macleod"
+
+filters: [tables.lua]
 
 format:
   html:
     theme:
-      light: cosmo
-      dark: darkly
-    css: assets/explorer.css
+      light: [cosmo, theme.scss]
+      dark: [cosmo, theme.scss, theme-dark.scss]
+    respect-user-color-scheme: true
     toc: true
-lang: en-GB
+    toc-title: On this page
+    include-in-header: goatcounter.html
+    grid:
+      sidebar-width: 230px
+      body-width: 760px

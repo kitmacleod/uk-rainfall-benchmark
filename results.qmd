@@ -1,9 +1,6 @@
 ---
-title: Results
+title: Rain in catchments
 description: Where four rainfall products for Great Britain agree, and where they do not
-format:
-  html:
-    page-layout: full
 ---
 
 Four rainfall products were compared with each other for 671 catchments, from October 2006 to September 2016. All share rain gauges, so this shows **where they disagree, not which one is right** ([methods](methods.qmd)).
@@ -19,16 +16,7 @@ Four rainfall products were compared with each other for 671 catchments, from Oc
 
 Finding 3 has two possible causes, and this comparison cannot separate them. Gauges can miss a local shower that radar sees. Radar also tends to read light rain too high ([Qiu 2026](https://doi.org/10.1016/j.jhydrol.2025.134755)). Gauges that neither product used are needed to settle it.
 
-## Explore
-
-```{=html}
-<div id="explorer" data-base=""><noscript>The interactive map needs JavaScript. The tables on this page give the main numbers.</noscript></div>
-<script src="assets/vendor/d3.min.js"></script>
-<script src="assets/vendor/plot.umd.min.js"></script>
-<script src="assets/explorer.js"></script>
-```
-
-Each dot is a river gauge, and stands for the catchment above it. In the charts, the dot is the median catchment and the bar covers the middle 80%. Patchy, mixed and widespread rain are defined in the [methods](methods.qmd#groups).
+[Explore these results on the map](index.qmd#rain).
 
 ## Tables
 

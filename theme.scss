@@ -1,0 +1,66 @@
+/* The look of Water futures (github.com/kitmacleod/uk-ireland-water-futures), cut to what this site uses. */
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif !default;
+$body-bg: #ffffff !default;
+$body-color: #14303d !default;
+$link-color: #14608f !default;
+$sidebar-bg: #e3eff3 !default;
+$footer-bg: #e3eff3 !default;
+$footer-fg: #14303d !default;
+$font-size-root: 17px !default;
+$h1-font-size: 2.1rem !default;
+$h2-font-size: 1.6rem !default;
+$h3-font-size: 1.25rem !default;
+$h4-font-size: 1rem !default;
+$headings-font-weight: 650 !default;
+
+/*-- scss:rules --*/
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+2C60-2C7F; }
+
+:root {
+  --ink: #14303d; --soft: #4b626d; --paper: #ffffff; --sheet: #e3eff3; --rule: #c4d6dd; --water: #257de0;
+  --less: #c4490c; --middle: #e9ecea; --more: #1b64be; --low: #cce3fd; --high: #0e3d7e;
+  --map-land: #f7f8f7; --map-line: #8fa3ab; --map-sea: #cfe3ea; --range: #9cc4ee;
+}
+
+/* Quarto frame */
+#quarto-sidebar { border-right: 0 !important; }
+.quarto-color-scheme-toggle { min-height: 32px; font-size: .9rem; }
+.quarto-color-scheme-toggle::after { content: "Light or dark"; margin-left: .3rem; }
+.sidebar-title { font-size: 1.35rem; font-weight: 700; line-height: 1.15; }
+.sidebar-title a { color: var(--ink); }
+.sidebar nav[role="doc-toc"] { font-size: .9rem; }
+div.sidebar-item-container .active { color: var(--ink) !important; font-weight: 700; }
+#quarto-sidebar .sidebar-item { margin-top: .55rem; font-size: 1rem; }
+.nav-footer { font-size: .85rem; border-top: 0; }
+.nav-footer-left, .nav-footer-right { max-width: 34rem; text-align: left; }
+:focus-visible { outline: 3px solid var(--water); outline-offset: 2px; }
+main table td, main table th { vertical-align: top; }
+.scroll { overflow-x: auto; margin-bottom: 1rem; }
+
+/* Front page */
+.front #title-block-header .description { display: none; }
+#explorer {
+  h2, h3 { border: 0; padding: 0; color: var(--ink); opacity: 1; }
+  .lede { font-size: 1.15rem; max-width: 62ch; margin-bottom: 1.2rem; }
+  .step { font-size: 1.05rem; font-weight: 650; margin: 0 0 .4rem; display: block; }
+  button { font: inherit; border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink); padding: .4rem .8rem; border-radius: 3px; min-height: 44px; }
+  button:hover { background: var(--sheet); }
+  button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  select { font: inherit; max-width: 100%; min-height: 44px; padding: .4rem; border: 1.5px solid var(--ink); border-radius: 3px; background: var(--paper); color: var(--ink); }
+  svg { max-width: 100%; height: auto; }
+  summary { cursor: pointer; padding: .55rem 0; font-weight: 650; }
+  .hint { color: var(--soft); font-size: .9rem; max-width: 62ch; }
+}
+.questions { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+.choices { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-bottom: 1.25rem; label { max-width: 100%; } }
+.ex-columns { display: grid; grid-template-columns: minmax(300px, 5fr) minmax(0, 6fr); gap: 2rem; align-items: start; }
+.ex-map { margin: 0; > svg { border-radius: 3px; width: 100%; } }
+.ex-key { margin-top: .5rem; }
+.ex-now { background: var(--sheet); border-radius: 3px; padding: .7rem .9rem; margin: 1rem 0 1.2rem; max-width: 62ch; }
+.ex-chart { margin: 0 0 1.1rem; h3 { font-size: 1rem; margin: 0 0 .2rem; } }
+.answer { h2 { font-size: 1.5rem; margin: 0 0 .5rem; } .headline { font-size: 1.2rem; font-weight: 650; line-height: 1.3; max-width: 44ch; } p { max-width: 62ch; } }
+.js .answer[hidden] { display: none; }
+
+@media (max-width: 860px) { .ex-columns { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; } #explorer .lede { font-size: 1.05rem; margin-top: .6rem; } .ex-columns .ex-side { order: -1; } }

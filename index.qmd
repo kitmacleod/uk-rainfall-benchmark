@@ -1,35 +1,71 @@
 ---
 title: "Which rainfall data, for which question?"
-subtitle: "An open comparison of rainfall datasets for the UK and Ireland"
+pagetitle: "Which rainfall data, for which question?"
+description: "See where rainfall datasets for the UK and Ireland agree and differ, by place, season, size of area and decade."
+page-layout: full
 toc: false
+body-classes: front
+include-after-body:
+  - text: |
+      <script src="assets/vendor/d3.min.js"></script>
+      <script src="assets/vendor/plot.umd.min.js"></script>
+      <script src="assets/explorer.js"></script>
 ---
 
-Rainfall datasets for the UK and Ireland do not agree, and the best one depends on the question. This project compares them by season, scale, place and type of rain. It will say which to use, which are as good as each other, and which to avoid.
+```{=html}
+<div id="explorer">
+  <p class="lede">Rainfall datasets for the UK and Ireland do not agree. Choose a question to see where they differ, and by how much. This does not yet show which one is right. <a href="methods.html#what-this-can-show">Why not?</a></p>
+  <h2 class="step" id="question-heading">1. Choose a question</h2>
+  <div class="questions" role="group" aria-labelledby="question-heading">
+    <button type="button" data-question="rain">How much rain falls?</button>
+    <button type="button" data-question="intense">How intense is the rain?</button>
+    <button type="button" data-question="area">How small an area?</button>
+    <button type="button" data-question="years">Which years?</button>
+  </div>
+  <div class="choices">
+    <label><span class="step">2. Choose what to compare</span><select id="ex-show"></select></label>
+    <label><span class="step" id="ex-when-label">3. Choose a season or type of rain</span><select id="ex-when"></select></label>
+  </div>
+  <div class="ex-columns">
+    <div>
+      <figure class="ex-map" id="ex-map"></figure>
+      <div class="ex-key" id="ex-key"></div>
+      <p class="hint" id="ex-key-note"></p>
+      <p class="hint">Dots are river gauges, and stand for the land that drains to them. Squares are 10 km wide. Ireland has no results yet: it comes with ERA5.</p>
+    </div>
+    <div class="ex-side">
+      <section class="answer" id="answer-rain">
+        <h2>How much rain falls?</h2>
+        <p class="headline">The two gauge products nearly agree. Adding radar gives about 11% more rain.</p>
+        <p>GRaD-GB blends radar with gauges. Most of its extra rain falls on days under 5 mm. On days of 20 mm or more, it agrees with CEH-GEAR to about 1%. For totals, the choice between HadUK-Grid and CEH-GEAR rarely matters, except in the Scottish hills.</p>
+        <p><a href="results.html">More on rain in catchments</a></p>
+      </section>
+      <section class="answer" id="answer-intense">
+        <h2>How intense is the rain?</h2>
+        <p class="headline">The heaviest hours are about 5% lighter in GRaD-GB, but 15% heavier on patchy days.</p>
+        <p>GRaD-GB spreads rain over 23% more wet hours than CEH-GEAR1hr. For whole days the gauge products agree closely: the wettest day of the year differs by under 1% in the median square.</p>
+        <p><a href="results.html#main-findings">More on hourly rain</a></p>
+      </section>
+      <section class="answer" id="answer-area">
+        <h2>How small an area?</h2>
+        <p class="headline">The smaller the area, the less the products agree, above all hour by hour.</p>
+        <p>Hourly correlation is 0.97 for catchments over 1,000 km², and 0.89 for those under 50 km². For small catchments, run your analysis with two products and see if the answer changes.</p>
+        <p><a href="grid.html#tables">More on size of area</a></p>
+      </section>
+      <section class="answer" id="answer-years">
+        <h2>Which years?</h2>
+        <p class="headline">HadUK-Grid and CEH-GEAR differ by about 1% in every decade since the 1960s.</p>
+        <p>East Scotland is the exception: its gap has doubled, from 1.8% in the 1960s to 3.6% in 2011 to 2016. Which product is better in a decade needs gauges that neither one used.</p>
+        <p><a href="grid.html">More on years and scale</a></p>
+      </section>
+      <p class="ex-now" id="ex-now" role="status"></p>
+      <div id="ex-charts"></div>
+      <p class="hint">In the charts, the dot is the median place and the bar covers the middle 80%.</p>
+      <details><summary>The same numbers as a table</summary><div class="scroll" id="ex-table"></div></details>
+    </div>
+  </div>
+  <noscript><p>The map and charts need JavaScript. The <a href="results.html">results pages</a> have the main numbers as tables.</p></noscript>
+</div>
+```
 
-::: {.callout-note title="First results, 1 January 2027"}
-Four products have been compared with each other, for 671 catchments over ten years.
-
-- CEH-GEAR and HadUK-Grid give almost the same daily rain.
-- GRaD-GB, which blends radar with gauges, has 11% more than CEH-GEAR in the median catchment. Most of the extra falls on days under 5 mm.
-- On days of 20 mm or more, GRaD-GB and CEH-GEAR agree to about 1%.
-
-This shows where products disagree, not which one is right. [See the results and map](results.qmd).
-:::
-
-## Where things are
-
-- [Questions](questions.qmd): what this sets out to answer, and how to suggest your own
-- [Results](results.qmd): the findings, and a map you can explore
-- [Datasets](datasets.qmd): what is compared now, and what comes next
-- [Methods](methods.qmd): how it is done, and what it cannot show
-- [Decisions](docs/adr/index.md): why it is done this way
-- [Changelog](changelog.qmd): what changed in each version
-
-## What comes next
-
-1. Add ERA5 and its relatives, which many people use, and use them to tell frontal from convective rain.
-2. Add radar and gauges that no product used, which makes it possible to say which product is better, and where.
-3. Add the Met Office's UKV model, for 2022 to 2025.
-4. Run the rain through river models, starting with the GR models and HBV.
-
-To suggest a dataset, or say that a result does not match what you see, [open an issue](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/issues).
+Is your question missing? [Suggest a question]({{< var suggest >}}), or read [what comes next](questions.qmd#what-comes-next).

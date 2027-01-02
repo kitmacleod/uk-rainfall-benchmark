@@ -1,5 +1,6 @@
 """The conditions every result is split by (docs/adr/0010)."""
 import pandas as pd
+from pyproj import Transformer
 
 # Hydrometric areas are numbered around the coast of Great Britain, so each region is a run of them.
 REGIONS = {
@@ -29,10 +30,12 @@ def region(gauge: str | int) -> str:
 
 
 def catchments(topography: pd.DataFrame) -> pd.DataFrame:
-    """Region, size class and height class, one row per gauge."""
+    """Place, size class and height class, one row per gauge. `x` and `y` are on the British National Grid."""
     t = topography.set_index(topography.gauge_id.astype(str))
+    east, north = Transformer.from_crs("EPSG:4326", "EPSG:27700", always_xy=True).transform(
+        t.gauge_lon.to_numpy(), t.gauge_lat.to_numpy())
     return pd.DataFrame({
-        "name": t.gauge_name, "lat": t.gauge_lat, "lon": t.gauge_lon, "area_km2": t.area,
+        "name": t.gauge_name, "lat": t.gauge_lat, "lon": t.gauge_lon, "x": east.round().astype(int), "y": north.round().astype(int), "area_km2": t.area,
         "height_m": t.elev_mean, "region": [region(g) for g in t.index],
         "area": pd.cut(t.area, AREA_EDGES, labels=AREA_NAMES).astype(str),
         "height": pd.cut(t.elev_mean, HEIGHT_EDGES, labels=HEIGHT_NAMES).astype(str),

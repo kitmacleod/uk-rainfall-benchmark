@@ -1,0 +1,18 @@
+/* Dark mode: the same rules as theme.scss with other colours. Both files are loaded, this one last. */
+/*-- scss:defaults --*/
+$body-bg: #0f1d24;
+$body-color: #e6f0f3;
+$link-color: #8ec5f5;
+$sidebar-bg: #182a33;
+$footer-bg: #182a33;
+$footer-fg: #e6f0f3;
+$code-color: #ffb087;
+$code-bg: #182a33;
+
+/*-- scss:rules --*/
+:root {
+  color-scheme: dark;
+  --ink: #e6f0f3; --soft: #a9bdc6; --paper: #0f1d24; --sheet: #1d333e; --rule: #3a5461; --water: #4d9bf0;
+  --less: #ff8a4c; --middle: #35474f; --more: #5aa6f5; --low: #234869; --high: #cce3fd;
+  --map-land: #24353e; --map-line: #7d939d; --map-sea: #0a151a; --range: #39699c;
+}

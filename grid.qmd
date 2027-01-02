@@ -1,0 +1,40 @@
+---
+title: Years and scale
+description: How HadUK-Grid and CEH-GEAR compare by decade, and in squares of 5 to 50 km
+---
+
+Two daily rainfall products built from gauges, HadUK-Grid and CEH-GEAR, were compared on squares across Great Britain and Northern Ireland, from October 1961 to September 2016. This shows **where they disagree, not which one is right** ([methods](methods.qmd#squares)).
+
+## Main findings
+
+1. **The choice between them matters about as little in the 1960s as in the 2010s.** HadUK-Grid has about 1% more rain in the median 10 km square in every decade.
+2. **Place matters more than decade.** Over all years the two differ by more than 5% in one square in six: 36% of squares in East Scotland and 31% in West Scotland, but under 1% in East and South-east England. Mostly the same squares stand out in each decade.
+3. **East Scotland is the exception that changes with time.** Its median gap has doubled, from 1.8% in the 1960s to 3.6% in 2011 to 2016.
+4. **They agree on intense rain too.** The wettest day of the year, and the wettest five days in a row, differ by under 1% in the median square in every decade. In nine years out of ten both have the same wettest day.
+5. **Small areas are less certain.** Rain that does not match falls from 4.3% in squares of 5 km to 1.6% in squares of 50 km.
+
+Agreement is expected, because both use many of the same gauges. Where they differ, the likely causes are which gauges each one used and how it fills the gaps between them, above all on high ground. This comparison cannot separate those.
+
+[Explore these results on the map](index.qmd#years).
+
+## Tables
+
+Brackets hold the middle 80% of squares. A plus sign means that HadUK-Grid has more.
+
+### By decade, in 10 km squares
+
+{{< include results/tables/grid-decades.md >}}
+
+### By size of square, October 1961 to September 2016
+
+{{< include results/tables/grid-sizes.md >}}
+
+## What comes next
+
+ERA5 and radar will be added to the same squares, for Ireland as well. Gauges that neither product used are needed to say which is *better* in a decade.
+
+## Download
+
+- [Scores for every 10 km square](results/grid/haduk_grid-ceh_gear-squares.csv), by decade. Positions are square centres on the British National Grid, in metres
+- [Scores by region, season, decade and size of square](results/grid/haduk_grid-ceh_gear-summary.csv)
+- [Scores by region for each year](results/grid/haduk_grid-ceh_gear-years.csv)

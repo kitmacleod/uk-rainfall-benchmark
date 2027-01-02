@@ -31,7 +31,7 @@ Brackets hold the middle 80% of squares. A plus sign means that HadUK-Grid has m
 
 ## What comes next
 
-ERA5 and radar will be added to the same squares, for Ireland as well. Gauges that neither product used are needed to say which is *better* in a decade.
+[Radar and ERA5](islands.qmd) are compared on the same squares for 2006 to 2016, with Ireland. Gauges that neither product used are needed to say which is *better* in a decade.
 
 ## Download
 

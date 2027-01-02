@@ -2389,10 +2389,10 @@ water_year,region,measure,squares,median,tenth,ninetieth
 1997,East Scotland,wettest_five_diff_pct,386,1.077,-9.587,13.884
 1997,Everywhere,correlation,2294,0.995,0.958,0.999
 1997,Everywhere,mismatch_pct,2294,4.043,2.089,8.948
-1997,Everywhere,same_wettest_day_pct,2293,100.0,0.0,100.0
+1997,Everywhere,same_wettest_day_pct,2294,100.0,0.0,100.0
 1997,Everywhere,total_diff_pct,2294,0.891,-3.257,6.059
-1997,Everywhere,wettest_day_diff_pct,2293,-0.2,-8.868,8.779
-1997,Everywhere,wettest_five_diff_pct,2293,-0.185,-7.775,7.923
+1997,Everywhere,wettest_day_diff_pct,2294,-0.19,-8.859,8.816
+1997,Everywhere,wettest_five_diff_pct,2294,-0.181,-7.771,7.928
 1997,Midlands and Severn,correlation,202,0.998,0.992,0.999
 1997,Midlands and Severn,mismatch_pct,202,3.022,2.027,4.968
 1997,Midlands and Severn,same_wettest_day_pct,202,100.0,0.0,100.0
@@ -2437,10 +2437,10 @@ water_year,region,measure,squares,median,tenth,ninetieth
 1997,Wales,wettest_five_diff_pct,200,-0.099,-5.966,7.507
 1997,West Scotland,correlation,320,0.967,0.926,0.99
 1997,West Scotland,mismatch_pct,320,7.473,4.945,11.044
-1997,West Scotland,same_wettest_day_pct,319,100.0,0.0,100.0
+1997,West Scotland,same_wettest_day_pct,320,100.0,0.0,100.0
 1997,West Scotland,total_diff_pct,320,-0.327,-7.951,5.721
-1997,West Scotland,wettest_day_diff_pct,319,-0.784,-16.374,11.852
-1997,West Scotland,wettest_five_diff_pct,319,-3.019,-15.755,9.104
+1997,West Scotland,wettest_day_diff_pct,320,-0.78,-16.361,11.893
+1997,West Scotland,wettest_five_diff_pct,320,-3.011,-15.75,9.185
 1998,East England,correlation,289,0.998,0.993,0.999
 1998,East England,mismatch_pct,289,2.758,1.72,4.389
 1998,East England,same_wettest_day_pct,289,100.0,0.0,100.0

@@ -21,6 +21,7 @@ AREA_EDGES, AREA_NAMES = [0, 50, 200, 1000, 1e9], ["Under 50", "50 to 200", "200
 HEIGHT_EDGES, HEIGHT_NAMES = [-50, 100, 200, 300, 2000], ["Under 100", "100 to 200", "200 to 300", "Over 300"]
 WET_DAY = 1.0  # mm
 WIDESPREAD, PATCHY = 0.8, 0.5  # share of a region's catchments that are wet
+CONVECTIVE, FRONTAL = 2 / 3, 1 / 3  # share of ERA5's rain made by its convection scheme
 
 
 def region(gauge: str | int) -> str:
@@ -41,14 +42,30 @@ def catchments(topography: pd.DataFrame) -> pd.DataFrame:
     }).rename_axis("gauge")
 
 
-def rain_type(daily: pd.DataFrame, regions: pd.Series) -> pd.DataFrame:
+def rain_spread(daily: pd.DataFrame, regions: pd.Series) -> pd.DataFrame:
     """Label each region's day 'Widespread', 'Mixed', 'Patchy' or 'Dry' from the share of wet catchments.
 
-    `daily` should be the mean of the products, so that no product decides its own days. This is a
-    stand-in for frontal and convective rain, not a measurement of them.
+    `daily` should be the mean of the products, so that no product decides its own days.
     """
     wet = (daily >= WET_DAY).where(daily.notna()).astype("float64")
     share = wet.T.groupby(regions.reindex(daily.columns)).mean().T
     out = pd.DataFrame("Mixed", index=share.index, columns=share.columns)
     return out.mask(share >= WIDESPREAD, "Widespread").mask(share < PATCHY, "Patchy").mask(share == 0, "Dry") \
         .where(share.notna())
+
+
+def rain_origin(total: pd.DataFrame, convective: pd.DataFrame, daily: pd.DataFrame,
+                regions: pd.Series) -> pd.DataFrame:
+    """Label each region's wet day 'Mostly frontal', 'Mixed origin' or 'Mostly convective'.
+
+    `total` and `convective` are ERA5's daily rain. Days are wet when `daily`, the mean of the other
+    products, averages at least 1 mm over the region's catchments.
+    """
+    def by_region(t: pd.DataFrame) -> pd.DataFrame:
+        return t.T.groupby(regions.reindex(t.columns)).mean().T
+
+    rain = by_region(total)
+    share = by_region(convective) / rain.where(rain > 0)
+    wet = (by_region(daily) >= WET_DAY) & share.notna()
+    out = pd.DataFrame("Mixed origin", index=share.index, columns=share.columns)
+    return out.mask(share >= CONVECTIVE, "Mostly convective").mask(share < FRONTAL, "Mostly frontal").where(wet)

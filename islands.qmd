@@ -1,0 +1,49 @@
+---
+title: Radar, ERA5 and Ireland
+description: How the Met Office radar and ERA5 compare across the UK and Ireland, in squares of 5 to 50 km
+---
+
+The Met Office radar and ERA5 both cover the whole of the UK and Ireland. They were compared with each other, and with HadUK-Grid in the UK, from October 2006 to September 2016. This shows **where they disagree, not which one is right** ([methods](methods.qmd#radar-and-era5)).
+
+## Main findings
+
+1. **Radar is not steady from year to year, above all in Ireland.** There it had 30% less rain than ERA5 in 2006 to 2007, and 22% more in 2014 to 2015. West Scotland shows a similar change against HadUK-Grid, from 16% less to 14% more.
+2. **The change is probably in the radar.** ERA5 is 1% to 5% below HadUK-Grid in every year. The Met Office [renewed its radars one by one](https://www.metoffice.gov.uk/research/weather/observations-research/weather-radar-network-renewal), finishing in January 2018, which may be part of the cause. That was not tested here.
+3. **So Ireland's ten-year average misleads.** Radar and ERA5 differ by only 2% there, because the early and late years cancel out.
+4. **ERA5 smooths out the contrast between wet and dry places.** Against HadUK-Grid it has about 14% less rain in West Scotland, Wales and South-west England, and 14% more in East England.
+5. **Radar follows daily rain in the UK better than ERA5 does.** Correlation with HadUK-Grid is 0.90 for radar and 0.85 for ERA5. Radar's totals are 5% higher in the median square, but a square in five differs by more than 20%.
+6. **ERA5's wettest days are too light compared with HadUK-Grid**, by about 22%. They fall on the same date in only four years out of ten.
+
+[Explore these results on the map](index.qmd#years/1/All%20year).
+
+## Tables
+
+Brackets hold the middle 80% of squares. A plus sign means that the first product has more.
+
+### By region, in 10 km squares
+
+{{< include results/tables/short-regions.md >}}
+
+HadUK-Grid stops at the border. Ireland needs a gauge product of its own.
+
+### By year
+
+{{< include results/tables/short-years.md >}}
+
+Values are for the median 10 km square.
+
+### By size of square
+
+{{< include results/tables/short-sizes.md >}}
+
+## What to do with this now
+
+- **Do not use the raw radar composite to look for trends,** or to compare years before and after about 2011.
+- **In Ireland,** there is no gauge check here yet. Treat both products with care.
+- **For heavy rain,** do not rely on ERA5 alone.
+
+## Download
+
+- Scores for every 10 km square: [radar against HadUK-Grid](results/grid/radar-haduk_grid-squares.csv), [ERA5 against HadUK-Grid](results/grid/era5-haduk_grid-squares.csv), [radar against ERA5](results/grid/radar-era5-squares.csv)
+- By region, season and size: [radar against HadUK-Grid](results/grid/radar-haduk_grid-summary.csv), [ERA5 against HadUK-Grid](results/grid/era5-haduk_grid-summary.csv), [radar against ERA5](results/grid/radar-era5-summary.csv)
+- By region and year: [radar against HadUK-Grid](results/grid/radar-haduk_grid-years.csv), [ERA5 against HadUK-Grid](results/grid/era5-haduk_grid-years.csv), [radar against ERA5](results/grid/radar-era5-years.csv)

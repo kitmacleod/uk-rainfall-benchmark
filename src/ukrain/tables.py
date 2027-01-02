@@ -2,17 +2,27 @@
 
     uv run python -m ukrain.tables [--check]
 """
+import re
 import sys
 from pathlib import Path
 
 import pandas as pd
 
-NAMES = {"ceh_gear": "CEH-GEAR", "haduk_grid": "HadUK-Grid", "grad_gb": "GRaD-GB", "ceh_gear1hr": "CEH-GEAR1hr"}
-SPLITS = [("All year", "All days"), *[(s, "All days") for s in ("Winter", "Spring", "Summer", "Autumn")],
-          *[("All year", k) for k in ("Widespread", "Mixed", "Patchy")]]
+from ukrain.agreement import DAILY_PAIRS, HOURLY_PAIRS, SPLITS
+
+NAMES = {"ceh_gear": "CEH-GEAR", "haduk_grid": "HadUK-Grid", "grad_gb": "GRaD-GB", "ceh_gear1hr": "CEH-GEAR1hr",
+         "era5": "ERA5", "era5_land": "ERA5-Land"}
+
+# The pairs that include radar or ERA5, for October 2006 to September 2016.
+SHORT = {"radar-haduk_grid": "Radar against HadUK-Grid", "era5-haduk_grid": "ERA5 against HadUK-Grid",
+         "radar-era5": "Radar against ERA5"}
 
 
 def split_name(season: str, days: str) -> str:
+    if days == "Mixed origin":
+        return "Frontal and convective rain"
+    if days == "Dry":
+        return days
     return season if days == "All days" else f"{days} rain"
 
 
@@ -33,44 +43,47 @@ def build(results: Path) -> dict[str, str]:
     s = pd.read_csv(results / "agreement-summary.csv").rename(columns={"median": "median_"})
     s = s[s.group == "Everywhere"].set_index(["step", "a", "b", "season", "days", "measure"]).sort_index()
 
+    known = {k[:5] for k in s.index}
+
     def get(step: str, a: str, b: str, split: tuple[str, str], measure: str) -> pd.Series:
         return s.loc[(step, a, b, *split, measure)]
 
-    pairs = [("day", "haduk_grid", "ceh_gear"), ("day", "grad_gb", "ceh_gear"), ("day", "grad_gb", "haduk_grid")]
     year = SPLITS[0]
-    overall = []
-    for p in pairs:
-        t = get(*p, year, "total_diff_pct")
-        overall.append([f"{NAMES[p[1]]} against {NAMES[p[2]]}", pct(t.median_),
-                        f"{pct(t.range_low)} to {pct(t.range_high)}", f"{pct(t.tenth)} to {pct(t.ninetieth)}",
-                        f"{get(*p, year, 'mismatch_pct').median_:.1f}%",
-                        f"{get(*p, year, 'correlation').median_:.3f}"])
-    out = {"overall": markdown(["Products, daily", "Difference in total rain", "95% range for that",
-                                "Middle 80% of catchments", "Rain that does not match", "Correlation"], overall)}
-    for name, p in (("daily-haduk", pairs[0]), ("daily-grad", pairs[1])):
-        out[name] = markdown(
+    out = {"overall": markdown(
+        ["Products, daily", "Difference in total rain", "95% range for that", "Middle 80% of catchments",
+         "Rain that does not match", "Correlation"],
+        [[f"{NAMES[a]} against {NAMES[b]}", pct((t := get("day", a, b, year, "total_diff_pct")).median_),
+          f"{pct(t.range_low)} to {pct(t.range_high)}", f"{pct(t.tenth)} to {pct(t.ninetieth)}",
+          f"{get('day', a, b, year, 'mismatch_pct').median_:.1f}%",
+          f"{get('day', a, b, year, 'correlation').median_:.3f}"] for a, b in DAILY_PAIRS])}
+    for a, b in DAILY_PAIRS:
+        p = ("day", a, b)
+        out[f"daily-{a}-{b}"] = markdown(
             ["When", "Difference in total rain", "Rain that does not match", "Correlation"],
             [[split_name(*x), spread(get(*p, x, "total_diff_pct")), f"{get(*p, x, 'mismatch_pct').median_:.1f}%",
-              f"{get(*p, x, 'correlation').median_:.3f}"] for x in SPLITS])
-    h = ("hour", "grad_gb", "ceh_gear1hr")
-    out["hourly"] = markdown(
-        ["When", "Wet hours", "Rain per wet hour", "Heaviest hours", "Correlation"],
-        [[split_name(*x), *[spread(get(*h, x, f"{m}_diff_pct")) for m in ("wet_hours_pct", "wet_intensity", "heaviest")],
-          f"{get(*h, x, 'correlation').median_:.2f}"] for x in SPLITS])
+              f"{get(*p, x, 'correlation').median_:.3f}"] for x in SPLITS if (*p, *x) in known])
+    for a, b in HOURLY_PAIRS:
+        h = ("hour", a, b)
+        out[f"hourly-{a}-{b}"] = markdown(
+            ["When", "Wet hours", "Rain per wet hour", "Heaviest hours", "Correlation"],
+            [[split_name(*x), *[spread(get(*h, x, f"{m}_diff_pct"))
+                                for m in ("wet_hours_pct", "wet_intensity", "heaviest")],
+              f"{get(*h, x, 'correlation').median_:.2f}"] for x in SPLITS if (*h, *x) in known])
     labels = pd.read_csv(results / "time-labels.csv")
     out["time-labels"] = markdown(["Check", "Setting", "Value"],
-                                  [[r.check, r.setting.replace("-", "−"), f"{r.value:.3f}"] for r in labels.itertuples()])
-    kinds = pd.read_csv(results / "rain-type-days.csv").set_index("season")
-    out["rain-type-days"] = markdown(
-        ["Season", *[f"{k}" for k in kinds]],
-        [[x, *[f"{v:.0f}%" for v in kinds.loc[x]]] for x in ("Winter", "Spring", "Summer", "Autumn")])
+                                  [[r.check, re.sub(r" -(?=\d)", " −", r.setting), f"{r.value:.3f}"] for r in labels.itertuples()])
+    kinds = pd.read_csv(results / "kinds-of-day.csv").set_index("season")
+    out["kinds-of-day"] = markdown(
+        ["Season", *[split_name("", k) for k in kinds]], [[x, *[f"{v:.0f}%" for v in kinds.loc[x]]]
+                             for x in ("Winter", "Spring", "Summer", "Autumn")])
     extra = pd.read_csv(results / "extra-rain.csv")
-    size = extra[extra.split.str.startswith("Size")]
-    out["day-size"] = markdown(
-        ["Rain that day, mm", "GRaD-GB against CEH-GEAR", "Share of all rain", "Share of the extra rain"],
-        [[r.value, pct(r.total_diff_pct), f"{r.share_of_rain_pct:.0f}%",
-          f"{r.share_of_extra_pct:.0f}%".replace("-", "−")] for r in size.itertuples()])
-    return out | grid_tables(results / "grid" / "haduk_grid-ceh_gear-summary.csv")
+    for product, rows in extra[extra.split.str.startswith("Size")].groupby("product"):
+        out[f"day-size-{product}"] = markdown(
+            ["Rain that day, mm", f"{NAMES[product]} against CEH-GEAR", "Share of all rain",
+             "Part of the total difference, in points"],
+            [[r.value, pct(r.total_diff_pct), f"{r.share_of_rain_pct:.0f}%",
+              f"{r.points_of_total_pct:+.1f}".replace("-", "−")] for r in rows.itertuples()])
+    return out | grid_tables(results / "grid" / "haduk_grid-ceh_gear-summary.csv") | short_tables(results / "grid")
 
 
 def grid_tables(path: Path) -> dict[str, str]:
@@ -93,6 +106,33 @@ def grid_tables(path: Path) -> dict[str, str]:
             row(name, s[(s.size_km == 10) & (s.period == d)]) for d, name in decades.items()]),
         "grid-sizes": markdown(["Square", *header], [
             row(f"{k} km", s[(s.size_km == k) & (s.period == "All years")]) for k in (5, 10, 25, 50)]),
+    }
+
+
+def short_tables(folder: Path) -> dict[str, str]:
+    """Radar and ERA5 on squares: by region, by size of square and by year."""
+    s = pd.concat(pd.read_csv(folder / f"{p}-summary.csv").assign(pair=p) for p in SHORT)
+    s = s[(s.season == "All year") & (s.period == "Main period")].rename(columns={"median": "median_"})
+    total = s[(s.size_km == 10) & (s.measure == "total_diff_pct")].set_index(["region", "pair"])
+    regions = ["Everywhere", *sorted(set(s.region) - {"Everywhere"})]
+    every = s[s.region == "Everywhere"].set_index(["size_km", "pair", "measure"]).median_
+    years = pd.concat(pd.read_csv(folder / f"{p}-years.csv").assign(pair=p) for p in SHORT)
+    years = years[years.measure == "total_diff_pct"].set_index(["water_year", "region", "pair"])["median"]
+    shown = {"Radar against HadUK-Grid, UK": ("Everywhere", "radar-haduk_grid"),
+             "Radar against HadUK-Grid, West Scotland": ("West Scotland", "radar-haduk_grid"),
+             "Radar against ERA5, Ireland": ("Ireland", "radar-era5"),
+             "ERA5 against HadUK-Grid, UK": ("Everywhere", "era5-haduk_grid")}
+    return {
+        "short-regions": markdown(["Region", *SHORT.values()], [
+            [r, *[spread(total.loc[(r, p)]) if (r, p) in total.index else "No data" for p in SHORT]]
+            for r in regions]),
+        "short-sizes": markdown(
+            ["Square", *[f"{name}: {m}" for name in SHORT.values() for m in ("does not match", "correlation")]], [
+                [f"{k} km", *[text for p in SHORT for text in (
+                    f"{every[k, p, 'mismatch_pct']:.1f}%", f"{every[k, p, 'correlation']:.2f}")]]
+                for k in (5, 10, 25, 50)]),
+        "short-years": markdown(["October to September", *shown], [
+            [f"{y} to {y + 1}", *[pct(years[(y, *k)]) for k in shown.values()]] for y in range(2006, 2016)]),
     }
 
 

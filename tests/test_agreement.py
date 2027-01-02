@@ -74,7 +74,7 @@ def test_small_groups_are_left_out_of_the_summary():
 def test_extra_rain_adds_up_to_the_total_difference():
     h = hourly(days=60)
     days = agreement.to_days(h).iloc[:-1]
-    d = {"ceh_gear": days, "haduk_grid": days, "grad_gb": days * 1.1, "era5": days * 0.9, "era5_land": days}
+    d = {"ceh_gear": days, "haduk_grid": days, "grad_gb": days * 1.1, "era5": days * 0.9}
     info = pd.DataFrame({"region": [groups.region(g) for g in GAUGES]}, index=GAUGES)
     size = agreement.extra_rain(d, info).query("split.str.startswith('Size')", engine="python")
     assert size[size["product"] == "grad_gb"].points_of_total_pct.sum() == pytest.approx(10)

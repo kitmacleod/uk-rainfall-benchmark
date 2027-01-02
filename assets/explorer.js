@@ -28,7 +28,6 @@
       squares("UK: radar against HadUK-Grid", "radar", "haduk_grid", "total_diff_pct", ["when", "place"]),
       squares("UK: ERA5 against HadUK-Grid", "era5", "haduk_grid", "total_diff_pct", ["when", "place"]),
       catchments("Weather model: ERA5 against CEH-GEAR", "day", "era5", "ceh_gear", "total_diff_pct", ["when", "region"]),
-      catchments("Weather model: ERA5-Land against CEH-GEAR", "day", "era5_land", "ceh_gear", "total_diff_pct", ["when", "region"]),
     ],
     intense: [
       catchments("Heaviest hours: GRaD-GB against CEH-GEAR1hr", "hour", "grad_gb", "ceh_gear1hr", "heaviest_diff_pct", ["when", "region"]),

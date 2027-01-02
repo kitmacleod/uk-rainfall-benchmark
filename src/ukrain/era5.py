@@ -31,13 +31,13 @@ DATASETS = {
 }
 
 
-def requests() -> dict[str, tuple[str, dict]]:
+def requests(names=("era5",)) -> dict[str, tuple[str, dict]]:
     """File name, dataset and request. ERA5-Land allows about three months at a time.
 
     The last request has only the ten hours that complete the last rain day before the locked years.
     """
     out = {}
-    for name, (dataset, months, extra) in DATASETS.items():
+    for name, (dataset, months, extra) in ((n, DATASETS[n]) for n in names):
         for first in pd.date_range("2006-10-01", "2016-09-30", freq="MS"):
             if first != camels.START and (first.month - 1) % months:
                 continue
@@ -144,7 +144,7 @@ def average(raw: Path, name: str, shapes: dict[str, shapely.Geometry]) -> dict[s
 def main(data: Path) -> None:
     download(data / "raw")
     shapes = catchment_shapes(data)
-    for name, stem in (("era5", "era5"), ("era5land", "era5_land")):
+    for name, stem in (("era5", "era5"),):  # ERA5-Land, ("era5land", "era5_land"), follows in a later version
         for v, table in average(data / "raw", name, shapes).items():
             file = f"{stem}.parquet" if v == "tp" else f"{stem}_convective.parquet"
             table.astype("float32").to_parquet(data / file)

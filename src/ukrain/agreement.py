@@ -20,7 +20,7 @@ TOP_SHARE = 0.001  # the heaviest 0.1% of hours, about 9 hours a year
 MIN_DAYS = 30  # fewest shared days for a catchment to count in a group
 MIN_CATCHMENTS = 10
 DAILY_PAIRS = [("haduk_grid", "ceh_gear"), ("grad_gb", "ceh_gear"), ("grad_gb", "haduk_grid"),
-               ("era5", "ceh_gear"), ("era5", "grad_gb"), ("era5_land", "ceh_gear"), ("era5_land", "era5")]
+               ("era5", "ceh_gear"), ("era5", "grad_gb")]
 HOURLY_PAIRS = [("grad_gb", "ceh_gear1hr"), ("era5", "ceh_gear1hr"), ("era5", "grad_gb")]
 SPLITS = [(s, "All days") for s in ("All year", "Winter", "Spring", "Summer", "Autumn")]
 SPLITS += [("All year", k) for k in ("Mostly frontal", "Mixed origin", "Mostly convective",
@@ -36,7 +36,7 @@ def load(data: Path) -> dict[str, pd.DataFrame]:
         for f in sorted((data / step).glob("*.parquet")):
             for product, series in pd.read_parquet(f).items():
                 tables.setdefault(product, {})[f.stem] = series
-    for product in ("era5", "era5_land", "era5_convective"):
+    for product in ("era5", "era5_convective"):
         tables[product] = pd.read_parquet(data / f"{product}.parquet")
     shared = sorted(set.intersection(*(set(t) for t in tables.values())), key=int)
     return {p: pd.DataFrame({g: t[g] for g in shared}) for p, t in tables.items()}
@@ -85,7 +85,7 @@ def _wetness(v: np.ndarray, missing: np.ndarray) -> dict[str, np.ndarray]:
 def daily_tables(t: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     """The daily products. CEH-GEAR1hr is left out, because its days are CEH-GEAR's."""
     days = {"ceh_gear": t["ceh_gear"], "haduk_grid": t["haduk_grid"],
-            **{p: to_days(t[p]) for p in ("grad_gb", "era5", "era5_land") if p in t}}
+            **{p: to_days(t[p]) for p in ("grad_gb", "era5") if p in t}}
     index = days["ceh_gear"].index
     return {k: v.reindex(index) for k, v in days.items()}
 
@@ -210,7 +210,7 @@ def check_labels(t: dict[str, pd.DataFrame]) -> pd.DataFrame:
     """Which hour label starts a rain day, and whether the hourly products are in step."""
     rows = []
     gear1, grad = t["ceh_gear1hr"], t["grad_gb"]
-    for product, name in (("era5", "ERA5"), ("era5_land", "ERA5-Land")):
+    for product, name in (("era5", "ERA5"),):
         for lag in range(-2, 3):
             rows.append((f"{name} v CEH-GEAR1hr, correlation", f"{name} moved {lag:+d} h",
                          float(t[product].shift(lag).corrwith(gear1).median())))

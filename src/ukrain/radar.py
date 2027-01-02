@@ -76,10 +76,11 @@ def day_rates(day):
     with tarfile.open(fileobj=io.BytesIO(raw)) as tar:
         for member in tar:
             packed = tar.extractfile(member).read()
-            if packed[:2] != b"\x1f\x8b":  # a few files hold something else, and count as gaps
-                print("Not a radar file:", member.name, packed[:8], flush=True)
+            try:
+                when, value, east, north = decode(gzip.decompress(packed))
+            except (EOFError, OSError, ValueError) as error:  # empty or cut short: counts as a gap
+                print("Left out", member.name, error, flush=True)
                 continue
-            when, value, east, north = decode(gzip.decompress(packed))
             out[when] = to_squares(value, east, north)
     return out
 

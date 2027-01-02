@@ -1,9 +1,6 @@
 ---
 title: Years and scale
 description: How HadUK-Grid and CEH-GEAR compare by decade, and in squares of 5 to 50 km
-format:
-  html:
-    page-layout: full
 ---
 
 Two daily rainfall products built from gauges, HadUK-Grid and CEH-GEAR, were compared on squares across Great Britain and Northern Ireland, from October 1961 to September 2016. This shows **where they disagree, not which one is right** ([methods](methods.qmd#squares)).
@@ -18,16 +15,7 @@ Two daily rainfall products built from gauges, HadUK-Grid and CEH-GEAR, were com
 
 Agreement is expected, because both use many of the same gauges. Where they differ, the likely causes are which gauges each one used and how it fills the gaps between them, above all on high ground. This comparison cannot separate those.
 
-## Explore
-
-```{=html}
-<div id="grid-explorer" data-base=""><noscript>The interactive map needs JavaScript. The tables on this page give the main numbers.</noscript></div>
-<script src="assets/vendor/d3.min.js"></script>
-<script src="assets/vendor/plot.umd.min.js"></script>
-<script src="assets/grid.js"></script>
-```
-
-Colours keep the same scale whichever years you choose, so maps can be compared. Darker colours at the ends of the scale include anything beyond it.
+[Explore these results on the map](index.qmd#years).
 
 ## Tables
 

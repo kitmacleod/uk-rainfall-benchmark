@@ -1,672 +1,672 @@
-gauge,name,lat,lon,area_km2,height_m,region,area,height
-10002,Ugie at Inverugie,57.53,-1.83,325.72,87,East Scotland,"200 to 1,000",Under 100
-10003,Ythan at Ellon,57.36,-2.09,532.29,108,East Scotland,"200 to 1,000",100 to 200
-1001,Wick at Tarroul,58.48,-3.27,158.18,80,East Scotland,50 to 200,Under 100
-101002,Medina at Shide,50.69,-1.29,30.61,60,South-east England,Under 50,Under 100
-101005,Eastern Yar at Budbridge,50.65,-1.25,24.31,92,South-east England,Under 50,Under 100
-102001,Cefni at Bodffordd,53.27,-4.36,21.01,68,Wales,Under 50,Under 100
-106001,Creed at Creed Bridge,58.2,-6.42,44.93,100,West Scotland,Under 50,Under 100
-107001,Durkadale at Durkadale,59.11,-3.23,19.6,99,West Scotland,Under 50,Under 100
-11001,Don at Parkhill,57.22,-2.19,1269.16,262,East Scotland,"Over 1,000",200 to 300
-11003,Don at Bridge of Alford,57.24,-2.72,509.94,408,East Scotland,"200 to 1,000",Over 300
-11004,Urie at Pitcaple,57.32,-2.46,195.44,206,East Scotland,50 to 200,200 to 300
-12001,Dee at Woodend,57.05,-2.6,1380.05,512,East Scotland,"Over 1,000",Over 300
-12002,Dee at Park,57.08,-2.34,1833.21,447,East Scotland,"Over 1,000",Over 300
-12005,Muick at Invermuick,57.04,-3.05,109.38,592,East Scotland,50 to 200,Over 300
-12006,Gairn at Invergairn,57.06,-3.07,145.91,557,East Scotland,50 to 200,Over 300
-12007,Dee at Mar Lodge,56.99,-3.49,291.99,682,East Scotland,"200 to 1,000",Over 300
-12008,Feugh at Heugh Head,57.03,-2.52,232.85,330,East Scotland,"200 to 1,000",Over 300
-12009,Water of Dye at Charr,56.94,-2.62,42.04,420,East Scotland,Under 50,Over 300
-13001,Bervie at Inverbervie,56.85,-2.29,124.47,149,East Scotland,50 to 200,100 to 200
-13004,Prosen Water at Prosen Bridge,56.71,-2.99,107.52,431,East Scotland,50 to 200,Over 300
-13005,Lunan Water at Kirkton Mill,56.64,-2.56,128.92,97,East Scotland,50 to 200,Under 100
-13007,North Esk at Logie Mill,56.77,-2.49,747.04,311,East Scotland,"200 to 1,000",Over 300
-13008,South Esk at Brechin,56.73,-2.66,489.69,342,East Scotland,"200 to 1,000",Over 300
-14001,Eden at Kemback,56.33,-2.95,308.74,109,East Scotland,"200 to 1,000",100 to 200
-14002,Dighty Water at Balmossie Mill,56.48,-2.85,127.62,147,East Scotland,50 to 200,100 to 200
-14005,Motray Water at St Michaels,56.39,-2.91,58.3,80,East Scotland,50 to 200,Under 100
-15006,Tay at Ballathie,56.51,-3.39,4586.78,411,East Scotland,"Over 1,000",Over 300
-15007,Tay at Pitnacree,56.66,-3.76,1149.08,467,East Scotland,"Over 1,000",Over 300
-15010,Isla at Wester Cardean,56.61,-3.15,363.77,362,East Scotland,"200 to 1,000",Over 300
-15011,Lyon at Comrie Bridge,56.61,-3.98,388.33,552,East Scotland,"200 to 1,000",Over 300
-15012,Tummel at Pitlochry,56.7,-3.72,1666.32,485,East Scotland,"Over 1,000",Over 300
-15013,Almond at Almondbank,56.42,-3.51,173.3,408,East Scotland,50 to 200,Over 300
-15014,Ardle at Kindrogan,56.75,-3.54,105.53,508,East Scotland,50 to 200,Over 300
-15016,Tay at Kenmore,56.6,-3.99,598.28,446,East Scotland,"200 to 1,000",Over 300
-15021,Lunan Burn at Mill Bank,56.55,-3.33,94.45,180,East Scotland,50 to 200,100 to 200
-15023,Braan at Hermitage,56.56,-3.61,210.71,408,East Scotland,"200 to 1,000",Over 300
-15024,Dochart at Killin,56.46,-4.33,232.57,443,East Scotland,"200 to 1,000",Over 300
-15025,Ericht at Craighall,56.61,-3.35,437.4,452,East Scotland,"200 to 1,000",Over 300
-15030,Dean Water at Dean Bridge,56.6,-3.15,244.32,131,East Scotland,"200 to 1,000",100 to 200
-15039,Tilt at Marble Lodge,56.82,-3.82,166.43,675,East Scotland,50 to 200,Over 300
-16001,Earn at Kinkell Bridge,56.33,-3.73,584.66,315,East Scotland,"200 to 1,000",Over 300
-16003,Ruchill Water at Cultybraggan,56.36,-4.0,101.07,395,East Scotland,50 to 200,Over 300
-16004,Earn at Forteviot Bridge,56.35,-3.55,783.89,274,East Scotland,"200 to 1,000",200 to 300
-17001,Carron at Headswood,56.02,-3.88,121.14,244,East Scotland,50 to 200,200 to 300
-17003,Bonny Water at Bonnybridge,56.0,-3.89,51.49,111,East Scotland,50 to 200,100 to 200
-17004,Ore at Balfour Mains,56.18,-3.08,159.19,125,East Scotland,50 to 200,100 to 200
-17005,Avon at Polmonthill,56.0,-3.68,194.81,161,East Scotland,50 to 200,100 to 200
-17015,North Queich at Lathro,56.22,-3.43,24.6,249,East Scotland,Under 50,200 to 300
-17018,Greens Burn at Damleys Cottage,56.22,-3.36,10.35,169,East Scotland,Under 50,100 to 200
-18001,Allan Water at Kinbuck,56.23,-3.95,160.28,245,East Scotland,50 to 200,200 to 300
-18002,Devon at Glenochil,56.14,-3.84,178.69,288,East Scotland,50 to 200,200 to 300
-18003,Teith at Bridge of Teith,56.19,-4.06,515.62,338,East Scotland,"200 to 1,000",Over 300
-18008,Leny at Anie,56.26,-4.29,192.41,420,East Scotland,50 to 200,Over 300
-18010,Forth at Gargunnock,56.13,-4.07,391.3,143,East Scotland,"200 to 1,000",100 to 200
-18011,Forth at Craigforth,56.14,-3.97,1027.65,240,East Scotland,"Over 1,000",200 to 300
-18014,Bannock Burn at Bannockburn,56.1,-3.91,25.37,179,East Scotland,Under 50,100 to 200
-18017,Monachyle Burn at Balquhidder,56.37,-4.47,6.92,505,East Scotland,Under 50,Over 300
-18018,Kirkton Burn at Balquhidder,56.37,-4.38,7.01,544,East Scotland,Under 50,Over 300
-19001,Almond at Craigiehall,55.96,-3.34,379.52,177,East Scotland,"200 to 1,000",100 to 200
-19006,Water of Leith at Murrayfield,55.95,-3.24,102.27,229,East Scotland,50 to 200,200 to 300
-19010,Braid Burn at Liberton,55.92,-3.17,15.4,190,East Scotland,Under 50,100 to 200
-19017,Gogar Burn at Turnhouse,55.95,-3.35,40.31,112,East Scotland,Under 50,100 to 200
-19020,Almond at Whitburn,55.87,-3.68,32.03,210,East Scotland,Under 50,200 to 300
-20002,West Peffer Burn at Luffness,56.02,-2.82,25.51,32,East Scotland,Under 50,Under 100
-20003,Tyne at Spilmersford,55.91,-2.87,162.77,195,East Scotland,50 to 200,100 to 200
-20007,Gifford Water at Lennoxlove,55.94,-2.78,67.77,221,East Scotland,50 to 200,200 to 300
-2001,Helmsdale at Kilphedir,58.14,-3.7,553.23,213,East Scotland,"200 to 1,000",200 to 300
-2002,Brora at Bruachrobie,58.01,-3.88,423.48,259,East Scotland,"200 to 1,000",200 to 300
-21003,Tweed at Peebles,55.65,-3.18,698.13,355,East Scotland,"200 to 1,000",Over 300
-21006,Tweed at Boleside,55.59,-2.8,1505.54,358,East Scotland,"Over 1,000",Over 300
-21008,Teviot at Ormiston Mill,55.55,-2.47,1121.54,239,East Scotland,"Over 1,000",200 to 300
-21009,Tweed at Norham,55.72,-2.16,4398.76,264,East Scotland,"Over 1,000",200 to 300
-21011,Yarrow Water at Philiphaugh,55.54,-2.89,232.45,411,East Scotland,"200 to 1,000",Over 300
-21012,Teviot at Hawick,55.43,-2.76,324.42,283,East Scotland,"200 to 1,000",200 to 300
-21013,Gala Water at Galashiels,55.63,-2.83,205.44,340,East Scotland,"200 to 1,000",Over 300
-21015,Leader Water at Earlston,55.64,-2.69,239.12,292,East Scotland,"200 to 1,000",200 to 300
-21016,Eye Water at Eyemouth Mill,55.87,-2.09,118.86,150,East Scotland,50 to 200,100 to 200
-21017,Ettrick Water at Brockhoperig,55.41,-3.21,38.59,470,East Scotland,Under 50,Over 300
-21018,Lyne Water at Lyne Station,55.65,-3.26,173.99,304,East Scotland,50 to 200,Over 300
-21022,Whiteadder Water at Hutton Castle,55.79,-2.19,502.23,236,East Scotland,"200 to 1,000",200 to 300
-21023,Leet Water at Coldstream,55.65,-2.26,112.95,88,East Scotland,50 to 200,Under 100
-21024,Jed Water at Jedburgh,55.48,-2.55,139.95,253,East Scotland,50 to 200,200 to 300
-21026,Tima Water at Deephope,55.41,-3.14,30.99,389,East Scotland,Under 50,Over 300
-21027,Blackadder Water at Mouth Bridge,55.77,-2.28,155.34,195,East Scotland,50 to 200,100 to 200
-22001,Coquet at Morwick,55.33,-1.63,578.25,225,North-east England,"200 to 1,000",200 to 300
-22006,Blyth at Hartford Bridge,55.11,-1.62,273.67,115,North-east England,"200 to 1,000",100 to 200
-22007,Wansbeck at Mitford,55.17,-1.73,282.01,182,North-east England,"200 to 1,000",100 to 200
-22009,Coquet at Rothbury,55.31,-1.9,345.98,284,North-east England,"200 to 1,000",200 to 300
-23001,Tyne at Bywell,54.95,-1.94,2172.36,286,North-east England,"Over 1,000",200 to 300
-23004,South Tyne at Haydon Bridge,54.98,-2.23,749.89,350,North-east England,"200 to 1,000",Over 300
-23006,South Tyne at Featherstone,54.94,-2.51,323.05,429,North-east England,"200 to 1,000",Over 300
-23007,Derwent at Rowlands Gill,54.92,-1.74,243.99,281,North-east England,"200 to 1,000",200 to 300
-23008,Rede at Rede Bridge,55.14,-2.21,345.19,284,North-east England,"200 to 1,000",200 to 300
-23011,Kielder Burn at Kielder,55.25,-2.56,58.59,408,North-east England,50 to 200,Over 300
-23016,Ouse Burn at Crag Hall,55.0,-1.6,53.62,72,North-east England,50 to 200,Under 100
-24001,Wear at Sunderland Bridge,54.73,-1.59,661.18,301,North-east England,"200 to 1,000",Over 300
-24003,Wear at Stanhope,54.75,-2.03,173.5,472,North-east England,50 to 200,Over 300
-24004,Bedburn Beck at Bedburn,54.68,-1.82,74.12,316,North-east England,50 to 200,Over 300
-24005,Browney at Burnhall,54.74,-1.6,178.99,197,North-east England,50 to 200,100 to 200
-25001,Tees at Darlington Broken Scar,54.52,-1.6,847.69,361,North-east England,"200 to 1,000",Over 300
-25003,Trout Beck at Moor House,54.7,-2.38,11.39,657,North-east England,Under 50,Over 300
-25006,Greta at Rutherford Bridge,54.51,-1.95,86.81,402,North-east England,50 to 200,Over 300
-25012,Harwood Beck at Harwood,54.67,-2.23,24.58,539,North-east England,Under 50,Over 300
-25020,Skerne at Preston le Skerne,54.61,-1.55,152.77,112,North-east England,50 to 200,100 to 200
-25021,Skerne at Bradbury,54.65,-1.51,75.7,115,North-east England,50 to 200,100 to 200
-25029,Leven at Foxton Bridge,54.48,-1.3,183.86,131,North-east England,50 to 200,100 to 200
-26003,Foston Beck at Foston Mill,53.98,-0.33,59.59,77,North-east England,50 to 200,Under 100
-26005,Gypsey Race at Boynton,54.09,-0.26,248.13,107,North-east England,"200 to 1,000",100 to 200
-26006,Elmswell Beck at Little Driffield,54.0,-0.46,8.82,52,North-east England,Under 50,Under 100
-26008,Mires Beck at North Cave,53.77,-0.65,40.96,81,North-east England,Under 50,Under 100
-26009,West Beck at Snakeholme Lock,53.99,-0.37,195.61,105,North-east England,50 to 200,100 to 200
-27001,Nidd at Hunsingore Weir,53.97,-1.35,493.92,195,North-east England,"200 to 1,000",100 to 200
-27002,Wharfe at Wetherby Flint Mill,53.92,-1.36,759.04,273,North-east England,"200 to 1,000",200 to 300
-27003,Aire at Beal,53.72,-1.2,1935.97,190,North-east England,"Over 1,000",100 to 200
-27006,Don at Sheffield Hadfields,53.41,-1.42,364.88,262,North-east England,"200 to 1,000",200 to 300
-27007,Ure at Westwick,54.1,-1.46,912.59,273,North-east England,"200 to 1,000",200 to 300
-27009,Ouse at Skelton,53.99,-1.13,3300.8,185,North-east England,"Over 1,000",100 to 200
-27021,Don at Doncaster,53.53,-1.14,1252.85,154,North-east England,"Over 1,000",100 to 200
-27023,Dearne at Barnsley Weir,53.56,-1.47,119.56,148,North-east England,50 to 200,100 to 200
-27025,Rother at Woodhouse Mill,53.37,-1.35,354.93,133,North-east England,"200 to 1,000",100 to 200
-27026,Rother at Whittington,53.27,-1.41,167.03,163,North-east England,50 to 200,100 to 200
-27029,Calder at Elland,53.69,-1.81,340.74,292,North-east England,"200 to 1,000",200 to 300
-27030,Dearne at Adwick,53.51,-1.28,310.98,105,North-east England,"200 to 1,000",100 to 200
-27032,Hebden Beck at Hebden,54.07,-1.96,22.24,453,North-east England,Under 50,Over 300
-27034,Ure at Kilgram Bridge,54.27,-1.71,510.93,366,North-east England,"200 to 1,000",Over 300
-27035,Aire at Kildwick Bridge,53.91,-1.98,283.39,230,North-east England,"200 to 1,000",200 to 300
-27038,Costa Beck at Gatehouses,54.24,-0.81,8.85,78,North-east England,Under 50,Under 100
-27041,Derwent at Buttercrambe,54.02,-0.89,1594.24,128,North-east England,"Over 1,000",100 to 200
-27042,Dove at Kirkby Mills,54.26,-0.92,60.34,221,North-east England,50 to 200,200 to 300
-27043,Wharfe at Addingham,53.94,-1.86,430.0,360,North-east England,"200 to 1,000",Over 300
-27047,Snaizeholme Beck at Low Houses,54.29,-2.26,11.34,440,North-east England,Under 50,Over 300
-27049,Rye at Ness,54.2,-0.94,237.61,223,North-east England,"200 to 1,000",200 to 300
-27051,Crimple at Burn Bridge,53.96,-1.57,8.17,174,North-east England,Under 50,100 to 200
-27062,Nidd at Skip Bridge,54.0,-1.27,523.49,185,North-east England,"200 to 1,000",100 to 200
-27064,Went at Walden Stubbs,53.64,-1.17,86.35,49,North-east England,50 to 200,Under 100
-27065,Holme at Huddersfield Queens Mill,53.64,-1.79,100.71,276,North-east England,50 to 200,200 to 300
-27071,Swale at Crakehill,54.15,-1.35,1354.42,182,North-east England,"Over 1,000",100 to 200
-27073,Brompton Beck at Snainton Ings,54.2,-0.57,8.06,82,North-east England,Under 50,Under 100
-27077,Bradford Beck at Shipley,53.83,-1.77,57.58,193,North-east England,50 to 200,100 to 200
-27079,Calder at Methley,53.73,-1.38,950.19,205,North-east England,"200 to 1,000",200 to 300
-27080,Aire at Oulton Lemonroyd,53.75,-1.42,861.57,194,North-east England,"200 to 1,000",100 to 200
-27084,Eastburn Beck at Crosshills,53.9,-1.97,41.01,260,North-east England,Under 50,200 to 300
-27087,Derwent at Low Marishes,54.19,-0.73,475.93,101,North-east England,"200 to 1,000",100 to 200
-27089,Wharfe at Tadcaster,53.89,-1.28,815.34,258,North-east England,"200 to 1,000",200 to 300
-27090,Swale at Catterick Bridge,54.39,-1.65,497.56,358,North-east England,"200 to 1,000",Over 300
-28001,Derwent at Yorkshire Bridge,53.36,-1.7,126.7,416,Midlands and Severn,50 to 200,Over 300
-28003,Tame at Water Orton,52.52,-1.75,405.6,144,Midlands and Severn,"200 to 1,000",100 to 200
-28008,Dove at Rocester Weir,52.95,-1.83,397.98,270,Midlands and Severn,"200 to 1,000",200 to 300
-28009,Trent at Colwick,52.95,-1.08,7466.41,142,Midlands and Severn,"Over 1,000",100 to 200
-28012,Trent at Yoxall,52.76,-1.81,1206.59,129,Midlands and Severn,"Over 1,000",100 to 200
-28015,Idle at Mattersey,53.4,-0.96,528.18,77,Midlands and Severn,"200 to 1,000",Under 100
-28018,Dove at Marston on Dove,52.86,-1.65,884.07,217,Midlands and Severn,"200 to 1,000",200 to 300
-28022,Trent at North Muskham,53.14,-0.8,8209.42,134,Midlands and Severn,"Over 1,000",100 to 200
-28023,Wye at Ashford,53.22,-1.73,152.27,340,Midlands and Severn,50 to 200,Over 300
-28024,Wreake at Syston Mill,52.71,-1.09,417.02,117,Midlands and Severn,"200 to 1,000",100 to 200
-28026,Anker at Polesworth,52.63,-1.61,371.58,108,Midlands and Severn,"200 to 1,000",100 to 200
-28031,Manifold at Ilam,53.05,-1.79,148.14,308,Midlands and Severn,50 to 200,Over 300
-28033,Dove at Hollinsclough,53.2,-1.91,7.92,408,Midlands and Severn,Under 50,Over 300
-28039,Rea at Calthorpe Park,52.46,-1.9,73.69,168,Midlands and Severn,50 to 200,100 to 200
-28040,Trent at Stoke-On-Trent,53.02,-2.16,58.51,185,Midlands and Severn,50 to 200,100 to 200
-28043,Derwent at Chatsworth,53.21,-1.61,344.36,335,Midlands and Severn,"200 to 1,000",Over 300
-28044,Poulter at Cuckney,53.24,-1.15,33.96,111,Midlands and Severn,Under 50,100 to 200
-28046,Dove at Izaak Walton,53.06,-1.78,85.69,317,Midlands and Severn,50 to 200,Over 300
-28048,Amber at Wingfield Park,53.06,-1.44,128.64,158,Midlands and Severn,50 to 200,100 to 200
-28050,Torne at Auckley,53.5,-1.03,130.2,37,Midlands and Severn,50 to 200,Under 100
-28052,Sow at Great Bridgeford,52.84,-2.17,141.76,125,Midlands and Severn,50 to 200,100 to 200
-28055,Ecclesbourne at Duffield,53.0,-1.53,51.06,167,Midlands and Severn,50 to 200,100 to 200
-28056,Rothley Brook at Rothley,52.7,-1.14,91.89,114,Midlands and Severn,50 to 200,100 to 200
-28060,Dover Beck at Lowdham,53.02,-1.03,62.67,88,Midlands and Severn,50 to 200,Under 100
-28066,Cole at Coleshill,52.48,-1.73,119.37,127,Midlands and Severn,50 to 200,100 to 200
-28067,Derwent at Church Wilne,52.88,-1.35,1176.62,241,Midlands and Severn,"Over 1,000",200 to 300
-28072,Greet at Southwell,53.08,-0.93,59.91,68,Midlands and Severn,50 to 200,Under 100
-28074,Soar at Kegworth,52.83,-1.27,1300.46,105,Midlands and Severn,"Over 1,000",100 to 200
-28080,Tame at Lea Marston Lakes,52.54,-1.69,795.11,132,Midlands and Severn,"200 to 1,000",100 to 200
-28081,Tame at Bescot,52.56,-1.98,174.47,149,Midlands and Severn,50 to 200,100 to 200
-28082,Soar at Littlethorpe,52.57,-1.2,180.55,103,Midlands and Severn,50 to 200,100 to 200
-28085,Derwent at St Mary's Bridge,52.93,-1.47,1051.01,259,Midlands and Severn,"Over 1,000",200 to 300
-28091,Ryton at Blyth,53.38,-1.05,228.23,71,Midlands and Severn,"200 to 1,000",Under 100
-28093,Soar at Pillings Lock,52.76,-1.16,1110.11,108,Midlands and Severn,"Over 1,000",100 to 200
-28115,Maun at Mansfield the Dykes,53.17,-1.16,30.56,137,Midlands and Severn,Under 50,100 to 200
-28116,Maun at Whitewater Bridge,53.23,-1.01,156.0,101,Midlands and Severn,50 to 200,100 to 200
-28117,Derwent at Whatstandwell,53.09,-1.51,747.53,306,Midlands and Severn,"200 to 1,000",Over 300
-29002,Great Eau at Claythorpe Mill,53.29,0.12,80.42,68,East England,50 to 200,Under 100
-29003,Lud at Louth,53.37,0.01,55.72,91,East England,50 to 200,Under 100
-29005,Rase at Bishopbridge,53.41,-0.45,63.27,49,East England,50 to 200,Under 100
-29009,Ancholme at Toft Newton,53.37,-0.45,29.31,32,East England,Under 50,Under 100
-30001,Witham at Claypole Mill,53.02,-0.75,295.68,86,East England,"200 to 1,000",Under 100
-30004,Lymn at Partney Mill,53.19,0.1,60.09,65,East England,50 to 200,Under 100
-30005,Witham at Saltersford Total,52.89,-0.62,123.46,120,East England,50 to 200,100 to 200
-30011,Bain at Goulceby Bridge,53.3,-0.13,64.55,108,East England,50 to 200,100 to 200
-30012,Stainfield Beck at Cream Poke Farm,53.25,-0.31,38.22,59,East England,Under 50,Under 100
-30014,Pointon Lode at Pointon,52.87,-0.33,10.93,43,East England,Under 50,Under 100
-30015,Cringle Brook at Stoke Rochford,52.86,-0.63,41.27,129,East England,Under 50,100 to 200
-3003,Oykel at Easter Turnaig,57.96,-4.7,331.67,297,East Scotland,"200 to 1,000",200 to 300
-31002,Glen at Kates Br & King St Br,52.72,-0.36,337.88,63,East England,"200 to 1,000",Under 100
-31006,Gwash at Belmesthorpe,52.68,-0.47,149.17,103,East England,50 to 200,100 to 200
-31010,Chater at Fosters Bridge,52.62,-0.58,68.81,113,East England,50 to 200,100 to 200
-31021,Welland at Ashley,52.52,-0.79,247.09,115,East England,"200 to 1,000",100 to 200
-31023,West Glen at Easton Wood,52.82,-0.57,4.38,108,East England,Under 50,100 to 200
-31025,Gwash South Arm at Manton,52.64,-0.71,23.68,147,East England,Under 50,100 to 200
-32003,Harpers Brook at Old Mill Bridge,52.41,-0.56,70.46,89,East England,50 to 200,Under 100
-32004,Ise Brook at Harrowden,52.33,-0.68,194.36,108,East England,50 to 200,100 to 200
-32006,Nene/Kislingbury at Upton Total,52.23,-0.95,220.69,124,East England,"200 to 1,000",100 to 200
-32008,Nene/Kislingbury at Dodford,52.24,-1.08,104.26,131,East England,50 to 200,100 to 200
-33006,Wissey at Northwold Total,52.54,0.61,259.36,46,East England,"200 to 1,000",Under 100
-33007,Nar at Marham,52.68,0.55,147.39,58,East England,50 to 200,Under 100
-33012,Kym at Meagre Farm,52.25,-0.31,138.16,61,East England,50 to 200,Under 100
-33013,Sapiston at Rectory Bridge,52.38,0.78,196.16,52,East England,50 to 200,Under 100
-33014,Lark at Temple,52.33,0.58,274.04,59,East England,"200 to 1,000",Under 100
-33018,Tove at Cappenham Bridge,52.13,-0.96,132.54,132,East England,50 to 200,100 to 200
-33019,Thet at Melford Bridge,52.41,0.76,311.38,39,East England,"200 to 1,000",Under 100
-33020,Alconbury Brook at Brampton,52.33,-0.23,212.73,47,East England,"200 to 1,000",Under 100
-33021,Rhee at Burnt Mill,52.15,0.07,308.05,49,East England,"200 to 1,000",Under 100
-33022,Ivel at Blunham,52.14,-0.32,539.63,73,East England,"200 to 1,000",Under 100
-33023,Lea Brook at Beck Bridge,52.33,0.44,131.55,65,East England,50 to 200,Under 100
-33024,Cam at Dernford,52.13,0.14,199.59,82,East England,50 to 200,Under 100
-33026,Bedford Ouse at Offord,52.29,-0.22,2566.3,84,East England,"Over 1,000",Under 100
-33028,Flit at Shefford,52.04,-0.34,119.42,89,East England,50 to 200,Under 100
-33029,Stringside at Whitebridge,52.58,0.53,95.41,25,East England,50 to 200,Under 100
-33031,Broughton Brook at Broughton,52.06,-0.71,70.07,98,East England,50 to 200,Under 100
-33032,Heacham at Heacham,52.91,0.5,56.16,57,East England,50 to 200,Under 100
-33033,Hiz at Arlesey,52.03,-0.27,112.96,87,East England,50 to 200,Under 100
-33034,Little Ouse at Abbey Heath,52.43,0.72,707.76,42,East England,"200 to 1,000",Under 100
-33035,Ely Ouse at Denver Complex,52.58,0.34,3580.79,39,East England,"Over 1,000",Under 100
-33039,Bedford Ouse at Roxton,52.17,-0.31,1662.3,95,East England,"Over 1,000",Under 100
-33053,Granta at Stapleford,52.14,0.15,113.98,75,East England,50 to 200,Under 100
-33054,Babingley at Castle Rising,52.8,0.49,48.54,52,East England,Under 50,Under 100
-33058,Ouzel at Bletchley,51.98,-0.72,221.11,113,East England,"200 to 1,000",100 to 200
-34002,Tas at Shotesham,52.55,1.28,153.19,44,East England,50 to 200,Under 100
-34003,Bure at Ingworth,52.82,1.25,161.4,51,East England,50 to 200,Under 100
-34004,Wensum at Costessey Mill,52.67,1.22,559.7,50,East England,"200 to 1,000",Under 100
-34005,Tud at Costessey Park,52.66,1.21,72.11,46,East England,50 to 200,Under 100
-34006,Waveney at Needham Mill,52.38,1.27,376.08,46,East England,"200 to 1,000",Under 100
-34007,Dove at Oakley Park,52.35,1.19,139.37,51,East England,50 to 200,Under 100
-34008,Ant at Honing Lock,52.79,1.46,44.43,31,East England,Under 50,Under 100
-34010,Waveney at Billingford Bridge,52.36,1.18,150.12,41,East England,50 to 200,Under 100
-34011,Wensum at Fakenham,52.83,0.85,162.93,62,East England,50 to 200,Under 100
-34012,Burn at Burnham Overy,52.95,0.74,83.87,48,East England,50 to 200,Under 100
-35003,Alde at Farnham,52.19,1.45,62.77,41,East England,50 to 200,Under 100
-35008,Gipping at Stowmarket,52.18,1.01,125.86,63,East England,50 to 200,Under 100
-36003,Box at Polstead,52.0,0.89,56.72,60,East England,50 to 200,Under 100
-36006,Stour at Langham,51.97,0.94,571.35,75,East England,"200 to 1,000",Under 100
-36009,Brett at Cockfield,52.14,0.79,25.56,87,East England,Under 50,Under 100
-36010,Bumpstead Brook at Broad Green,52.05,0.46,27.55,96,East England,Under 50,Under 100
-36011,Stour Brook at Sturmer,52.07,0.47,34.24,98,East England,Under 50,Under 100
-36012,Stour at Kedington,52.08,0.49,76.65,97,East England,50 to 200,Under 100
-37001,Roding at Redbridge,51.58,0.04,301.05,68,East England,"200 to 1,000",Under 100
-37003,Ter at Crabbs Bridge,51.77,0.59,77.76,59,East England,50 to 200,Under 100
-37005,Colne at Lexden,51.9,0.85,235.89,66,East England,"200 to 1,000",Under 100
-37008,Chelmer at Springfield,51.74,0.48,189.62,77,East England,50 to 200,Under 100
-37009,Brain at Guithavon Valley,51.8,0.63,60.27,64,East England,50 to 200,Under 100
-37010,Blackwater at Appleford Bridge,51.81,0.67,249.11,67,East England,"200 to 1,000",Under 100
-37011,Chelmer at Churchend,51.88,0.37,72.78,94,East England,50 to 200,Under 100
-37018,Ingrebourne at Gaynes Park,51.55,0.24,44.74,62,East England,Under 50,Under 100
-37019,Beam at Bretons Farm,51.55,0.18,51.54,41,East England,50 to 200,Under 100
-37020,Chelmer at Felsted,51.85,0.42,133.45,86,East England,50 to 200,Under 100
-37031,Crouch at Wickford,51.61,0.52,70.15,37,East England,50 to 200,Under 100
-37033,Eastwood Brook at Eastwood,51.57,0.68,9.85,45,East England,Under 50,Under 100
-38001,Lee at Feildes Weir,51.76,0.01,1045.1,99,East England,"Over 1,000",Under 100
-38003,Mimram at Panshanger Park,51.8,-0.14,130.21,121,East England,50 to 200,100 to 200
-38004,Rib at Wadesmill,51.84,-0.03,136.79,112,East England,50 to 200,100 to 200
-38007,Canons Brook at Elizabeth Way,51.77,0.07,20.76,75,East England,Under 50,Under 100
-38012,Stevenage Brook at Bragbury Park,51.87,-0.15,35.11,105,East England,Under 50,100 to 200
-38014,Salmon Brook at Edmonton,51.63,-0.06,22.87,62,East England,Under 50,Under 100
-38017,Mimram at Whitwell,51.88,-0.28,38.4,138,East England,Under 50,100 to 200
-38018,Upper Lee at Water Hall,51.77,-0.12,157.73,114,East England,50 to 200,100 to 200
-38021,Turkey Brook at Albany Park,51.67,-0.04,41.49,78,East England,Under 50,Under 100
-38026,Pincey Brook at Sheering Hall,51.79,0.17,52.68,82,East England,50 to 200,Under 100
-38029,Quin at Griggs Bridge,51.9,0.02,50.41,118,East England,50 to 200,100 to 200
-38030,Beane at Hartham,51.8,-0.08,173.85,104,East England,50 to 200,100 to 200
-39001,Thames at Kingston,51.42,-0.31,9930.83,109,South-east England,"Over 1,000",100 to 200
-39002,Thames at Days Weir,51.64,-1.18,3480.03,122,South-east England,"Over 1,000",100 to 200
-39004,Wandle at Beddington Park,51.37,-0.14,117.35,145,South-east England,50 to 200,100 to 200
-39005,Beverley Brook at Wimbledon Common,51.43,-0.25,39.49,41,South-east England,Under 50,Under 100
-39006,Windrush at Newbridge,51.71,-1.42,361.59,178,South-east England,"200 to 1,000",100 to 200
-39007,Blackwater at Swallowfield,51.38,-0.95,359.8,88,South-east England,"200 to 1,000",Under 100
-39008,Thames at Eynsham,51.78,-1.36,1626.78,135,South-east England,"Over 1,000",100 to 200
-39010,Colne at Denham,51.57,-0.48,725.9,121,South-east England,"200 to 1,000",100 to 200
-39011,Wey at Tilford,51.18,-0.75,391.32,131,South-east England,"200 to 1,000",100 to 200
-39012,Hogsmill at Kingston upon Thames,51.41,-0.3,72.91,72,South-east England,50 to 200,Under 100
-39014,Ver at Hansteads,51.7,-0.34,134.55,136,South-east England,50 to 200,100 to 200
-39015,Whitewater at Lodge Farm,51.26,-0.95,46.99,131,South-east England,Under 50,100 to 200
-39016,Kennet at Theale,51.43,-1.07,1037.39,151,South-east England,"Over 1,000",100 to 200
-39017,Ray at Grendon Underwood,51.88,-1.01,21.15,89,South-east England,Under 50,Under 100
-39019,Lambourn at Shaw,51.41,-1.33,235.43,163,South-east England,"200 to 1,000",100 to 200
-39020,Coln at Bibury,51.75,-1.83,107.3,197,South-east England,50 to 200,100 to 200
-39021,Cherwell at Enslow Mill,51.86,-1.3,555.46,133,South-east England,"200 to 1,000",100 to 200
-39022,Loddon at Sheepbridge,51.38,-0.97,176.77,94,South-east England,50 to 200,Under 100
-39023,Wye at Bourne End Hedsor,51.57,-0.71,134.18,149,South-east England,50 to 200,100 to 200
-39025,Enborne at Brimpton,51.38,-1.19,142.01,120,South-east England,50 to 200,100 to 200
-39027,Pang at Pangbourne,51.48,-1.09,175.68,121,South-east England,50 to 200,100 to 200
-39028,Dun at Hungerford,51.41,-1.54,100.09,157,South-east England,50 to 200,100 to 200
-39029,Tilling Bourne at Shalford,51.22,-0.57,58.78,133,South-east England,50 to 200,100 to 200
-39034,Evenlode at Cassington Mill,51.79,-1.35,427.14,142,South-east England,"200 to 1,000",100 to 200
-39035,Churn at Cerney Wick,51.67,-1.89,126.75,189,South-east England,50 to 200,100 to 200
-39036,Law Brook at Albury,51.21,-0.5,16.07,139,South-east England,Under 50,100 to 200
-39037,Kennet at Marlborough,51.42,-1.73,136.43,187,South-east England,50 to 200,100 to 200
-39042,Leach at Priory Mill Lechlade,51.69,-1.67,77.61,143,South-east England,50 to 200,100 to 200
-39049,Silk Stream at Colindeep Lane,51.59,-0.24,31.07,79,South-east England,Under 50,Under 100
-39052,The Cut at Binfield,51.43,-0.77,49.99,75,South-east England,Under 50,Under 100
-39054,Mole at Gatwick Airport,51.14,-0.2,32.33,88,South-east England,Under 50,Under 100
-39056,Ravensbourne at Catford Hill,51.44,-0.03,126.18,105,South-east England,50 to 200,100 to 200
-39061,Letcombe Brook at Letcombe Bassett,51.57,-1.46,3.99,176,South-east England,Under 50,100 to 200
-39065,Ewelme Brook at Ewelme,51.62,-1.07,11.98,146,South-east England,Under 50,100 to 200
-39069,Mole at Kinnersley Manor,51.2,-0.19,146.14,81,South-east England,50 to 200,Under 100
-39072,Thames at Royal Windsor Park,51.49,-0.59,7125.19,115,South-east England,"Over 1,000",100 to 200
-39078,Wey (North) at Farnham,51.21,-0.8,192.6,153,South-east England,50 to 200,100 to 200
-39081,Ock at Abingdon,51.67,-1.31,233.6,88,South-east England,"200 to 1,000",Under 100
-39087,Ray at Water Eaton,51.64,-1.83,81.56,109,South-east England,50 to 200,100 to 200
-39088,Chess at Rickmansworth,51.64,-0.46,96.91,153,South-east England,50 to 200,100 to 200
-39095,Quaggy at Manor House Gardens,51.46,0.01,33.43,61,South-east England,Under 50,Under 100
-39099,Ampney Brook at Ampney St Peter,51.71,-1.89,39.21,158,South-east England,Under 50,100 to 200
-39101,Aldbourne at Ramsbury,51.44,-1.59,53.09,188,South-east England,50 to 200,100 to 200
-39105,Thame at Wheatley,51.74,-1.12,531.52,98,South-east England,"200 to 1,000",Under 100
-39108,Churn at Perrott's Brook,51.75,-1.97,58.3,219,South-east England,50 to 200,200 to 300
-39114,Pang at Frilsham,51.45,-1.23,90.07,143,South-east England,50 to 200,100 to 200
-39120,Caker Stream at Alton,51.14,-0.96,83.94,169,South-east England,50 to 200,100 to 200
-39125,Ver at Redbourn,51.79,-0.39,62.58,159,South-east England,50 to 200,100 to 200
-39127,Misbourne at Little Missenden,51.68,-0.65,47.26,173,South-east England,Under 50,100 to 200
-39141,Wey at Guildford,51.24,-0.58,690.79,114,South-east England,"200 to 1,000",100 to 200
-39142,Windrush at Bourton on the Water,51.89,-1.77,65.28,226,South-east England,50 to 200,200 to 300
-39143,Dikler at Bourton on the Water,51.87,-1.74,89.26,210,South-east England,50 to 200,200 to 300
-39144,Sor at Bodicote,52.03,-1.33,89.21,153,South-east England,50 to 200,100 to 200
-40003,Medway at Teston / East Farleigh,51.25,0.45,1261.31,73,South-east England,"Over 1,000",Under 100
-40004,Rother at Udiam,50.99,0.52,204.64,81,South-east England,"200 to 1,000",Under 100
-40005,Beult at Stilebridge,51.2,0.52,278.05,45,South-east England,"200 to 1,000",Under 100
-40006,Bourne at Hadlow,51.22,0.34,49.48,98,South-east England,Under 50,Under 100
-40007,Medway at Chafford / Colliers Land Bridge,51.14,0.17,252.07,109,South-east England,"200 to 1,000",100 to 200
-40009,Teise at Stonebridge,51.13,0.45,134.5,93,South-east England,50 to 200,Under 100
-40010,Eden at Penshurst / Vexour Bridge,51.17,0.17,224.42,82,South-east England,"200 to 1,000",Under 100
-40011,Great Stour at Horton,51.26,1.03,341.26,84,South-east England,"200 to 1,000",Under 100
-40012,Darent at Hawley,51.42,0.23,187.31,117,South-east England,50 to 200,100 to 200
-40013,Darent at Otford,51.3,0.19,98.19,136,South-east England,50 to 200,100 to 200
-40016,Cray at Crayford,51.45,0.17,123.49,98,South-east England,50 to 200,Under 100
-40017,Dudwell at Burwash,50.99,0.39,26.29,113,South-east England,Under 50,100 to 200
-40018,Darent at Lullingstone,51.36,0.2,122.24,129,South-east England,50 to 200,100 to 200
-4001,Conon at Moy Bridge,57.56,-4.54,962.46,377,East Scotland,"200 to 1,000",Over 300
-40020,Eridge Stream at Hendal Bridge,51.11,0.17,52.74,121,South-east England,50 to 200,100 to 200
-40021,Hexden Channel at Hopemill,51.03,0.58,32.08,64,South-east England,Under 50,Under 100
-40022,Great Stour at Chart Leacon,51.15,0.85,66.95,91,South-east England,50 to 200,Under 100
-40033,Dour at Crabble Mill,51.14,1.29,44.93,120,South-east England,Under 50,100 to 200
-4003,Alness at Alness,57.7,-4.26,202.37,396,East Scotland,"200 to 1,000",Over 300
-4005,Meig at Glenmeanie,57.53,-4.86,123.66,463,East Scotland,50 to 200,Over 300
-4006,Bran at Dosmucheran,57.6,-5.01,117.55,351,East Scotland,50 to 200,Over 300
-41001,Nunningham Stream at Tilley Bridge,50.89,0.36,17.11,49,South-east England,Under 50,Under 100
-41003,Cuckmere at Sherman Bridge,50.83,0.18,130.33,52,South-east England,50 to 200,Under 100
-41004,Ouse at Barcombe Mills,50.91,0.04,400.61,65,South-east England,"200 to 1,000",Under 100
-41005,Ouse at Gold Bridge,50.97,0.03,182.66,77,South-east England,50 to 200,Under 100
-41006,Uck at Isfield,50.95,0.08,89.16,73,South-east England,50 to 200,Under 100
-41009,Rother at Hardham,50.95,-0.53,360.77,76,South-east England,"200 to 1,000",Under 100
-41011,Rother at Iping Mill,51.0,-0.79,156.94,91,South-east England,50 to 200,Under 100
-41012,Adur E Branch at Sakeham,50.96,-0.27,93.62,49,South-east England,50 to 200,Under 100
-41013,Huggletts Stream at Henley Bridge,50.9,0.38,14.18,60,South-east England,Under 50,Under 100
-41014,Arun at Pallingham,51.0,-0.51,396.83,62,South-east England,"200 to 1,000",Under 100
-41016,Cuckmere at Cowbeech,50.91,0.29,19.09,90,South-east England,Under 50,Under 100
-41019,Arun at Alfoldean,51.09,-0.41,151.62,78,South-east England,50 to 200,Under 100
-41020,Bevern Stream at Clappers Bridge,50.93,0.02,35.48,51,South-east England,Under 50,Under 100
-41022,Lod at Halfway Bridge,50.99,-0.67,52.44,82,South-east England,50 to 200,Under 100
-41023,Lavant at Graylingwell,50.85,-0.76,86.2,122,South-east England,50 to 200,100 to 200
-41025,Loxwood Stream at Drungewick,51.07,-0.49,93.01,69,South-east England,50 to 200,Under 100
-41027,Rother at Princes Marsh,51.04,-0.9,36.22,109,South-east England,Under 50,100 to 200
-41028,Chess Stream at Chess Bridge,50.94,-0.27,25.01,43,South-east England,Under 50,Under 100
-41029,Bull at Lealands,50.9,0.24,40.35,63,South-east England,Under 50,Under 100
-42001,Wallington at North Fareham,50.86,-1.17,111.68,69,South-east England,50 to 200,Under 100
-42003,Lymington at Brockenhurst,50.82,-1.55,99.88,48,South-east England,50 to 200,Under 100
-42004,Test at Broadlands,50.97,-1.5,1034.71,108,South-east England,"Over 1,000",100 to 200
-42006,Meon at Mislingford,50.92,-1.16,75.84,113,South-east England,50 to 200,100 to 200
-42008,Cheriton Stream at Sewards Bridge,51.09,-1.18,74.33,121,South-east England,50 to 200,100 to 200
-42010,Itchen at Highbridge & Allbrook Total,50.99,-1.34,339.91,111,South-east England,"200 to 1,000",100 to 200
-42011,Hamble at Frogmill,50.93,-1.26,55.25,77,South-east England,50 to 200,Under 100
-42016,Itchen at Easton,51.09,-1.27,234.17,123,South-east England,"200 to 1,000",100 to 200
-42017,Hermitage Stream at Havant,50.86,-0.99,17.33,38,South-east England,Under 50,Under 100
-42024,Test at Chilbolton Total,51.15,-1.45,478.43,128,South-east England,"200 to 1,000",100 to 200
-42026,Wallop Brook at Bossington,51.08,-1.52,61.13,84,South-east England,50 to 200,Under 100
-42027,Dever at Bransbury,51.18,-1.4,122.36,95,South-east England,50 to 200,Under 100
-43005,Avon at Amesbury,51.17,-1.79,326.47,135,South-west England,"200 to 1,000",100 to 200
-43006,Nadder at Wilton,51.08,-1.86,215.63,139,South-west England,"200 to 1,000",100 to 200
-43007,Stour at Throop,50.76,-1.84,1062.09,92,South-west England,"Over 1,000",Under 100
-43008,Wylye at South Newton,51.11,-1.88,448.17,144,South-west England,"200 to 1,000",100 to 200
-43009,Stour at Hammoon,50.93,-2.26,518.75,100,South-west England,"200 to 1,000",Under 100
-43014,East Avon at Upavon East,51.3,-1.81,85.82,145,South-west England,50 to 200,100 to 200
-43017,West Avon at Upavon West,51.3,-1.81,84.63,137,South-west England,50 to 200,100 to 200
-43018,Allen at Walford Mill,50.81,-1.99,170.88,89,South-west England,50 to 200,Under 100
-43021,Avon at Knapp Mill,50.75,-1.78,1712.3,120,South-west England,"Over 1,000",100 to 200
-44001,Frome at East Stoke Total,50.68,-2.19,414.59,115,South-west England,"200 to 1,000",100 to 200
-44002,Piddle at Baggs Mill,50.69,-2.12,183.79,105,South-west England,50 to 200,100 to 200
-44006,Sydling Water at Sydling St Nicholas,50.8,-2.52,12.05,188,South-west England,Under 50,100 to 200
-44009,Wey at Broadwey,50.65,-2.47,8.0,101,South-west England,Under 50,100 to 200
-44011,Asker at Bridport East Bridge,50.73,-2.75,48.51,100,South-west England,Under 50,Under 100
-45001,Exe at Thorverton,50.8,-3.51,608.15,245,South-west England,"200 to 1,000",200 to 300
-45003,Culm at Woodmill,50.84,-3.39,228.91,153,South-west England,"200 to 1,000",100 to 200
-45004,Axe at Whitford,50.75,-3.05,288.57,138,South-west England,"200 to 1,000",100 to 200
-45005,Otter at Dotton,50.69,-3.29,202.83,144,South-west England,"200 to 1,000",100 to 200
-45009,Exe at Pixton,51.02,-3.52,147.81,309,South-west England,50 to 200,Over 300
-45012,Creedy at Cowley,50.76,-3.56,263.63,124,South-west England,"200 to 1,000",100 to 200
-46003,Dart at Austins Bridge,50.48,-3.76,250.0,327,South-west England,"200 to 1,000",Over 300
-46005,East Dart at Bellever,50.58,-3.9,22.27,459,South-west England,Under 50,Over 300
-46008,Avon at Loddiswell,50.31,-3.8,102.21,202,South-west England,50 to 200,200 to 300
-46014,Teign at Chudleigh,50.6,-3.62,232.27,227,South-west England,"200 to 1,000",200 to 300
-47001,Tamar at Gunnislake,50.53,-4.22,920.23,155,South-west England,"200 to 1,000",100 to 200
-47004,Lynher at Pillaton Mill,50.44,-4.3,135.29,175,South-west England,50 to 200,100 to 200
-47005,Ottery at Werrington Park,50.66,-4.35,121.66,148,South-west England,50 to 200,100 to 200
-47008,Thrushel at Tinhay,50.65,-4.27,112.72,162,South-west England,50 to 200,100 to 200
-47009,Tiddy at Tideford,50.41,-4.33,37.4,109,South-west England,Under 50,100 to 200
-47011,Plym at Carn Wood,50.43,-4.08,79.49,277,South-west England,50 to 200,200 to 300
-47014,Walkham at Horrabridge,50.51,-4.1,44.24,318,South-west England,Under 50,Over 300
-47018,Thrushel at Hayne Bridge,50.66,-4.24,57.77,169,South-west England,50 to 200,100 to 200
-48003,Fal at Tregony,50.27,-4.92,89.02,126,South-west England,50 to 200,100 to 200
-48004,Warleggan at Trengoffe,50.48,-4.6,25.26,219,South-west England,Under 50,200 to 300
-48005,Kenwyn at Truro,50.26,-5.06,19.01,83,South-west England,Under 50,Under 100
-48011,Fowey at Restormel,50.43,-4.68,167.2,196,South-west England,50 to 200,100 to 200
-49001,Camel at Denby,50.48,-4.8,209.94,174,South-west England,"200 to 1,000",100 to 200
-49002,Hayle at St Erth,50.16,-5.43,48.58,80,South-west England,Under 50,Under 100
-49004,Gannel at Gwills,50.39,-5.06,40.82,78,South-west England,Under 50,Under 100
-50001,Taw at Umberleigh,51.0,-3.99,832.96,182,South-west England,"200 to 1,000",100 to 200
-50002,Torridge at Torrington,50.95,-4.14,664.26,160,South-west England,"200 to 1,000",100 to 200
-50006,Mole at Woodleigh,50.97,-3.91,327.0,210,South-west England,"200 to 1,000",200 to 300
-50007,Taw at Taw Bridge,50.85,-3.89,72.23,234,South-west England,50 to 200,200 to 300
-50008,Lew at Gribbleford Bridge,50.79,-4.09,71.23,175,South-west England,50 to 200,100 to 200
-50011,Okement at Jacobstowe,50.8,-4.0,80.17,316,South-west England,50 to 200,Over 300
-5003,Glass at Kerrow Wood,57.35,-4.74,487.69,498,East Scotland,"200 to 1,000",Over 300
-51001,Doniford Stream at Swill Bridge,51.18,-3.31,74.23,145,South-west England,50 to 200,100 to 200
-52004,Isle at Ashford Mill,50.96,-2.91,87.41,93,South-west England,50 to 200,Under 100
-52005,Tone at Bishops Hull,51.02,-3.13,203.65,144,South-west England,"200 to 1,000",100 to 200
-52006,Yeo at Pen Mill,50.94,-2.61,216.4,95,South-west England,"200 to 1,000",Under 100
-52007,Parrett at Chiselborough,50.93,-2.77,74.25,73,South-west England,50 to 200,Under 100
-52009,Sheppey at Fenny Castle,51.19,-2.72,58.16,142,South-west England,50 to 200,100 to 200
-52010,Brue at Lovington,51.08,-2.59,137.86,104,South-west England,50 to 200,100 to 200
-52011,Cary at Somerton,51.06,-2.72,84.64,38,South-west England,50 to 200,Under 100
-52015,Land Yeo at Wraxall Bridge,51.44,-2.75,23.33,94,South-west England,Under 50,Under 100
-52016,Currypool Stream at Currypool Farm,51.14,-3.11,15.73,181,South-west England,Under 50,100 to 200
-53005,Midford Brook at Midford,51.35,-2.34,147.27,125,South-west England,50 to 200,100 to 200
-53006,Frome (Bristol) at Frenchay,51.49,-2.52,151.64,73,South-west England,50 to 200,Under 100
-53007,Frome (Somerset) at Tellisford,51.31,-2.28,263.76,143,South-west England,"200 to 1,000",100 to 200
-53008,Avon at Great Somerford,51.55,-2.05,305.17,119,South-west England,"200 to 1,000",100 to 200
-53009,Wellow Brook at Wellow,51.32,-2.37,73.64,135,South-west England,50 to 200,100 to 200
-53013,Marden at Stanley,51.46,-2.07,99.46,110,South-west England,50 to 200,100 to 200
-53017,Boyd at Bitton,51.43,-2.46,47.58,111,South-west England,Under 50,100 to 200
-53018,Avon at Bathford,51.4,-2.31,1569.35,109,South-west England,"Over 1,000",100 to 200
-53022,Avon at Bath ultrasonic,51.38,-2.38,1621.88,109,South-west England,"Over 1,000",100 to 200
-53023,Sherston Avon at Fosseway,51.58,-2.16,77.73,138,South-west England,50 to 200,100 to 200
-53028,By Brook at Middlehill,51.42,-2.27,99.49,137,South-west England,50 to 200,100 to 200
-54001,Severn at Bewdley,52.38,-2.32,4329.9,175,Midlands and Severn,"Over 1,000",100 to 200
-54002,Avon at Evesham,52.09,-1.94,2207.95,99,Midlands and Severn,"Over 1,000",Under 100
-54003,Vyrnwy at Vyrnwy Reservoir,52.76,-3.46,74.03,452,Midlands and Severn,50 to 200,Over 300
-54004,Sowe at Stoneleigh,52.35,-1.51,263.53,104,Midlands and Severn,"200 to 1,000",100 to 200
-54005,Severn at Montford,52.72,-2.87,2026.78,249,Midlands and Severn,"Over 1,000",200 to 300
-54007,Arrow at Broom,52.18,-1.88,320.83,102,Midlands and Severn,"200 to 1,000",100 to 200
-54008,Teme at Tenbury,52.31,-2.59,1124.63,231,Midlands and Severn,"Over 1,000",200 to 300
-54011,Salwarpe at Harford Hill,52.26,-2.19,186.52,83,Midlands and Severn,50 to 200,Under 100
-54012,Tern at Walcot,52.71,-2.61,851.64,93,Midlands and Severn,"200 to 1,000",Under 100
-54015,Bow Brook at Besford Bridge,52.11,-2.11,158.31,62,Midlands and Severn,50 to 200,Under 100
-54016,Roden at Rodington,52.72,-2.61,261.94,89,Midlands and Severn,"200 to 1,000",Under 100
-54017,Leadon at Wedderburn Bridge,51.91,-2.33,287.41,74,Midlands and Severn,"200 to 1,000",Under 100
-54018,Rea Brook at Hookagate,52.68,-2.79,172.86,183,Midlands and Severn,50 to 200,100 to 200
-54019,Avon at Stareton,52.34,-1.51,346.06,119,Midlands and Severn,"200 to 1,000",100 to 200
-54020,Perry at Yeaton,52.77,-2.84,188.08,102,Midlands and Severn,50 to 200,100 to 200
-54022,Severn at Plynlimon flume,52.47,-3.69,8.75,501,Midlands and Severn,Under 50,Over 300
-54024,Worfe at Burcote,52.56,-2.38,255.23,96,Midlands and Severn,"200 to 1,000",Under 100
-54025,Dulas at Rhos-y-pentref,52.43,-3.55,53.33,342,Midlands and Severn,50 to 200,Over 300
-54027,Frome at Ebley Mill,51.74,-2.25,196.7,179,Midlands and Severn,50 to 200,100 to 200
-54028,Vyrnwy at Llanymynech,52.77,-3.11,779.14,291,Midlands and Severn,"200 to 1,000",200 to 300
-54029,Teme at Knightsford Bridge,52.2,-2.39,1483.66,212,Midlands and Severn,"Over 1,000",200 to 300
-54032,Severn at Saxons Lode,52.05,-2.2,6864.88,170,Midlands and Severn,"Over 1,000",100 to 200
-54034,Dowles Brook at Oak Cottage,52.39,-2.34,44.16,127,Midlands and Severn,Under 50,100 to 200
-54036,Isbourne at Hinton on the Green,52.06,-1.97,92.83,127,Midlands and Severn,50 to 200,100 to 200
-54038,Tanat at Llanyblodwel,52.79,-3.11,241.14,322,Midlands and Severn,"200 to 1,000",Over 300
-54044,Tern at Ternhill,52.88,-2.55,95.72,125,Midlands and Severn,50 to 200,100 to 200
-54048,Dene at Wellesbourne,52.2,-1.6,96.55,98,Midlands and Severn,50 to 200,Under 100
-54049,Leam at Princes Drive Weir,52.29,-1.55,367.11,99,Midlands and Severn,"200 to 1,000",Under 100
-54052,Bailey Brook at Ternhill,52.88,-2.55,38.5,91,Midlands and Severn,Under 50,Under 100
-54057,Severn at Haw Bridge,51.95,-2.23,9885.47,145,Midlands and Severn,"Over 1,000",100 to 200
-54060,Potford Brook at Sandyford Bridge,52.8,-2.54,22.07,77,Midlands and Severn,Under 50,Under 100
-54063,Stour (Worcs) at Prestwood Hospital,52.47,-2.2,88.86,137,Midlands and Severn,50 to 200,100 to 200
-54080,Severn at Dolwen,52.46,-3.49,174.43,349,Midlands and Severn,50 to 200,Over 300
-54095,Severn at Buildwas,52.64,-2.53,3722.67,186,Midlands and Severn,"Over 1,000",100 to 200
-54096,Hadley Brook at Wards Bridge,52.27,-2.19,54.03,68,Midlands and Severn,50 to 200,Under 100
-55002,Wye at Belmont,52.05,-2.75,1894.26,297,Wales,"Over 1,000",200 to 300
-55007,Wye at Erwood,52.09,-3.35,1283.39,343,Wales,"Over 1,000",Over 300
-55008,Wye at Cefn Brwyn,52.44,-3.72,10.5,490,Wales,Under 50,Over 300
-55013,Arrow at Titley Mill,52.22,-2.98,125.9,303,Wales,50 to 200,Over 300
-55014,Lugg at Byton,52.28,-2.93,202.54,299,Wales,"200 to 1,000",200 to 300
-55016,Ithon at Disserth,52.21,-3.43,358.94,324,Wales,"200 to 1,000",Over 300
-55018,Frome at Yarkhill,52.08,-2.56,143.83,138,Wales,50 to 200,100 to 200
-55021,Lugg at Butts Bridge,52.23,-2.73,365.88,232,Wales,"200 to 1,000",200 to 300
-55023,Wye at Redbrook,51.8,-2.69,4016.24,227,Wales,"Over 1,000",200 to 300
-55025,Llynfi at Three Cocks,52.03,-3.22,131.63,239,Wales,50 to 200,200 to 300
-55026,Wye at Ddol Farm,52.3,-3.5,172.12,387,Wales,50 to 200,Over 300
-55029,Monnow at Grosmont,51.92,-2.85,355.01,228,Wales,"200 to 1,000",200 to 300
-55032,Elan at Caban Dam,52.27,-3.57,183.78,449,Wales,50 to 200,Over 300
-56001,Usk at Chainbridge,51.75,-2.95,913.25,312,Wales,"200 to 1,000",Over 300
-56002,Ebbw at Rhiwderin,51.59,-3.07,211.82,317,Wales,"200 to 1,000",Over 300
-56007,Senni at Pont-Hen-Hafod,51.92,-3.56,19.3,388,Wales,Under 50,Over 300
-56012,Grwyne at Millbrook,51.85,-3.1,82.8,431,Wales,50 to 200,Over 300
-56013,Yscir at Pont-Ar-Yscir,51.96,-3.45,63.54,349,Wales,50 to 200,Over 300
-57004,Cynon at Abercynon,51.65,-3.33,103.29,270,Wales,50 to 200,200 to 300
-57005,Taff at Pontypridd,51.6,-3.33,451.69,320,Wales,"200 to 1,000",Over 300
-57006,Rhondda at Trehafod,51.61,-3.37,102.69,328,Wales,50 to 200,Over 300
-57007,Taff at Fiddlers Elbow,51.65,-3.32,193.85,367,Wales,50 to 200,Over 300
-57008,Rhymney at Llanedeyrn,51.53,-3.12,185.6,224,Wales,50 to 200,200 to 300
-57009,Ely at St Fagans,51.49,-3.27,146.45,104,Wales,50 to 200,100 to 200
-58001,Ogmore at Bridgend,51.5,-3.58,157.78,211,Wales,50 to 200,200 to 300
-58002,Neath at Resolven,51.7,-3.72,190.69,318,Wales,50 to 200,Over 300
-58006,Mellte at Pontneddfechan,51.76,-3.57,65.32,401,Wales,50 to 200,Over 300
-58008,Dulais at Cilfrew,51.69,-3.77,43.44,228,Wales,Under 50,200 to 300
-58009,Ewenny at Keepers Lodge,51.49,-3.56,63.27,85,Wales,50 to 200,Under 100
-58010,Hepste at Esgair Carnau,51.81,-3.5,10.94,464,Wales,Under 50,Over 300
-58012,Afan at Marcroft Weir,51.6,-3.78,89.71,306,Wales,50 to 200,Over 300
-59001,Tawe at Ynystanglws,51.68,-3.9,227.45,287,Wales,"200 to 1,000",200 to 300
-60002,Cothi at Felin Mynachdy,51.88,-4.17,298.73,231,Wales,"200 to 1,000",200 to 300
-60003,Taf at Clog-y-Fran,51.82,-4.56,216.43,125,Wales,"200 to 1,000",100 to 200
-60005,Bran at Llandovery,51.99,-3.79,63.7,252,Wales,50 to 200,200 to 300
-60006,Gwili at Glangwili,51.87,-4.28,131.15,188,Wales,50 to 200,100 to 200
-60010,Tywi at Capel Dewi,51.86,-4.2,1092.4,234,Wales,"Over 1,000",200 to 300
-60012,Twrch at Ddol Las,52.08,-3.97,19.5,305,Wales,Under 50,Over 300
-6007,Ness at Ness-side,57.45,-4.26,1830.74,375,East Scotland,"Over 1,000",Over 300
-6008,Enrick at Mill of Tore,57.33,-4.58,107.02,346,East Scotland,50 to 200,Over 300
-61001,Western Cleddau at Prendergast Mill,51.82,-4.97,197.83,108,Wales,50 to 200,100 to 200
-61002,Eastern Cleddau at Canaston Bridge,51.8,-4.8,181.87,152,Wales,50 to 200,100 to 200
-62001,Teifi at Glanteifi,52.05,-4.56,897.6,209,Wales,"200 to 1,000",200 to 300
-63001,Ystwyth at Pont Llolwyn,52.38,-4.07,170.1,265,Wales,50 to 200,200 to 300
-63004,Ystwyth at Cwm Ystwyth,52.35,-3.78,31.85,455,Wales,Under 50,Over 300
-64001,Dyfi at Dyfi Bridge,52.6,-3.85,464.6,281,Wales,"200 to 1,000",200 to 300
-64002,Dysynni at Pont-y-Garth,52.64,-4.02,74.93,314,Wales,50 to 200,Over 300
-64006,Leri at Dolybont,52.47,-4.01,47.01,262,Wales,Under 50,200 to 300
-65001,Glaslyn at Beddgelert,53.01,-4.1,66.96,338,Wales,50 to 200,Over 300
-65004,Gwyrfai at Bontnewydd,53.11,-4.27,46.11,295,Wales,Under 50,200 to 300
-65005,Erch at Pencaenewydd,52.94,-4.38,19.42,175,Wales,Under 50,100 to 200
-65006,Seiont at Peblic Mill,53.14,-4.25,79.89,321,Wales,50 to 200,Over 300
-65007,Dwyfor at Garndolbenmaen,52.96,-4.24,51.6,268,Wales,50 to 200,200 to 300
-65008,Peris at Nant Peris,53.1,-4.08,10.33,527,Wales,Under 50,Over 300
-66001,Clwyd at Pont-y-Cambwll,53.23,-3.39,404.56,207,Wales,"200 to 1,000",200 to 300
-66004,Wheeler at Bodfari,53.23,-3.34,62.91,207,Wales,50 to 200,200 to 300
-66006,Elwy at Pont-y-Gwyddel,53.23,-3.57,191.36,284,Wales,50 to 200,200 to 300
-66011,Conwy at Cwmlanerch,53.11,-3.79,340.12,342,Wales,"200 to 1,000",Over 300
-67001,Dee at Bala,52.91,-3.58,262.83,376,Wales,"200 to 1,000",Over 300
-67005,Ceiriog at Brynkinalt Weir,52.93,-3.05,111.72,386,Wales,50 to 200,Over 300
-67006,Alwen at Druid,52.98,-3.43,185.48,356,Wales,50 to 200,Over 300
-67008,Alyn at Pont-y-Capel,53.08,-2.99,225.66,233,Wales,"200 to 1,000",200 to 300
-67010,Gelyn at Cynefail,52.96,-3.72,12.76,424,Wales,Under 50,Over 300
-67015,Dee at Manley Hall,52.97,-2.97,1008.72,339,Wales,"Over 1,000",Over 300
-67018,Dee at New Inn,52.86,-3.67,53.38,387,Wales,50 to 200,Over 300
-67025,Clywedog at Bowling Bank,53.03,-2.9,103.61,164,Wales,50 to 200,100 to 200
-67033,Dee at Chester Suspension Bridge,53.19,-2.88,1800.73,242,Wales,"Over 1,000",200 to 300
-68001,Weaver at Ashbrook,53.17,-2.49,622.69,79,North-west England,"200 to 1,000",Under 100
-68003,Dane at Rudheath,53.24,-2.5,412.45,144,North-west England,"200 to 1,000",100 to 200
-68004,Wistaston Brook at Marshfield Bridge,53.09,-2.49,90.09,82,North-west England,50 to 200,Under 100
-68005,Weaver at Audlem,52.98,-2.52,201.38,89,North-west England,"200 to 1,000",Under 100
-68020,Gowy at Bridge Trafford,53.23,-2.83,148.66,52,North-west England,50 to 200,Under 100
-69002,Irwell at Adelphi Weir,53.49,-2.27,552.18,212,North-west England,"200 to 1,000",200 to 300
-69007,Mersey at Ashton Weir,53.44,-2.34,667.28,242,North-west England,"200 to 1,000",200 to 300
-69012,Bollin at Wilmslow,53.33,-2.23,68.38,183,North-west England,50 to 200,100 to 200
-69015,Etherow at Compstall,53.41,-2.06,149.4,342,North-west England,50 to 200,Over 300
-69017,Goyt at Marple Bridge,53.4,-2.06,184.23,309,North-west England,50 to 200,Over 300
-69023,Roch at Blackford Bridge,53.57,-2.29,190.46,218,North-west England,50 to 200,200 to 300
-69027,Tame at Portwood,53.42,-2.14,146.0,259,North-west England,50 to 200,200 to 300
-69030,Sankey Brook at Causey Bridges,53.43,-2.62,147.74,51,North-west England,50 to 200,Under 100
-69032,Alt at Kirkby,53.48,-2.92,96.61,35,North-west England,50 to 200,Under 100
-69043,Irk at Collyhurst Weir,53.49,-2.23,72.3,116,North-west England,50 to 200,100 to 200
-70002,Douglas at Wanes Blades Bridge,53.61,-2.79,189.78,97,North-west England,50 to 200,Under 100
-7001,Findhorn at Shenachie,57.38,-3.95,415.59,560,East Scotland,"200 to 1,000",Over 300
-7002,Findhorn at Forres,57.6,-3.64,781.77,442,East Scotland,"200 to 1,000",Over 300
-7003,Lossie at Sheriffmills,57.65,-3.35,216.66,192,East Scotland,"200 to 1,000",100 to 200
-7005,Divie at Dunphail,57.51,-3.66,164.63,316,East Scotland,50 to 200,Over 300
-7006,Lossie at Torwinny,57.52,-3.45,20.62,346,East Scotland,Under 50,Over 300
-71001,Ribble at Samlesbury,53.77,-2.62,1144.7,220,North-west England,"Over 1,000",200 to 300
-71004,Calder at Whalley Weir,53.82,-2.41,317.44,221,North-west England,"200 to 1,000",200 to 300
-71006,Ribble at Henthorn,53.85,-2.42,446.17,238,North-west England,"200 to 1,000",200 to 300
-71008,Hodder at Hodder Place,53.85,-2.45,258.14,245,North-west England,"200 to 1,000",200 to 300
-71014,Darwen at Blue Bridge,53.74,-2.66,136.2,163,North-west England,50 to 200,100 to 200
-72002,Wyre at St Michaels,53.86,-2.82,273.75,146,North-west England,"200 to 1,000",100 to 200
-72004,Lune at Caton,54.08,-2.72,985.38,275,North-west England,"200 to 1,000",200 to 300
-72005,Lune at Killington,54.31,-2.58,219.24,317,North-west England,"200 to 1,000",Over 300
-72007,Brock at upstream of A6,53.86,-2.74,31.51,196,North-west England,Under 50,100 to 200
-72009,Wenning at Wennington,54.13,-2.59,139.37,231,North-west England,50 to 200,200 to 300
-72014,Conder at Galgate,53.99,-2.79,28.99,131,North-west England,Under 50,100 to 200
-72015,Lune at Lunes Bridge,54.42,-2.6,140.83,318,North-west England,50 to 200,Over 300
-73005,Kent at Sedgwick,54.28,-2.76,212.24,234,North-west England,"200 to 1,000",200 to 300
-73009,Sprint at Sprint Mill,54.36,-2.75,34.69,334,North-west England,Under 50,Over 300
-73010,Leven at Newby Bridge,54.27,-2.97,247.97,229,North-west England,"200 to 1,000",200 to 300
-73011,Mint at Mint Bridge,54.34,-2.73,65.44,231,North-west England,50 to 200,200 to 300
-73014,Brathay at Jeffy Knotts,54.42,-2.99,56.57,291,North-west England,50 to 200,200 to 300
-73015,Keer at High Keer Weir,54.14,-2.73,30.04,93,North-west England,Under 50,Under 100
-74001,Duddon at Duddon Hall,54.3,-3.24,85.25,315,North-west England,50 to 200,Over 300
-74005,Ehen at Braystones,54.44,-3.53,129.51,219,North-west England,50 to 200,200 to 300
-74006,Calder at Calder Hall,54.43,-3.49,43.89,284,North-west England,Under 50,200 to 300
-74007,Esk at Cropple How,54.37,-3.34,70.04,318,North-west England,50 to 200,Over 300
-75003,Derwent at Ouse Bridge,54.68,-3.24,363.04,334,North-west England,"200 to 1,000",Over 300
-75004,Cocker at Southwaite Bridge,54.64,-3.35,116.16,300,North-west England,50 to 200,200 to 300
-75017,Ellen at Bullgill,54.73,-3.41,102.57,164,North-west England,50 to 200,100 to 200
-76003,Eamont at Udford,54.67,-2.66,407.0,333,North-west England,"200 to 1,000",Over 300
-76005,Eden at Temple Sowerby,54.65,-2.61,618.22,283,North-west England,"200 to 1,000",200 to 300
-76007,Eden at Sheepmount,54.9,-2.95,2276.0,248,North-west England,"Over 1,000",200 to 300
-76008,Irthing at Greenholme,54.91,-2.8,333.42,225,North-west England,"200 to 1,000",200 to 300
-76011,Coal Burn at Coalburn,55.09,-2.48,1.63,305,North-west England,Under 50,Over 300
-76014,Eden at Kirkby Stephen,54.48,-2.35,66.82,395,North-west England,50 to 200,Over 300
-77002,Esk at Canonbie,55.07,-2.95,495.42,279,West Scotland,"200 to 1,000",200 to 300
-77003,Liddel Water at Rowanburnfoot,55.07,-2.92,319.29,266,West Scotland,"200 to 1,000",200 to 300
-77004,Kirtle Water at Mossknowe,55.01,-3.12,69.93,142,West Scotland,50 to 200,100 to 200
-78003,Annan at Brydekirk,55.02,-3.27,925.0,226,West Scotland,"200 to 1,000",200 to 300
-78004,Kinnel Water at Redhall,55.17,-3.45,76.17,243,West Scotland,50 to 200,200 to 300
-78006,Annan at Woodfoot,55.29,-3.42,218.02,352,West Scotland,"200 to 1,000",Over 300
-79002,Nith at Friars Carse,55.15,-3.69,797.7,294,West Scotland,"200 to 1,000",200 to 300
-79003,Nith at Hall Bridge,55.39,-4.08,153.01,330,West Scotland,50 to 200,Over 300
-79004,Scar Water at Capenoch,55.23,-3.82,142.69,319,West Scotland,50 to 200,Over 300
-79005,Cluden Water at Fiddlers Ford,55.1,-3.68,237.21,216,West Scotland,"200 to 1,000",200 to 300
-79006,Nith at Drumlanrig,55.27,-3.8,469.03,328,West Scotland,"200 to 1,000",Over 300
-80001,Urr at Dalbeattie,54.93,-3.84,197.07,155,West Scotland,50 to 200,100 to 200
-80002,Dee at Glenlochar,54.96,-3.98,810.39,258,West Scotland,"200 to 1,000",200 to 300
-80003,White Laggan Burn at Loch Dee,55.07,-4.4,5.74,440,West Scotland,Under 50,Over 300
-80004,Green Burn at Loch Dee,55.08,-4.38,2.64,373,West Scotland,Under 50,Over 300
-80005,Dargall Lane at Loch Dee,55.08,-4.43,2.07,474,West Scotland,Under 50,Over 300
-80006,Blackwater at Loch Dee,55.09,-4.39,15.72,382,West Scotland,Under 50,Over 300
-8004,Avon at Delnashaugh,57.4,-3.36,540.7,525,East Scotland,"200 to 1,000",Over 300
-8005,Spey at Boat of Garten,57.25,-3.75,1261.31,522,East Scotland,"Over 1,000",Over 300
-8006,Spey at Boat o Brig,57.55,-3.14,2852.4,460,East Scotland,"Over 1,000",Over 300
-8009,Dulnain at Balnaan Bridge,57.3,-3.7,272.2,461,East Scotland,"200 to 1,000",Over 300
-8011,Livet at Minmore,57.34,-3.33,102.78,445,East Scotland,50 to 200,Over 300
-8013,Feshie at Feshie Bridge,57.12,-3.9,229.63,618,East Scotland,"200 to 1,000",Over 300
-81002,Cree at Newton Stewart,54.96,-4.48,366.21,238,West Scotland,"200 to 1,000",200 to 300
-81003,Luce at Airyhemming,54.9,-4.84,170.7,182,West Scotland,50 to 200,100 to 200
-81004,Bladnoch at Low Malzie,54.86,-4.52,329.07,105,West Scotland,"200 to 1,000",100 to 200
-81006,Water of Minnoch at Minnoch Bridge,55.04,-4.56,139.01,323,West Scotland,50 to 200,Over 300
-81007,Water of Fleet at Rusko,54.91,-4.2,77.4,195,West Scotland,50 to 200,100 to 200
-82001,Girvan at Robstone,55.26,-4.81,243.63,193,West Scotland,"200 to 1,000",100 to 200
-82003,Stinchar at Balnowlart,55.11,-4.97,324.54,201,West Scotland,"200 to 1,000",200 to 300
-83003,Ayr at Catrine,55.5,-4.34,167.25,281,West Scotland,50 to 200,200 to 300
-83004,Lugar Water at Langholm,55.47,-4.36,203.82,255,West Scotland,"200 to 1,000",200 to 300
-83006,Ayr at Mainholm,55.46,-4.59,579.04,219,West Scotland,"200 to 1,000",200 to 300
-83007,Lugton Water at Eglinton Castle,55.64,-4.68,56.94,99,West Scotland,50 to 200,Under 100
-83009,Garnock at Kilwinning,55.65,-4.69,175.26,159,West Scotland,50 to 200,100 to 200
-83010,Irvine at Newmilns,55.61,-4.33,75.48,232,West Scotland,50 to 200,200 to 300
-83013,Irvine at Glenfield,55.6,-4.49,211.9,167,West Scotland,"200 to 1,000",100 to 200
-84001,Kelvin at Killermont,55.91,-4.31,335.22,138,West Scotland,"200 to 1,000",100 to 200
-84004,Clyde at Sills of Clyde,55.66,-3.71,742.28,343,West Scotland,"200 to 1,000",Over 300
-84005,Clyde at Blairston,55.8,-4.07,1699.36,279,West Scotland,"Over 1,000",200 to 300
-84008,Rotten Calder Water at Redlees,55.82,-4.11,55.41,192,West Scotland,50 to 200,100 to 200
-84009,Nethan at Kirkmuirhill,55.67,-3.89,67.08,291,West Scotland,50 to 200,200 to 300
-84012,White Cart Water at Hawkhead,55.84,-4.4,236.26,146,West Scotland,"200 to 1,000",100 to 200
-84013,Clyde at Daldowie,55.83,-4.12,1901.23,265,West Scotland,"Over 1,000",200 to 300
-84014,Avon Water at Fairholm,55.74,-3.99,263.06,245,West Scotland,"200 to 1,000",200 to 300
-84016,Luggie Water at Condorrat,55.93,-4.02,35.34,139,West Scotland,Under 50,100 to 200
-84017,Black Cart Water at Milliken Park,55.83,-4.54,103.16,175,West Scotland,50 to 200,100 to 200
-84018,Clyde at Tulliford Mill,55.64,-3.76,938.38,330,West Scotland,"200 to 1,000",Over 300
-84019,North Calder Water at Calderpark,55.84,-4.11,129.33,151,West Scotland,50 to 200,100 to 200
-84020,Glazert Water at Milton of Campsie,55.96,-4.15,51.92,274,West Scotland,50 to 200,200 to 300
-84022,Duneaton at Maidencots,55.52,-3.7,111.68,340,West Scotland,50 to 200,Over 300
-84026,Allander Water at Milngavie,55.93,-4.31,30.65,187,West Scotland,Under 50,100 to 200
-84030,White Cart Water at Overlee,55.79,-4.27,106.42,198,West Scotland,50 to 200,100 to 200
-85001,Leven at Linnbrane,55.99,-4.58,786.09,238,West Scotland,"200 to 1,000",200 to 300
-85002,Endrick Water at Gaidrew,56.05,-4.43,219.06,192,West Scotland,"200 to 1,000",100 to 200
-85003,Falloch at Glen Falloch,56.34,-4.72,79.92,446,West Scotland,50 to 200,Over 300
-85004,Luss Water at Luss,56.1,-4.64,35.49,348,West Scotland,Under 50,Over 300
-88001,Carradale at Dippen,55.58,-5.5,58.84,186,West Scotland,50 to 200,100 to 200
-89002,Linne nam Beathach at Victoria Bridge,56.54,-4.81,49.85,437,West Scotland,Under 50,Over 300
-89003,Orchy at Glen Orchy,56.45,-4.85,249.93,408,West Scotland,"200 to 1,000",Over 300
-89005,Lochy at Inverlochy,56.4,-4.92,47.03,425,West Scotland,Under 50,Over 300
-89007,Abhainn a' Bhealaich at Braevallich,56.22,-5.3,23.55,327,West Scotland,Under 50,Over 300
-90003,Nevis at Claggan,56.82,-5.09,69.2,511,West Scotland,50 to 200,Over 300
-9002,Deveron at Muiresk,57.54,-2.49,961.43,244,East Scotland,"200 to 1,000",200 to 300
-9003,Isla at Grange,57.54,-2.85,179.97,208,East Scotland,50 to 200,200 to 300
-9004,Bogie at Redcraig,57.42,-2.8,182.43,297,East Scotland,50 to 200,200 to 300
-9005,Allt Deveron at Cabrach,57.35,-3.03,68.07,439,East Scotland,50 to 200,Over 300
-92001,Shiel at Shielfoot,56.76,-5.82,255.12,259,West Scotland,"200 to 1,000",200 to 300
-93001,Carron at New Kelso,57.43,-5.43,139.21,356,West Scotland,50 to 200,Over 300
-94001,Ewe at Poolewe,57.76,-5.6,441.2,311,West Scotland,"200 to 1,000",Over 300
-95001,Inver at Little Assynt,58.17,-5.15,138.46,292,West Scotland,50 to 200,200 to 300
-96001,Halladale at Halladale,58.48,-3.9,193.73,175,West Scotland,50 to 200,100 to 200
-96002,Naver at Apigill,58.48,-4.21,474.02,224,West Scotland,"200 to 1,000",200 to 300
-96004,Strathmore at Allnabad,58.35,-4.64,105.35,325,West Scotland,50 to 200,Over 300
-97002,Thurso at Halkirk,58.52,-3.49,414.48,149,West Scotland,"200 to 1,000",100 to 200
+gauge,name,lat,lon,x,y,area_km2,height_m,region,area,height
+10002,Ugie at Inverugie,57.53,-1.83,410279,848885,325.72,87,East Scotland,"200 to 1,000",Under 100
+10003,Ythan at Ellon,57.36,-2.09,394684,829950,532.29,108,East Scotland,"200 to 1,000",100 to 200
+1001,Wick at Tarroul,58.48,-3.27,326039,955342,158.18,80,East Scotland,50 to 200,Under 100
+101002,Medina at Shide,50.69,-1.29,450249,88057,30.61,60,South-east England,Under 50,Under 100
+101005,Eastern Yar at Budbridge,50.65,-1.25,453120,83637,24.31,92,South-east England,Under 50,Under 100
+102001,Cefni at Bodffordd,53.27,-4.36,242715,377378,21.01,68,Wales,Under 50,Under 100
+106001,Creed at Creed Bridge,58.2,-6.42,140402,931987,44.93,100,West Scotland,Under 50,Under 100
+107001,Durkadale at Durkadale,59.11,-3.23,329659,1025442,19.6,99,West Scotland,Under 50,Under 100
+11001,Don at Parkhill,57.22,-2.19,388625,814377,1269.16,262,East Scotland,"Over 1,000",200 to 300
+11003,Don at Bridge of Alford,57.24,-2.72,356642,816817,509.94,408,East Scotland,"200 to 1,000",Over 300
+11004,Urie at Pitcaple,57.32,-2.46,372395,825587,195.44,206,East Scotland,50 to 200,200 to 300
+12001,Dee at Woodend,57.05,-2.6,363698,795597,1380.05,512,East Scotland,"Over 1,000",Over 300
+12002,Dee at Park,57.08,-2.34,379488,798828,1833.21,447,East Scotland,"Over 1,000",Over 300
+12005,Muick at Invermuick,57.04,-3.05,336382,794814,109.38,592,East Scotland,50 to 200,Over 300
+12006,Gairn at Invergairn,57.06,-3.07,335203,797059,145.91,557,East Scotland,50 to 200,Over 300
+12007,Dee at Mar Lodge,56.99,-3.49,309562,789745,291.99,682,East Scotland,"200 to 1,000",Over 300
+12008,Feugh at Heugh Head,57.03,-2.52,368535,793331,232.85,330,East Scotland,"200 to 1,000",Over 300
+12009,Water of Dye at Charr,56.94,-2.62,362374,783363,42.04,420,East Scotland,Under 50,Over 300
+13001,Bervie at Inverbervie,56.85,-2.29,382411,773211,124.47,149,East Scotland,50 to 200,100 to 200
+13004,Prosen Water at Prosen Bridge,56.71,-2.99,339491,758027,107.52,431,East Scotland,50 to 200,Over 300
+13005,Lunan Water at Kirkton Mill,56.64,-2.56,365751,749937,128.92,97,East Scotland,50 to 200,Under 100
+13007,North Esk at Logie Mill,56.77,-2.49,370148,764375,747.04,311,East Scotland,"200 to 1,000",Over 300
+13008,South Esk at Brechin,56.73,-2.66,359714,760010,489.69,342,East Scotland,"200 to 1,000",Over 300
+14001,Eden at Kemback,56.33,-2.95,341354,715697,308.74,109,East Scotland,"200 to 1,000",100 to 200
+14002,Dighty Water at Balmossie Mill,56.48,-2.85,347744,732311,127.62,147,East Scotland,50 to 200,100 to 200
+14005,Motray Water at St Michaels,56.39,-2.91,343916,722341,58.3,80,East Scotland,50 to 200,Under 100
+15006,Tay at Ballathie,56.51,-3.39,314553,736193,4586.78,411,East Scotland,"Over 1,000",Over 300
+15007,Tay at Pitnacree,56.66,-3.76,292213,753408,1149.08,467,East Scotland,"Over 1,000",Over 300
+15010,Isla at Wester Cardean,56.61,-3.15,329509,747050,363.77,362,East Scotland,"200 to 1,000",Over 300
+15011,Lyon at Comrie Bridge,56.61,-3.98,278568,748212,388.33,552,East Scotland,"200 to 1,000",Over 300
+15012,Tummel at Pitlochry,56.7,-3.72,294776,757798,1666.32,485,East Scotland,"Over 1,000",Over 300
+15013,Almond at Almondbank,56.42,-3.51,306949,726332,173.3,408,East Scotland,50 to 200,Over 300
+15014,Ardle at Kindrogan,56.75,-3.54,305922,763100,105.53,508,East Scotland,50 to 200,Over 300
+15016,Tay at Kenmore,56.6,-3.99,277922,747117,598.28,446,East Scotland,"200 to 1,000",Over 300
+15021,Lunan Burn at Mill Bank,56.55,-3.33,318332,740571,94.45,180,East Scotland,50 to 200,100 to 200
+15023,Braan at Hermitage,56.56,-3.61,301145,742053,210.71,408,East Scotland,"200 to 1,000",Over 300
+15024,Dochart at Killin,56.46,-4.33,256524,732196,232.57,443,East Scotland,"200 to 1,000",Over 300
+15025,Ericht at Craighall,56.61,-3.35,317234,747273,437.4,452,East Scotland,"200 to 1,000",Over 300
+15030,Dean Water at Dean Bridge,56.6,-3.15,329491,745937,244.32,131,East Scotland,"200 to 1,000",100 to 200
+15039,Tilt at Marble Lodge,56.82,-3.82,289009,771311,166.43,675,East Scotland,50 to 200,Over 300
+16001,Earn at Kinkell Bridge,56.33,-3.73,293127,716636,584.66,315,East Scotland,"200 to 1,000",Over 300
+16003,Ruchill Water at Cultybraggan,56.36,-4.0,276531,720427,101.07,395,East Scotland,50 to 200,Over 300
+16004,Earn at Forteviot Bridge,56.35,-3.55,304306,718596,783.89,274,East Scotland,"200 to 1,000",200 to 300
+17001,Carron at Headswood,56.02,-3.88,282912,682382,121.14,244,East Scotland,50 to 200,200 to 300
+17003,Bonny Water at Bonnybridge,56.0,-3.89,282228,680173,51.49,111,East Scotland,50 to 200,100 to 200
+17004,Ore at Balfour Mains,56.18,-3.08,333054,699121,159.19,125,East Scotland,50 to 200,100 to 200
+17005,Avon at Polmonthill,56.0,-3.68,295323,679835,194.81,161,East Scotland,50 to 200,100 to 200
+17015,North Queich at Lathro,56.22,-3.43,311421,703968,24.6,249,East Scotland,Under 50,200 to 300
+17018,Greens Burn at Damleys Cottage,56.22,-3.36,315761,703880,10.35,169,East Scotland,Under 50,100 to 200
+18001,Allan Water at Kinbuck,56.23,-3.95,279210,705871,160.28,245,East Scotland,50 to 200,200 to 300
+18002,Devon at Glenochil,56.14,-3.84,285761,695669,178.69,288,East Scotland,50 to 200,200 to 300
+18003,Teith at Bridge of Teith,56.19,-4.06,272259,701619,515.62,338,East Scotland,"200 to 1,000",Over 300
+18008,Leny at Anie,56.26,-4.29,258247,709858,192.41,420,East Scotland,50 to 200,Over 300
+18010,Forth at Gargunnock,56.13,-4.07,271438,694961,391.3,143,East Scotland,"200 to 1,000",100 to 200
+18011,Forth at Craigforth,56.14,-3.97,277684,695892,1027.65,240,East Scotland,"Over 1,000",200 to 300
+18014,Bannock Burn at Bannockburn,56.1,-3.91,281289,691336,25.37,179,East Scotland,Under 50,100 to 200
+18017,Monachyle Burn at Balquhidder,56.37,-4.47,247539,722483,6.92,505,East Scotland,Under 50,Over 300
+18018,Kirkton Burn at Balquhidder,56.37,-4.38,253096,722287,7.01,544,East Scotland,Under 50,Over 300
+19001,Almond at Craigiehall,55.96,-3.34,316440,674920,379.52,177,East Scotland,"200 to 1,000",100 to 200
+19006,Water of Leith at Murrayfield,55.95,-3.24,322663,673691,102.27,229,East Scotland,50 to 200,200 to 300
+19010,Braid Burn at Liberton,55.92,-3.17,326977,670276,15.4,190,East Scotland,Under 50,100 to 200
+19017,Gogar Burn at Turnhouse,55.95,-3.35,315794,673819,40.31,112,East Scotland,Under 50,100 to 200
+19020,Almond at Whitburn,55.87,-3.68,294972,665368,32.03,210,East Scotland,Under 50,200 to 300
+20002,West Peffer Burn at Luffness,56.02,-2.82,348982,681091,25.51,32,East Scotland,Under 50,Under 100
+20003,Tyne at Spilmersford,55.91,-2.87,345712,668886,162.77,195,East Scotland,50 to 200,100 to 200
+20007,Gifford Water at Lennoxlove,55.94,-2.78,351375,672158,67.77,221,East Scotland,50 to 200,200 to 300
+2001,Helmsdale at Kilphedir,58.14,-3.7,300010,918047,553.23,213,East Scotland,"200 to 1,000",200 to 300
+2002,Brora at Bruachrobie,58.01,-3.88,289010,903858,423.48,259,East Scotland,"200 to 1,000",200 to 300
+21003,Tweed at Peebles,55.65,-3.18,325840,640239,698.13,355,East Scotland,"200 to 1,000",Over 300
+21006,Tweed at Boleside,55.59,-2.8,349676,633220,1505.54,358,East Scotland,"Over 1,000",Over 300
+21008,Teviot at Ormiston Mill,55.55,-2.47,370445,628578,1121.54,239,East Scotland,"Over 1,000",200 to 300
+21009,Tweed at Norham,55.72,-2.16,390047,647409,4398.76,264,East Scotland,"Over 1,000",200 to 300
+21011,Yarrow Water at Philiphaugh,55.54,-2.89,343933,627725,232.45,411,East Scotland,"200 to 1,000",Over 300
+21012,Teviot at Hawick,55.43,-2.76,352003,615386,324.42,283,East Scotland,"200 to 1,000",200 to 300
+21013,Gala Water at Galashiels,55.63,-2.83,347839,637694,205.44,340,East Scotland,"200 to 1,000",Over 300
+21015,Leader Water at Earlston,55.64,-2.69,356664,638710,239.12,292,East Scotland,"200 to 1,000",200 to 300
+21016,Eye Water at Eyemouth Mill,55.87,-2.09,394466,664096,118.86,150,East Scotland,50 to 200,100 to 200
+21017,Ettrick Water at Brockhoperig,55.41,-3.21,323487,613563,38.59,470,East Scotland,Under 50,Over 300
+21018,Lyne Water at Lyne Station,55.65,-3.26,320806,640327,173.99,304,East Scotland,50 to 200,Over 300
+21022,Whiteadder Water at Hutton Castle,55.79,-2.19,388184,655205,502.23,236,East Scotland,"200 to 1,000",200 to 300
+21023,Leet Water at Coldstream,55.65,-2.26,383736,639638,112.95,88,East Scotland,50 to 200,Under 100
+21024,Jed Water at Jedburgh,55.48,-2.55,365336,620825,139.95,253,East Scotland,50 to 200,200 to 300
+21026,Tima Water at Deephope,55.41,-3.14,327919,613488,30.99,389,East Scotland,Under 50,Over 300
+21027,Blackadder Water at Mouth Bridge,55.77,-2.28,382531,652998,155.34,195,East Scotland,50 to 200,100 to 200
+22001,Coquet at Morwick,55.33,-1.63,423573,604056,578.25,225,North-east England,"200 to 1,000",200 to 300
+22006,Blyth at Hartford Bridge,55.11,-1.62,424340,579577,273.67,115,North-east England,"200 to 1,000",100 to 200
+22007,Wansbeck at Mitford,55.17,-1.73,417297,586221,282.01,182,North-east England,"200 to 1,000",100 to 200
+22009,Coquet at Rothbury,55.31,-1.9,406446,601772,345.98,284,North-east England,"200 to 1,000",200 to 300
+23001,Tyne at Bywell,54.95,-1.94,403941,561707,2172.36,286,North-east England,"Over 1,000",200 to 300
+23004,South Tyne at Haydon Bridge,54.98,-2.23,385378,565068,749.89,350,North-east England,"200 to 1,000",Over 300
+23006,South Tyne at Featherstone,54.94,-2.51,367425,560712,323.05,429,North-east England,"200 to 1,000",Over 300
+23007,Derwent at Rowlands Gill,54.92,-1.74,416763,558398,243.99,281,North-east England,"200 to 1,000",200 to 300
+23008,Rede at Rede Bridge,55.14,-2.21,386711,582869,345.19,284,North-east England,"200 to 1,000",200 to 300
+23011,Kielder Burn at Kielder,55.25,-2.56,364498,595234,58.59,408,North-east England,50 to 200,Over 300
+23016,Ouse Burn at Crag Hall,55.0,-1.6,425686,567343,53.62,72,North-east England,50 to 200,Under 100
+24001,Wear at Sunderland Bridge,54.73,-1.59,426502,537301,661.18,301,North-east England,"200 to 1,000",Over 300
+24003,Wear at Stanhope,54.75,-2.03,398167,539450,173.5,472,North-east England,50 to 200,Over 300
+24004,Bedburn Beck at Bedburn,54.68,-1.82,411704,531675,74.12,316,North-east England,50 to 200,Over 300
+24005,Browney at Burnhall,54.74,-1.6,425851,538410,178.99,197,North-east England,50 to 200,100 to 200
+25001,Tees at Darlington Broken Scar,54.52,-1.6,425991,513930,847.69,361,North-east England,"200 to 1,000",Over 300
+25003,Trout Beck at Moor House,54.7,-2.38,375608,533952,11.39,657,North-east England,Under 50,Over 300
+25006,Greta at Rutherford Bridge,54.51,-1.95,403335,512745,86.81,402,North-east England,50 to 200,Over 300
+25012,Harwood Beck at Harwood,54.67,-2.23,385264,530572,24.58,539,North-east England,Under 50,Over 300
+25020,Skerne at Preston le Skerne,54.61,-1.55,429163,523964,152.77,112,North-east England,50 to 200,100 to 200
+25021,Skerne at Bradbury,54.65,-1.51,431716,528432,75.7,115,North-east England,50 to 200,100 to 200
+25029,Leven at Foxton Bridge,54.48,-1.3,445454,509631,183.86,131,North-east England,50 to 200,100 to 200
+26003,Foston Beck at Foston Mill,53.98,-0.33,509616,455062,59.59,77,North-east England,50 to 200,Under 100
+26005,Gypsey Race at Boynton,54.09,-0.26,513906,467410,248.13,107,North-east England,"200 to 1,000",100 to 200
+26006,Elmswell Beck at Little Driffield,54.0,-0.46,501043,457094,8.82,52,North-east England,Under 50,Under 100
+26008,Mires Beck at North Cave,53.77,-0.65,489077,431252,40.96,81,North-east England,Under 50,Under 100
+26009,West Beck at Snakeholme Lock,53.99,-0.37,506968,456113,195.61,105,North-east England,50 to 200,100 to 200
+27001,Nidd at Hunsingore Weir,53.97,-1.35,442736,452854,493.92,195,North-east England,"200 to 1,000",100 to 200
+27002,Wharfe at Wetherby Flint Mill,53.92,-1.36,442131,447285,759.04,273,North-east England,"200 to 1,000",200 to 300
+27003,Aire at Beal,53.72,-1.2,452889,425140,1935.97,190,North-east England,"Over 1,000",100 to 200
+27006,Don at Sheffield Hadfields,53.41,-1.42,438653,390511,364.88,262,North-east England,"200 to 1,000",200 to 300
+27007,Ure at Westwick,54.1,-1.46,435410,467258,912.59,273,North-east England,"200 to 1,000",200 to 300
+27009,Ouse at Skelton,53.99,-1.13,457140,455234,3300.8,185,North-east England,"Over 1,000",100 to 200
+27021,Don at Doncaster,53.53,-1.14,457104,404048,1252.85,154,North-east England,"Over 1,000",100 to 200
+27023,Dearne at Barnsley Weir,53.56,-1.47,435205,407173,119.56,148,North-east England,50 to 200,100 to 200
+27025,Rother at Woodhouse Mill,53.37,-1.35,443346,386101,354.93,133,North-east England,"200 to 1,000",100 to 200
+27026,Rother at Whittington,53.27,-1.41,439446,374941,167.03,163,North-east England,50 to 200,100 to 200
+27029,Calder at Elland,53.69,-1.81,412645,421522,340.74,292,North-east England,"200 to 1,000",200 to 300
+27030,Dearne at Adwick,53.51,-1.28,447847,401721,310.98,105,North-east England,"200 to 1,000",100 to 200
+27032,Hebden Beck at Hebden,54.07,-1.96,402715,463786,22.24,453,North-east England,Under 50,Over 300
+27034,Ure at Kilgram Bridge,54.27,-1.71,418984,486077,510.93,366,North-east England,"200 to 1,000",Over 300
+27035,Aire at Kildwick Bridge,53.91,-1.98,401411,445983,283.39,230,North-east England,"200 to 1,000",200 to 300
+27038,Costa Beck at Gatehouses,54.24,-0.81,477653,483354,8.85,78,North-east England,Under 50,Under 100
+27041,Derwent at Buttercrambe,54.02,-0.89,472824,458792,1594.24,128,North-east England,"Over 1,000",100 to 200
+27042,Dove at Kirkby Mills,54.26,-0.92,470450,485464,60.34,221,North-east England,50 to 200,200 to 300
+27043,Wharfe at Addingham,53.94,-1.86,409288,449330,430.0,360,North-east England,"200 to 1,000",Over 300
+27047,Snaizeholme Beck at Low Houses,54.29,-2.26,383173,488295,11.34,440,North-east England,Under 50,Over 300
+27049,Rye at Ness,54.2,-0.94,469248,478768,237.61,223,North-east England,"200 to 1,000",200 to 300
+27051,Crimple at Burn Bridge,53.96,-1.57,428312,451631,8.17,174,North-east England,Under 50,100 to 200
+27062,Nidd at Skip Bridge,54.0,-1.27,447950,456243,523.49,185,North-east England,"200 to 1,000",100 to 200
+27064,Went at Walden Stubbs,53.64,-1.17,454973,416263,86.35,49,North-east England,50 to 200,Under 100
+27065,Holme at Huddersfield Queens Mill,53.64,-1.79,413982,415963,100.71,276,North-east England,50 to 200,200 to 300
+27071,Swale at Crakehill,54.15,-1.35,442553,472881,1354.42,182,North-east England,"Over 1,000",100 to 200
+27073,Brompton Beck at Snainton Ings,54.2,-0.57,493383,479194,8.06,82,North-east England,Under 50,Under 100
+27077,Bradford Beck at Shipley,53.83,-1.77,415236,437106,57.58,193,North-east England,50 to 200,100 to 200
+27079,Calder at Methley,53.73,-1.38,441002,426134,950.19,205,North-east England,"200 to 1,000",200 to 300
+27080,Aire at Oulton Lemonroyd,53.75,-1.42,438345,428337,861.57,194,North-east England,"200 to 1,000",100 to 200
+27084,Eastburn Beck at Crosshills,53.9,-1.97,402069,444871,41.01,260,North-east England,Under 50,200 to 300
+27087,Derwent at Low Marishes,54.19,-0.73,482966,477882,475.93,101,North-east England,"200 to 1,000",100 to 200
+27089,Wharfe at Tadcaster,53.89,-1.28,447419,443998,815.34,258,North-east England,"200 to 1,000",200 to 300
+27090,Swale at Catterick Bridge,54.39,-1.65,422826,499447,497.56,358,North-east England,"200 to 1,000",Over 300
+28001,Derwent at Yorkshire Bridge,53.36,-1.7,420063,384833,126.7,416,Midlands and Severn,50 to 200,Over 300
+28003,Tame at Water Orton,52.52,-1.75,417061,291376,405.6,144,Midlands and Severn,"200 to 1,000",100 to 200
+28008,Dove at Rocester Weir,52.95,-1.83,411519,339193,397.98,270,Midlands and Severn,"200 to 1,000",200 to 300
+28009,Trent at Colwick,52.95,-1.08,461911,339576,7466.41,142,Midlands and Severn,"Over 1,000",100 to 200
+28012,Trent at Yoxall,52.76,-1.81,412919,318061,1206.59,129,Midlands and Severn,"Over 1,000",100 to 200
+28015,Idle at Mattersey,53.4,-0.96,469246,389745,528.18,77,Midlands and Severn,"200 to 1,000",Under 100
+28018,Dove at Marston on Dove,52.86,-1.65,423662,329225,884.07,217,Midlands and Severn,"200 to 1,000",200 to 300
+28022,Trent at North Muskham,53.14,-0.8,480370,360989,8209.42,134,Midlands and Severn,"Over 1,000",100 to 200
+28023,Wye at Ashford,53.22,-1.73,418125,369250,152.27,340,Midlands and Severn,50 to 200,Over 300
+28024,Wreake at Syston Mill,52.71,-1.09,461577,312870,417.02,117,Midlands and Severn,"200 to 1,000",100 to 200
+28026,Anker at Polesworth,52.63,-1.61,426494,303654,371.58,108,Midlands and Severn,"200 to 1,000",100 to 200
+28031,Manifold at Ilam,53.05,-1.79,414175,350325,148.14,308,Midlands and Severn,50 to 200,Over 300
+28033,Dove at Hollinsclough,53.2,-1.91,406109,366995,7.92,408,Midlands and Severn,Under 50,Over 300
+28039,Rea at Calthorpe Park,52.46,-1.9,406892,284677,73.69,168,Midlands and Severn,50 to 200,100 to 200
+28040,Trent at Stoke-On-Trent,53.02,-2.16,389364,346979,58.51,185,Midlands and Severn,50 to 200,100 to 200
+28043,Derwent at Chatsworth,53.21,-1.61,426144,368175,344.36,335,Midlands and Severn,"200 to 1,000",Over 300
+28044,Poulter at Cuckney,53.24,-1.15,456825,371778,33.96,111,Midlands and Severn,Under 50,100 to 200
+28046,Dove at Izaak Walton,53.06,-1.78,414841,351439,85.69,317,Midlands and Severn,50 to 200,Over 300
+28048,Amber at Wingfield Park,53.06,-1.44,437628,351563,128.64,158,Midlands and Severn,50 to 200,100 to 200
+28050,Torne at Auckley,53.5,-1.03,464441,400805,130.2,37,Midlands and Severn,50 to 200,Under 100
+28052,Sow at Great Bridgeford,52.84,-2.17,388646,326957,141.76,125,Midlands and Severn,50 to 200,100 to 200
+28055,Ecclesbourne at Duffield,53.0,-1.53,431640,344845,51.06,167,Midlands and Severn,50 to 200,100 to 200
+28056,Rothley Brook at Rothley,52.7,-1.14,458212,311716,91.89,114,Midlands and Severn,50 to 200,100 to 200
+28060,Dover Beck at Lowdham,53.02,-1.03,465165,347407,62.67,88,Midlands and Severn,50 to 200,Under 100
+28066,Cole at Coleshill,52.48,-1.73,418434,286931,119.37,127,Midlands and Severn,50 to 200,100 to 200
+28067,Derwent at Church Wilne,52.88,-1.35,443841,331590,1176.62,241,Midlands and Severn,"Over 1,000",200 to 300
+28072,Greet at Southwell,53.08,-0.93,471774,354177,59.91,68,Midlands and Severn,50 to 200,Under 100
+28074,Soar at Kegworth,52.83,-1.27,449281,326080,1300.46,105,Midlands and Severn,"Over 1,000",100 to 200
+28080,Tame at Lea Marston Lakes,52.54,-1.69,421122,293616,795.11,132,Midlands and Severn,"200 to 1,000",100 to 200
+28081,Tame at Bescot,52.56,-1.98,401453,295796,174.47,149,Midlands and Severn,50 to 200,100 to 200
+28082,Soar at Littlethorpe,52.57,-1.2,454318,297209,180.55,103,Midlands and Severn,50 to 200,100 to 200
+28085,Derwent at St Mary's Bridge,52.93,-1.47,435724,337086,1051.01,259,Midlands and Severn,"Over 1,000",200 to 300
+28091,Ryton at Blyth,53.38,-1.05,463292,387437,228.23,71,Midlands and Severn,"200 to 1,000",Under 100
+28093,Soar at Pillings Lock,52.76,-1.16,456783,318374,1110.11,108,Midlands and Severn,"Over 1,000",100 to 200
+28115,Maun at Mansfield the Dykes,53.17,-1.16,456249,363983,30.56,137,Midlands and Severn,Under 50,100 to 200
+28116,Maun at Whitewater Bridge,53.23,-1.01,466184,370786,156.0,101,Midlands and Severn,50 to 200,100 to 200
+28117,Derwent at Whatstandwell,53.09,-1.51,432914,354866,747.53,306,Midlands and Severn,"200 to 1,000",Over 300
+29002,Great Eau at Claythorpe Mill,53.29,0.12,541411,379100,80.42,68,East England,50 to 200,Under 100
+29003,Lud at Louth,53.37,0.01,533829,387786,55.72,91,East England,50 to 200,Under 100
+29005,Rase at Bishopbridge,53.41,-0.45,503130,391473,63.27,49,East England,50 to 200,Under 100
+29009,Ancholme at Toft Newton,53.37,-0.45,503226,387023,29.31,32,East England,Under 50,Under 100
+30001,Witham at Claypole Mill,53.02,-0.75,483947,347697,295.68,86,East England,"200 to 1,000",Under 100
+30004,Lymn at Partney Mill,53.19,0.1,540405,367937,60.09,65,East England,50 to 200,Under 100
+30005,Witham at Saltersford Total,52.89,-0.62,492945,333397,123.46,120,East England,50 to 200,100 to 200
+30011,Bain at Goulceby Bridge,53.3,-0.13,524720,379747,64.55,108,East England,50 to 200,100 to 200
+30012,Stainfield Beck at Cream Poke Farm,53.25,-0.31,512856,373886,38.22,59,East England,Under 50,Under 100
+30014,Pointon Lode at Pointon,52.87,-0.33,512507,331586,10.93,43,East England,Under 50,Under 100
+30015,Cringle Brook at Stoke Rochford,52.86,-0.63,492336,330047,41.27,129,East England,Under 50,100 to 200
+3003,Oykel at Easter Turnaig,57.96,-4.7,240348,899937,331.67,297,East Scotland,"200 to 1,000",200 to 300
+31002,Glen at Kates Br & King St Br,52.72,-0.36,510868,314855,337.88,63,East England,"200 to 1,000",Under 100
+31006,Gwash at Belmesthorpe,52.68,-0.47,503533,310243,149.17,103,East England,50 to 200,100 to 200
+31010,Chater at Fosters Bridge,52.62,-0.58,496229,303417,68.81,113,East England,50 to 200,100 to 200
+31021,Welland at Ashley,52.52,-0.79,482199,292034,247.09,115,East England,"200 to 1,000",100 to 200
+31023,West Glen at Easton Wood,52.82,-0.57,496464,325676,4.38,108,East England,Under 50,100 to 200
+31025,Gwash South Arm at Manton,52.64,-0.71,487388,305476,23.68,147,East England,Under 50,100 to 200
+32003,Harpers Brook at Old Mill Bridge,52.41,-0.56,498048,280086,70.46,89,East England,50 to 200,Under 100
+32004,Ise Brook at Harrowden,52.33,-0.68,490048,271032,194.36,108,East England,50 to 200,100 to 200
+32006,Nene/Kislingbury at Upton Total,52.23,-0.95,471811,259608,220.69,124,East England,"200 to 1,000",100 to 200
+32008,Nene/Kislingbury at Dodford,52.24,-1.08,462918,260600,104.26,131,East England,50 to 200,100 to 200
+33006,Wissey at Northwold Total,52.54,0.61,577100,296772,259.36,46,East England,"200 to 1,000",Under 100
+33007,Nar at Marham,52.68,0.55,572481,312196,147.39,58,East England,50 to 200,Under 100
+33012,Kym at Meagre Farm,52.25,-0.31,515468,262659,138.16,61,East England,50 to 200,Under 100
+33013,Sapiston at Rectory Bridge,52.38,0.78,589312,279410,196.16,52,East England,50 to 200,Under 100
+33014,Lark at Temple,52.33,0.58,575900,273345,274.04,59,East England,"200 to 1,000",Under 100
+33018,Tove at Cappenham Bridge,52.13,-0.96,471288,248476,132.54,132,East England,50 to 200,100 to 200
+33019,Thet at Melford Bridge,52.41,0.76,587824,282694,311.38,39,East England,"200 to 1,000",Under 100
+33020,Alconbury Brook at Brampton,52.33,-0.23,520712,271687,212.73,47,East England,"200 to 1,000",Under 100
+33021,Rhee at Burnt Mill,52.15,0.07,541725,252211,308.05,49,East England,"200 to 1,000",Under 100
+33022,Ivel at Blunham,52.14,-0.32,515069,250409,539.63,73,East England,"200 to 1,000",Under 100
+33023,Lea Brook at Beck Bridge,52.33,0.44,566362,273015,131.55,65,East England,50 to 200,Under 100
+33024,Cam at Dernford,52.13,0.14,546579,250125,199.59,82,East England,50 to 200,Under 100
+33026,Bedford Ouse at Offord,52.29,-0.22,521502,267255,2566.3,84,East England,"Over 1,000",Under 100
+33028,Flit at Shefford,52.04,-0.34,513955,239256,119.42,89,East England,50 to 200,Under 100
+33029,Stringside at Whitebridge,52.58,0.53,571520,301027,95.41,25,East England,50 to 200,Under 100
+33031,Broughton Brook at Broughton,52.06,-0.71,488538,240965,70.07,98,East England,50 to 200,Under 100
+33032,Heacham at Heacham,52.91,0.5,568212,337656,56.16,57,East England,50 to 200,Under 100
+33033,Hiz at Arlesey,52.03,-0.27,518782,238256,112.96,87,East England,50 to 200,Under 100
+33034,Little Ouse at Abbey Heath,52.43,0.72,585020,284815,707.76,42,East England,"200 to 1,000",Under 100
+33035,Ely Ouse at Denver Complex,52.58,0.34,558648,300592,3580.79,39,East England,"Over 1,000",Under 100
+33039,Bedford Ouse at Roxton,52.17,-0.31,515676,253761,1662.3,95,East England,"Over 1,000",Under 100
+33053,Granta at Stapleford,52.14,0.15,547231,251258,113.98,75,East England,50 to 200,Under 100
+33054,Babingley at Castle Rising,52.8,0.49,567964,325399,48.54,52,East England,Under 50,Under 100
+33058,Ouzel at Bletchley,51.98,-0.72,488010,232055,221.11,113,East England,"200 to 1,000",100 to 200
+34002,Tas at Shotesham,52.55,1.28,622476,299739,153.19,44,East England,50 to 200,Under 100
+34003,Bure at Ingworth,52.82,1.25,619087,329668,161.4,51,East England,50 to 200,Under 100
+34004,Wensum at Costessey Mill,52.67,1.22,617813,312898,559.7,50,East England,"200 to 1,000",Under 100
+34005,Tud at Costessey Park,52.66,1.21,617186,311756,72.11,46,East England,50 to 200,Under 100
+34006,Waveney at Needham Mill,52.38,1.27,622654,280806,376.08,46,East England,"200 to 1,000",Under 100
+34007,Dove at Oakley Park,52.35,1.19,617358,277227,139.37,51,East England,50 to 200,Under 100
+34008,Ant at Honing Lock,52.79,1.46,633393,326993,44.43,31,East England,Under 50,Under 100
+34010,Waveney at Billingford Bridge,52.36,1.18,616628,278309,150.12,41,East England,50 to 200,Under 100
+34011,Wensum at Fakenham,52.83,0.85,592096,329636,162.93,62,East England,50 to 200,Under 100
+34012,Burn at Burnham Overy,52.95,0.74,584178,342693,83.87,48,East England,50 to 200,Under 100
+35003,Alde at Farnham,52.19,1.45,635909,260251,62.77,41,East England,50 to 200,Under 100
+35008,Gipping at Stowmarket,52.18,1.01,605888,257799,125.86,63,East England,50 to 200,Under 100
+36003,Box at Polstead,52.0,0.89,598482,237450,56.72,60,East England,50 to 200,Under 100
+36006,Stour at Langham,51.97,0.94,602049,234252,571.35,75,East England,"200 to 1,000",Under 100
+36009,Brett at Cockfield,52.14,0.79,591021,252749,25.56,87,East England,Under 50,Under 100
+36010,Bumpstead Brook at Broad Green,52.05,0.46,568781,241923,27.55,96,East England,Under 50,Under 100
+36011,Stour Brook at Sturmer,52.07,0.47,569391,244171,34.24,98,East England,Under 50,Under 100
+36012,Stour at Kedington,52.08,0.49,570724,245330,76.65,97,East England,50 to 200,Under 100
+37001,Roding at Redbridge,51.58,0.04,541448,188765,301.05,68,East England,"200 to 1,000",Under 100
+37003,Ter at Crabbs Bridge,51.77,0.59,578802,211098,77.76,59,East England,50 to 200,Under 100
+37005,Colne at Lexden,51.9,0.85,596173,226222,235.89,66,East England,"200 to 1,000",Under 100
+37008,Chelmer at Springfield,51.74,0.48,571327,207498,189.62,77,East England,50 to 200,Under 100
+37009,Brain at Guithavon Valley,51.8,0.63,581442,214533,60.27,64,East England,50 to 200,Under 100
+37010,Blackwater at Appleford Bridge,51.81,0.67,584158,215745,249.11,67,East England,"200 to 1,000",Under 100
+37011,Chelmer at Churchend,51.88,0.37,563227,222814,72.78,94,East England,50 to 200,Under 100
+37018,Ingrebourne at Gaynes Park,51.55,0.24,555407,185834,44.74,62,East England,Under 50,Under 100
+37019,Beam at Bretons Farm,51.55,0.18,551247,185709,51.54,41,East England,50 to 200,Under 100
+37020,Chelmer at Felsted,51.85,0.42,566779,219591,133.45,86,East England,50 to 200,Under 100
+37031,Crouch at Wickford,51.61,0.52,574588,193138,70.15,37,East England,50 to 200,Under 100
+37033,Eastwood Brook at Eastwood,51.57,0.68,585828,189084,9.85,45,East England,Under 50,Under 100
+38001,Lee at Feildes Weir,51.76,0.01,538818,208724,1045.1,99,East England,"Over 1,000",Under 100
+38003,Mimram at Panshanger Park,51.8,-0.14,528354,212897,130.21,121,East England,50 to 200,100 to 200
+38004,Rib at Wadesmill,51.84,-0.03,535818,217545,136.79,112,East England,50 to 200,100 to 200
+38007,Canons Brook at Elizabeth Way,51.77,0.07,542927,209952,20.76,75,East England,Under 50,Under 100
+38012,Stevenage Brook at Bragbury Park,51.87,-0.15,527466,220665,35.11,105,East England,Under 50,100 to 200
+38014,Salmon Brook at Edmonton,51.63,-0.06,534372,194136,22.87,62,East England,Under 50,Under 100
+38017,Mimram at Whitwell,51.88,-0.28,518490,221557,38.4,138,East England,Under 50,100 to 200
+38018,Upper Lee at Water Hall,51.77,-0.12,529819,209597,157.73,114,East England,50 to 200,100 to 200
+38021,Turkey Brook at Albany Park,51.67,-0.04,535637,198621,41.49,78,East England,Under 50,Under 100
+38026,Pincey Brook at Sheering Hall,51.79,0.17,549761,212376,52.68,82,East England,50 to 200,Under 100
+38029,Quin at Griggs Bridge,51.9,0.02,539077,224312,50.41,118,East England,50 to 200,100 to 200
+38030,Beane at Hartham,51.8,-0.08,532490,213005,173.85,104,East England,50 to 200,100 to 200
+39001,Thames at Kingston,51.42,-0.31,517609,170353,9930.83,109,South-east England,"Over 1,000",100 to 200
+39002,Thames at Days Weir,51.64,-1.18,456842,193785,3480.03,122,South-east England,"Over 1,000",100 to 200
+39004,Wandle at Beddington Park,51.37,-0.14,529570,165079,117.35,145,South-east England,50 to 200,100 to 200
+39005,Beverley Brook at Wimbledon Common,51.43,-0.25,521754,171563,39.49,41,South-east England,Under 50,Under 100
+39006,Windrush at Newbridge,51.71,-1.42,440172,201411,361.59,178,South-east England,"200 to 1,000",100 to 200
+39007,Blackwater at Swallowfield,51.38,-0.95,473172,165073,359.8,88,South-east England,"200 to 1,000",Under 100
+39008,Thames at Eynsham,51.78,-1.36,444249,209231,1626.78,135,South-east England,"Over 1,000",100 to 200
+39010,Colne at Denham,51.57,-0.48,505443,186775,725.9,121,South-east England,"200 to 1,000",100 to 200
+39011,Wey at Tilford,51.18,-0.75,487470,143050,391.32,131,South-east England,"200 to 1,000",100 to 200
+39012,Hogsmill at Kingston upon Thames,51.41,-0.3,518330,169257,72.91,72,South-east England,50 to 200,Under 100
+39014,Ver at Hansteads,51.7,-0.34,514816,201443,134.55,136,South-east England,50 to 200,100 to 200
+39015,Whitewater at Lodge Farm,51.26,-0.95,473363,151728,46.99,131,South-east England,Under 50,100 to 200
+39016,Kennet at Theale,51.43,-1.07,464751,170521,1037.39,151,South-east England,"Over 1,000",100 to 200
+39017,Ray at Grendon Underwood,51.88,-1.01,468244,220622,21.15,89,South-east England,Under 50,Under 100
+39019,Lambourn at Shaw,51.41,-1.33,446696,168099,235.43,163,South-east England,"200 to 1,000",100 to 200
+39020,Coln at Bibury,51.75,-1.83,411833,205714,107.3,197,South-east England,50 to 200,100 to 200
+39021,Cherwell at Enslow Mill,51.86,-1.3,448303,218166,555.46,133,South-east England,"200 to 1,000",100 to 200
+39022,Loddon at Sheepbridge,51.38,-0.97,471781,165053,176.77,94,South-east England,50 to 200,Under 100
+39023,Wye at Bourne End Hedsor,51.57,-0.71,489503,186469,134.18,149,South-east England,50 to 200,100 to 200
+39025,Enborne at Brimpton,51.38,-1.19,456470,164861,142.01,120,South-east England,50 to 200,100 to 200
+39027,Pang at Pangbourne,51.48,-1.09,463291,176064,175.68,121,South-east England,50 to 200,100 to 200
+39028,Dun at Hungerford,51.41,-1.54,432090,167987,100.09,157,South-east England,50 to 200,100 to 200
+39029,Tilling Bourne at Shalford,51.22,-0.57,499964,147727,58.78,133,South-east England,50 to 200,100 to 200
+39034,Evenlode at Cassington Mill,51.79,-1.35,444929,210349,427.14,142,South-east England,"200 to 1,000",100 to 200
+39035,Churn at Cerney Wick,51.67,-1.89,407704,196809,126.75,189,South-east England,50 to 200,100 to 200
+39036,Law Brook at Albury,51.21,-0.5,504876,146713,16.07,139,South-east England,Under 50,100 to 200
+39037,Kennet at Marlborough,51.42,-1.73,418871,169033,136.43,187,South-east England,50 to 200,100 to 200
+39042,Leach at Priory Mill Lechlade,51.69,-1.67,422908,199079,77.61,143,South-east England,50 to 200,100 to 200
+39049,Silk Stream at Colindeep Lane,51.59,-0.24,522022,189372,31.07,79,South-east England,Under 50,Under 100
+39052,The Cut at Binfield,51.43,-0.77,485606,170828,49.99,75,South-east England,Under 50,Under 100
+39054,Mole at Gatwick Airport,51.14,-0.2,526021,139399,32.33,88,South-east England,Under 50,Under 100
+39056,Ravensbourne at Catford Hill,51.44,-0.03,537017,173063,126.18,105,South-east England,50 to 200,100 to 200
+39061,Letcombe Brook at Letcombe Bassett,51.57,-1.46,437523,185819,3.99,176,South-east England,Under 50,100 to 200
+39065,Ewelme Brook at Ewelme,51.62,-1.07,464482,191651,11.98,146,South-east England,Under 50,100 to 200
+39069,Mole at Kinnersley Manor,51.2,-0.19,526556,146088,146.14,81,South-east England,50 to 200,Under 100
+39072,Thames at Royal Windsor Park,51.49,-0.59,497991,177726,7125.19,115,South-east England,"Over 1,000",100 to 200
+39078,Wey (North) at Farnham,51.21,-0.8,483921,146328,192.6,153,South-east England,50 to 200,100 to 200
+39081,Ock at Abingdon,51.67,-1.31,447814,197028,233.6,88,South-east England,"200 to 1,000",Under 100
+39087,Ray at Water Eaton,51.64,-1.83,411861,193480,81.56,109,South-east England,50 to 200,100 to 200
+39088,Chess at Rickmansworth,51.64,-0.46,506665,194589,96.91,153,South-east England,50 to 200,100 to 200
+39095,Quaggy at Manor House Gardens,51.46,0.01,539736,175363,33.43,61,South-east England,Under 50,Under 100
+39099,Ampney Brook at Ampney St Peter,51.71,-1.89,407697,201257,39.21,158,South-east England,Under 50,100 to 200
+39101,Aldbourne at Ramsbury,51.44,-1.59,428594,171302,53.09,188,South-east England,50 to 200,100 to 200
+39105,Thame at Wheatley,51.74,-1.12,460860,204955,531.52,98,South-east England,"200 to 1,000",Under 100
+39108,Churn at Perrott's Brook,51.75,-1.97,402168,205701,58.3,219,South-east England,50 to 200,200 to 300
+39114,Pang at Frilsham,51.45,-1.23,453604,172616,90.07,143,South-east England,50 to 200,100 to 200
+39120,Caker Stream at Alton,51.14,-0.96,472854,138373,83.94,169,South-east England,50 to 200,100 to 200
+39125,Ver at Redbourn,51.79,-0.39,511140,211375,62.58,159,South-east England,50 to 200,100 to 200
+39127,Misbourne at Little Missenden,51.68,-0.65,493435,198778,47.26,173,South-east England,Under 50,100 to 200
+39141,Wey at Guildford,51.24,-0.58,499223,149938,690.79,114,South-east England,"200 to 1,000",100 to 200
+39142,Windrush at Bourton on the Water,51.89,-1.77,415926,221297,65.28,226,South-east England,50 to 200,200 to 300
+39143,Dikler at Bourton on the Water,51.87,-1.74,417998,219079,89.26,210,South-east England,50 to 200,200 to 300
+39144,Sor at Bodicote,52.03,-1.33,446063,237055,89.21,153,South-east England,50 to 200,100 to 200
+40003,Medway at Teston / East Farleigh,51.25,0.45,571080,152943,1261.31,73,South-east England,"Over 1,000",Under 100
+40004,Rother at Udiam,50.99,0.52,576955,124200,204.64,81,South-east England,"200 to 1,000",Under 100
+40005,Beult at Stilebridge,51.2,0.52,576156,147549,278.05,45,South-east England,"200 to 1,000",Under 100
+40006,Bourne at Hadlow,51.22,0.34,563511,149357,49.48,98,South-east England,Under 50,Under 100
+40007,Medway at Chafford / Colliers Land Bridge,51.14,0.17,551903,140097,252.07,109,South-east England,"200 to 1,000",100 to 200
+40009,Teise at Stonebridge,51.13,0.45,571525,139601,134.5,93,South-east England,50 to 200,Under 100
+40010,Eden at Penshurst / Vexour Bridge,51.17,0.17,551804,143433,224.42,82,South-east England,"200 to 1,000",Under 100
+40011,Great Stour at Horton,51.26,1.03,611505,155566,341.26,84,South-east England,"200 to 1,000",Under 100
+40012,Darent at Hawley,51.42,0.23,555154,171357,187.31,117,South-east England,50 to 200,100 to 200
+40013,Darent at Otford,51.3,0.19,552771,157930,98.19,136,South-east England,50 to 200,100 to 200
+40016,Cray at Crayford,51.45,0.17,550883,174568,123.49,98,South-east England,50 to 200,Under 100
+40017,Dudwell at Burwash,50.99,0.39,567833,123896,26.29,113,South-east England,Under 50,100 to 200
+40018,Darent at Lullingstone,51.36,0.2,553268,164623,122.24,129,South-east England,50 to 200,100 to 200
+4001,Conon at Moy Bridge,57.56,-4.54,248141,855056,962.46,377,East Scotland,"200 to 1,000",Over 300
+40020,Eridge Stream at Hendal Bridge,51.11,0.17,552001,136762,52.74,121,South-east England,50 to 200,100 to 200
+40021,Hexden Channel at Hopemill,51.03,0.58,581010,128793,32.08,64,South-east England,Under 50,Under 100
+40022,Great Stour at Chart Leacon,51.15,0.85,599423,142833,66.95,91,South-east England,50 to 200,Under 100
+40033,Dour at Crabble Mill,51.14,1.29,630239,143006,44.93,120,South-east England,Under 50,100 to 200
+4003,Alness at Alness,57.7,-4.26,265408,870044,202.37,396,East Scotland,"200 to 1,000",Over 300
+4005,Meig at Glenmeanie,57.53,-4.86,228863,852480,123.66,463,East Scotland,50 to 200,Over 300
+4006,Bran at Dosmucheran,57.6,-5.01,220231,860656,117.55,351,East Scotland,50 to 200,Over 300
+41001,Nunningham Stream at Tilley Bridge,50.89,0.36,566083,112710,17.11,49,South-east England,Under 50,Under 100
+41003,Cuckmere at Sherman Bridge,50.83,0.18,553621,105649,130.33,52,South-east England,50 to 200,Under 100
+41004,Ouse at Barcombe Mills,50.91,0.04,543517,114263,400.61,65,South-east England,"200 to 1,000",Under 100
+41005,Ouse at Gold Bridge,50.97,0.03,542631,120915,182.66,77,South-east England,50 to 200,Under 100
+41006,Uck at Isfield,50.95,0.08,546204,118789,89.16,73,South-east England,50 to 200,Under 100
+41009,Rother at Hardham,50.95,-0.53,503357,117758,360.77,76,South-east England,"200 to 1,000",Under 100
+41011,Rother at Iping Mill,51.0,-0.79,485003,122986,156.94,91,South-east England,50 to 200,Under 100
+41012,Adur E Branch at Sakeham,50.96,-0.27,521594,119266,93.62,49,South-east England,50 to 200,Under 100
+41013,Huggletts Stream at Henley Bridge,50.9,0.38,567454,113867,14.18,60,South-east England,Under 50,Under 100
+41014,Arun at Pallingham,51.0,-0.51,504650,123346,396.83,62,South-east England,"200 to 1,000",Under 100
+41016,Cuckmere at Cowbeech,50.91,0.29,561091,114778,19.09,90,South-east England,Under 50,Under 100
+41019,Arun at Alfoldean,51.09,-0.41,511450,133501,151.62,78,South-east England,50 to 200,Under 100
+41020,Bevern Stream at Clappers Bridge,50.93,0.02,542050,116448,35.48,51,South-east England,Under 50,Under 100
+41022,Lod at Halfway Bridge,50.99,-0.67,493443,122019,52.44,82,South-east England,50 to 200,Under 100
+41023,Lavant at Graylingwell,50.85,-0.76,487388,106341,86.2,122,South-east England,50 to 200,100 to 200
+41025,Loxwood Stream at Drungewick,51.07,-0.49,505894,131159,93.01,69,South-east England,50 to 200,Under 100
+41027,Rother at Princes Marsh,51.04,-0.9,477218,127314,36.22,109,South-east England,Under 50,100 to 200
+41028,Chess Stream at Chess Bridge,50.94,-0.27,521646,117042,25.01,43,South-east England,Under 50,Under 100
+41029,Bull at Lealands,50.9,0.24,557610,113559,40.35,63,South-east England,Under 50,Under 100
+42001,Wallington at North Fareham,50.86,-1.17,458514,107049,111.68,69,South-east England,50 to 200,Under 100
+42003,Lymington at Brockenhurst,50.82,-1.55,431796,102369,99.88,48,South-east England,50 to 200,Under 100
+42004,Test at Broadlands,50.97,-1.5,435205,119073,1034.71,108,South-east England,"Over 1,000",100 to 200
+42006,Meon at Mislingford,50.92,-1.16,459141,113729,75.84,113,South-east England,50 to 200,100 to 200
+42008,Cheriton Stream at Sewards Bridge,51.09,-1.18,457525,132618,74.33,121,South-east England,50 to 200,100 to 200
+42010,Itchen at Highbridge & Allbrook Total,50.99,-1.34,446419,121385,339.91,111,South-east England,"200 to 1,000",100 to 200
+42011,Hamble at Frogmill,50.93,-1.26,452101,114766,55.25,77,South-east England,50 to 200,Under 100
+42016,Itchen at Easton,51.09,-1.27,451222,132552,234.17,123,South-east England,"200 to 1,000",100 to 200
+42017,Hermitage Stream at Havant,50.86,-0.99,471182,107207,17.33,38,South-east England,Under 50,Under 100
+42024,Test at Chilbolton Total,51.15,-1.45,438566,139115,478.43,128,South-east England,"200 to 1,000",100 to 200
+42026,Wallop Brook at Bossington,51.08,-1.52,433721,131296,61.13,84,South-east England,50 to 200,Under 100
+42027,Dever at Bransbury,51.18,-1.4,442036,142478,122.36,95,South-east England,50 to 200,Under 100
+43005,Avon at Amesbury,51.17,-1.79,414779,141216,326.47,135,South-west England,"200 to 1,000",100 to 200
+43006,Nadder at Wilton,51.08,-1.86,409904,131196,215.63,139,South-west England,"200 to 1,000",100 to 200
+43007,Stour at Throop,50.76,-1.84,411382,95613,1062.09,92,South-west England,"Over 1,000",Under 100
+43008,Wylye at South Newton,51.11,-1.88,408497,134530,448.17,144,South-west England,"200 to 1,000",100 to 200
+43009,Stour at Hammoon,50.93,-2.26,381824,114538,518.75,100,South-west England,"200 to 1,000",Under 100
+43014,East Avon at Upavon East,51.3,-1.81,413343,155670,85.82,145,South-west England,50 to 200,100 to 200
+43017,West Avon at Upavon West,51.3,-1.81,413343,155670,84.63,137,South-west England,50 to 200,100 to 200
+43018,Allen at Walford Mill,50.81,-1.99,400801,101161,170.88,89,South-west England,50 to 200,Under 100
+43021,Avon at Knapp Mill,50.75,-1.78,415617,94512,1712.3,120,South-west England,"Over 1,000",100 to 200
+44001,Frome at East Stoke Total,50.68,-2.19,386672,86722,414.59,115,South-west England,"200 to 1,000",100 to 200
+44002,Piddle at Baggs Mill,50.69,-2.12,391620,87824,183.79,105,South-west England,50 to 200,100 to 200
+44006,Sydling Water at Sydling St Nicholas,50.8,-2.52,363451,100178,12.05,188,South-west England,Under 50,100 to 200
+44009,Wey at Broadwey,50.65,-2.47,366868,83474,8.0,101,South-west England,Under 50,100 to 200
+44011,Asker at Bridport East Bridge,50.73,-2.75,347163,92533,48.51,100,South-west England,Under 50,Under 100
+45001,Exe at Thorverton,50.8,-3.51,293685,101136,608.15,245,South-west England,"200 to 1,000",200 to 300
+45003,Culm at Woodmill,50.84,-3.39,302225,105418,228.91,153,South-west England,"200 to 1,000",100 to 200
+45004,Axe at Whitford,50.75,-3.05,326022,95015,288.57,138,South-west England,"200 to 1,000",100 to 200
+45005,Otter at Dotton,50.69,-3.29,308975,88611,202.83,144,South-west England,"200 to 1,000",100 to 200
+45009,Exe at Pixton,51.02,-3.52,293484,125614,147.81,309,South-west England,50 to 200,Over 300
+45012,Creedy at Cowley,50.76,-3.56,290067,96761,263.63,124,South-west England,"200 to 1,000",100 to 200
+46003,Dart at Austins Bridge,50.48,-3.76,275223,65945,250.0,327,South-west England,"200 to 1,000",Over 300
+46005,East Dart at Bellever,50.58,-3.9,265575,77308,22.27,459,South-west England,Under 50,Over 300
+46008,Avon at Loddiswell,50.31,-3.8,271927,47112,102.21,202,South-west England,50 to 200,200 to 300
+46014,Teign at Chudleigh,50.6,-3.62,285447,79062,232.27,227,South-west England,"200 to 1,000",200 to 300
+47001,Tamar at Gunnislake,50.53,-4.22,242754,72379,920.23,155,South-west England,"200 to 1,000",100 to 200
+47004,Lynher at Pillaton Mill,50.44,-4.3,236775,62545,135.29,175,South-west England,50 to 200,100 to 200
+47005,Ottery at Werrington Park,50.66,-4.35,234000,87116,121.66,148,South-west England,50 to 200,100 to 200
+47008,Thrushel at Tinhay,50.65,-4.27,239619,85828,112.72,162,South-west England,50 to 200,100 to 200
+47009,Tiddy at Tideford,50.41,-4.33,234540,59276,37.4,109,South-west England,Under 50,100 to 200
+47011,Plym at Carn Wood,50.43,-4.08,252364,60973,79.49,277,South-west England,50 to 200,200 to 300
+47014,Walkham at Horrabridge,50.51,-4.1,251195,69908,44.24,318,South-west England,Under 50,Over 300
+47018,Thrushel at Hayne Bridge,50.66,-4.24,241774,86875,57.77,169,South-west England,50 to 200,100 to 200
+48003,Fal at Tregony,50.27,-4.92,192013,45194,89.02,126,South-west England,50 to 200,100 to 200
+48004,Warleggan at Trengoffe,50.48,-4.6,215630,67695,25.26,219,South-west England,Under 50,200 to 300
+48005,Kenwyn at Truro,50.26,-5.06,181992,44483,19.01,83,South-west England,Under 50,Under 100
+48011,Fowey at Restormel,50.43,-4.68,209754,62338,167.2,196,South-west England,50 to 200,100 to 200
+49001,Camel at Denby,50.48,-4.8,201443,68211,209.94,174,South-west England,"200 to 1,000",100 to 200
+49002,Hayle at St Erth,50.16,-5.43,155114,34517,48.58,80,South-west England,Under 50,Under 100
+49004,Gannel at Gwills,50.39,-5.06,182587,58935,40.82,78,South-west England,Under 50,Under 100
+50001,Taw at Umberleigh,51.0,-3.99,260461,124175,832.96,182,South-west England,"200 to 1,000",100 to 200
+50002,Torridge at Torrington,50.95,-4.14,249775,118911,664.26,160,South-west England,"200 to 1,000",100 to 200
+50006,Mole at Woodleigh,50.97,-3.91,265987,120691,327.0,210,South-west England,"200 to 1,000",200 to 300
+50007,Taw at Taw Bridge,50.85,-3.89,267050,107312,72.23,234,South-west England,50 to 200,200 to 300
+50008,Lew at Gribbleford Bridge,50.79,-4.09,252783,101020,71.23,175,South-west England,50 to 200,100 to 200
+50011,Okement at Jacobstowe,50.8,-4.0,259156,101956,80.17,316,South-west England,50 to 200,Over 300
+5003,Glass at Kerrow Wood,57.35,-4.74,235237,832154,487.69,498,East Scotland,"200 to 1,000",Over 300
+51001,Doniford Stream at Swill Bridge,51.18,-3.31,308529,143123,74.23,145,South-west England,50 to 200,100 to 200
+52004,Isle at Ashford Mill,50.96,-2.91,336186,118236,87.41,93,South-west England,50 to 200,Under 100
+52005,Tone at Bishops Hull,51.02,-3.13,320838,125122,203.65,144,South-west England,"200 to 1,000",100 to 200
+52006,Yeo at Pen Mill,50.94,-2.61,357237,115795,216.4,95,South-west England,"200 to 1,000",Under 100
+52007,Parrett at Chiselborough,50.93,-2.77,345983,114788,74.25,73,South-west England,50 to 200,Under 100
+52009,Sheppey at Fenny Castle,51.19,-2.72,349780,143666,58.16,142,South-west England,50 to 200,100 to 200
+52010,Brue at Lovington,51.08,-2.59,358767,131352,137.86,104,South-west England,50 to 200,100 to 200
+52011,Cary at Somerton,51.06,-2.72,349638,129209,84.64,38,South-west England,50 to 200,Under 100
+52015,Land Yeo at Wraxall Bridge,51.44,-2.75,347968,171490,23.33,94,South-west England,Under 50,Under 100
+52016,Currypool Stream at Currypool Farm,51.14,-3.11,322442,138445,15.73,181,South-west England,Under 50,100 to 200
+53005,Midford Brook at Midford,51.35,-2.34,376418,161268,147.27,125,South-west England,50 to 200,100 to 200
+53006,Frome (Bristol) at Frenchay,51.49,-2.52,363993,176912,151.64,73,South-west England,50 to 200,Under 100
+53007,Frome (Somerset) at Tellisford,51.31,-2.28,380580,156802,263.76,143,South-west England,"200 to 1,000",100 to 200
+53008,Avon at Great Somerford,51.55,-2.05,396630,183458,305.17,119,South-west England,"200 to 1,000",100 to 200
+53009,Wellow Brook at Wellow,51.32,-2.37,374312,157942,73.64,135,South-west England,50 to 200,100 to 200
+53013,Marden at Stanley,51.46,-2.07,395233,173449,99.46,110,South-west England,50 to 200,100 to 200
+53017,Boyd at Bitton,51.43,-2.46,368117,170211,47.58,111,South-west England,Under 50,100 to 200
+53018,Avon at Bathford,51.4,-2.31,378531,166820,1569.35,109,South-west England,"Over 1,000",100 to 200
+53022,Avon at Bath ultrasonic,51.38,-2.38,373650,164619,1621.88,109,South-west England,"Over 1,000",100 to 200
+53023,Sherston Avon at Fosseway,51.58,-2.16,389010,186805,77.73,138,South-west England,50 to 200,100 to 200
+53028,By Brook at Middlehill,51.42,-2.27,381322,169033,99.49,137,South-west England,50 to 200,100 to 200
+54001,Severn at Bewdley,52.38,-2.32,378315,275822,4329.9,175,Midlands and Severn,"Over 1,000",100 to 200
+54002,Avon at Evesham,52.09,-1.94,404208,243519,2207.95,99,Midlands and Severn,"Over 1,000",Under 100
+54003,Vyrnwy at Vyrnwy Reservoir,52.76,-3.46,301573,319044,74.03,452,Midlands and Severn,50 to 200,Over 300
+54004,Sowe at Stoneleigh,52.35,-1.51,433474,272550,263.53,104,Midlands and Severn,"200 to 1,000",100 to 200
+54005,Severn at Montford,52.72,-2.87,341333,313949,2026.78,249,Midlands and Severn,"Over 1,000",200 to 300
+54007,Arrow at Broom,52.18,-1.88,408302,253534,320.83,102,Midlands and Severn,"200 to 1,000",100 to 200
+54008,Teme at Tenbury,52.31,-2.59,359873,268152,1124.63,231,Midlands and Severn,"Over 1,000",200 to 300
+54011,Salwarpe at Harford Hill,52.26,-2.19,387129,262443,186.52,83,Midlands and Severn,50 to 200,Under 100
+54012,Tern at Walcot,52.71,-2.61,358885,312656,851.64,93,Midlands and Severn,"200 to 1,000",Under 100
+54015,Bow Brook at Besford Bridge,52.11,-2.11,392564,245747,158.31,62,Midlands and Severn,50 to 200,Under 100
+54016,Roden at Rodington,52.72,-2.61,358894,313769,261.94,89,Midlands and Severn,"200 to 1,000",Under 100
+54017,Leadon at Wedderburn Bridge,51.91,-2.33,377396,223548,287.41,74,Midlands and Severn,"200 to 1,000",Under 100
+54018,Rea Brook at Hookagate,52.68,-2.79,346688,309438,172.86,183,Midlands and Severn,50 to 200,100 to 200
+54019,Avon at Stareton,52.34,-1.51,433481,271437,346.06,119,Midlands and Severn,"200 to 1,000",100 to 200
+54020,Perry at Yeaton,52.77,-2.84,343424,319487,188.08,102,Midlands and Severn,50 to 200,100 to 200
+54022,Severn at Plynlimon flume,52.47,-3.69,285297,287128,8.75,501,Midlands and Severn,Under 50,Over 300
+54024,Worfe at Burcote,52.56,-2.38,374336,295864,255.23,96,Midlands and Severn,"200 to 1,000",Under 100
+54025,Dulas at Rhos-y-pentref,52.43,-3.55,294711,282466,53.33,342,Midlands and Severn,50 to 200,Over 300
+54027,Frome at Ebley Mill,51.74,-2.25,382834,204618,196.7,179,Midlands and Severn,50 to 200,100 to 200
+54028,Vyrnwy at Llanymynech,52.77,-3.11,325208,319734,779.14,291,Midlands and Severn,"200 to 1,000",200 to 300
+54029,Teme at Knightsford Bridge,52.2,-2.39,373442,255824,1483.66,212,Midlands and Severn,"Over 1,000",200 to 300
+54032,Severn at Saxons Lode,52.05,-2.2,386382,239087,6864.88,170,Midlands and Severn,"Over 1,000",100 to 200
+54034,Dowles Brook at Oak Cottage,52.39,-2.34,376959,276941,44.16,127,Midlands and Severn,Under 50,100 to 200
+54036,Isbourne at Hinton on the Green,52.06,-1.97,402154,240180,92.83,127,Midlands and Severn,50 to 200,100 to 200
+54038,Tanat at Llanyblodwel,52.79,-3.11,325243,321959,241.14,322,Midlands and Severn,"200 to 1,000",Over 300
+54044,Tern at Ternhill,52.88,-2.55,363083,331535,95.72,125,Midlands and Severn,50 to 200,100 to 200
+54048,Dene at Wellesbourne,52.2,-1.6,427435,255827,96.55,98,Midlands and Severn,50 to 200,Under 100
+54049,Leam at Princes Drive Weir,52.29,-1.55,430790,265858,367.11,99,Midlands and Severn,"200 to 1,000",Under 100
+54052,Bailey Brook at Ternhill,52.88,-2.55,363083,331535,38.5,91,Midlands and Severn,Under 50,Under 100
+54057,Severn at Haw Bridge,51.95,-2.23,384289,227970,9885.47,145,Midlands and Severn,"Over 1,000",100 to 200
+54060,Potford Brook at Sandyford Bridge,52.8,-2.54,363689,322630,22.07,77,Midlands and Severn,Under 50,Under 100
+54063,Stour (Worcs) at Prestwood Hospital,52.47,-2.2,386511,285804,88.86,137,Midlands and Severn,50 to 200,100 to 200
+54080,Severn at Dolwen,52.46,-3.49,298859,285717,174.43,349,Midlands and Severn,50 to 200,Over 300
+54095,Severn at Buildwas,52.64,-2.53,364233,304827,3722.67,186,Midlands and Severn,"Over 1,000",100 to 200
+54096,Hadley Brook at Wards Bridge,52.27,-2.19,387132,263555,54.03,68,Midlands and Severn,50 to 200,Under 100
+55002,Wye at Belmont,52.05,-2.75,348665,239333,1894.26,297,Wales,"Over 1,000",200 to 300
+55007,Wye at Erwood,52.09,-3.35,307604,244377,1283.39,343,Wales,"Over 1,000",Over 300
+55008,Wye at Cefn Brwyn,52.44,-3.72,283180,283840,10.5,490,Wales,Under 50,Over 300
+55013,Arrow at Titley Mill,52.22,-2.98,333149,258429,125.9,303,Wales,50 to 200,Over 300
+55014,Lugg at Byton,52.28,-2.93,336650,265058,202.54,299,Wales,"200 to 1,000",200 to 300
+55016,Ithon at Disserth,52.21,-3.43,302386,257828,358.94,324,Wales,"200 to 1,000",Over 300
+55018,Frome at Yarkhill,52.08,-2.56,361720,242553,143.83,138,Wales,50 to 200,100 to 200
+55021,Lugg at Butts Bridge,52.23,-2.73,350238,259340,365.88,232,Wales,"200 to 1,000",200 to 300
+55023,Wye at Redbrook,51.8,-2.69,352516,211487,4016.24,227,Wales,"Over 1,000",200 to 300
+55025,Llynfi at Three Cocks,52.03,-3.22,316398,237546,131.63,239,Wales,50 to 200,200 to 300
+55026,Wye at Ddol Farm,52.3,-3.5,297811,267935,172.12,387,Wales,50 to 200,Over 300
+55029,Monnow at Grosmont,51.92,-2.85,341639,224950,355.01,228,Wales,"200 to 1,000",200 to 300
+55032,Elan at Caban Dam,52.27,-3.57,292965,264700,183.78,449,Wales,50 to 200,Over 300
+56001,Usk at Chainbridge,51.75,-2.95,334515,206128,913.25,312,Wales,"200 to 1,000",Over 300
+56002,Ebbw at Rhiwderin,51.59,-3.07,325970,188448,211.82,317,Wales,"200 to 1,000",Over 300
+56007,Senni at Pont-Hen-Hafod,51.92,-3.56,292811,225759,19.3,388,Wales,Under 50,Over 300
+56012,Grwyne at Millbrook,51.85,-3.1,324328,217395,82.8,431,Wales,50 to 200,Over 300
+56013,Yscir at Pont-Ar-Yscir,51.96,-3.45,300464,230051,63.54,349,Wales,50 to 200,Over 300
+57004,Cynon at Abercynon,51.65,-3.33,308080,195416,103.29,270,Wales,50 to 200,200 to 300
+57005,Taff at Pontypridd,51.6,-3.33,307979,189856,451.69,320,Wales,"200 to 1,000",Over 300
+57006,Rhondda at Trehafod,51.61,-3.37,305230,191019,102.69,328,Wales,50 to 200,Over 300
+57007,Taff at Fiddlers Elbow,51.65,-3.32,308772,195404,193.85,367,Wales,50 to 200,Over 300
+57008,Rhymney at Llanedeyrn,51.53,-3.12,322404,181827,185.6,224,Wales,50 to 200,200 to 300
+57009,Ely at St Fagans,51.49,-3.27,311922,177549,146.45,104,Wales,50 to 200,100 to 200
+58001,Ogmore at Bridgend,51.5,-3.58,290424,179080,157.78,211,Wales,50 to 200,200 to 300
+58002,Neath at Resolven,51.7,-3.72,281231,201540,190.69,318,Wales,50 to 200,Over 300
+58006,Mellte at Pontneddfechan,51.76,-3.57,291740,207979,65.32,401,Wales,50 to 200,Over 300
+58008,Dulais at Cilfrew,51.69,-3.77,277749,200511,43.44,228,Wales,Under 50,200 to 300
+58009,Ewenny at Keepers Lodge,51.49,-3.56,291789,177938,63.27,85,Wales,50 to 200,Under 100
+58010,Hepste at Esgair Carnau,51.81,-3.5,296685,213438,10.94,464,Wales,Under 50,Over 300
+58012,Afan at Marcroft Weir,51.6,-3.78,276813,190519,89.71,306,Wales,50 to 200,Over 300
+59001,Tawe at Ynystanglws,51.68,-3.9,268734,199625,227.45,287,Wales,"200 to 1,000",200 to 300
+60002,Cothi at Felin Mynachdy,51.88,-4.17,250731,222386,298.73,231,Wales,"200 to 1,000",200 to 300
+60003,Taf at Clog-y-Fran,51.82,-4.56,223656,216586,216.43,125,Wales,"200 to 1,000",100 to 200
+60005,Bran at Llandovery,51.99,-3.79,277186,233908,63.7,252,Wales,50 to 200,200 to 300
+60006,Gwili at Glangwili,51.87,-4.28,243126,221505,131.15,188,Wales,50 to 200,100 to 200
+60010,Tywi at Capel Dewi,51.86,-4.2,248599,220224,1092.4,234,Wales,"Over 1,000",200 to 300
+60012,Twrch at Ddol Las,52.08,-3.97,265099,244236,19.5,305,Wales,Under 50,Over 300
+6007,Ness at Ness-side,57.45,-4.26,264481,842221,1830.74,375,East Scotland,"Over 1,000",Over 300
+6008,Enrick at Mill of Tore,57.33,-4.58,244777,829552,107.02,346,East Scotland,50 to 200,Over 300
+61001,Western Cleddau at Prendergast Mill,51.82,-4.97,195403,217659,197.83,108,Wales,50 to 200,100 to 200
+61002,Eastern Cleddau at Canaston Bridge,51.8,-4.8,207032,214971,181.87,152,Wales,50 to 200,100 to 200
+62001,Teifi at Glanteifi,52.05,-4.56,224556,242162,897.6,209,Wales,"200 to 1,000",200 to 300
+63001,Ystwyth at Pont Llolwyn,52.38,-4.07,259200,277791,170.1,265,Wales,50 to 200,200 to 300
+63004,Ystwyth at Cwm Ystwyth,52.35,-3.78,278856,273929,31.85,455,Wales,Under 50,Over 300
+64001,Dyfi at Dyfi Bridge,52.6,-3.85,274801,301853,464.6,281,Wales,"200 to 1,000",200 to 300
+64002,Dysynni at Pont-y-Garth,52.64,-4.02,263413,306611,74.93,314,Wales,50 to 200,Over 300
+64006,Leri at Dolybont,52.47,-4.01,263562,287685,47.01,262,Wales,Under 50,200 to 300
+65001,Glaslyn at Beddgelert,53.01,-4.1,259203,347918,66.96,338,Wales,50 to 200,Over 300
+65004,Gwyrfai at Bontnewydd,53.11,-4.27,248151,359388,46.11,295,Wales,Under 50,200 to 300
+65005,Erch at Pencaenewydd,52.94,-4.38,240161,340719,19.42,175,Wales,Under 50,100 to 200
+65006,Seiont at Peblic Mill,53.14,-4.25,249594,362682,79.89,321,Wales,50 to 200,Over 300
+65007,Dwyfor at Garndolbenmaen,52.96,-4.24,249637,342641,51.6,268,Wales,50 to 200,200 to 300
+65008,Peris at Nant Peris,53.1,-4.08,260835,357889,10.33,527,Wales,Under 50,Over 300
+66001,Clwyd at Pont-y-Cambwll,53.23,-3.39,307310,371231,404.56,207,Wales,"200 to 1,000",200 to 300
+66004,Wheeler at Bodfari,53.23,-3.34,310648,371167,62.91,207,Wales,50 to 200,200 to 300
+66006,Elwy at Pont-y-Gwyddel,53.23,-3.57,295295,371480,191.36,284,Wales,50 to 200,200 to 300
+66011,Conwy at Cwmlanerch,53.11,-3.79,280277,358477,340.12,342,Wales,"200 to 1,000",Over 300
+67001,Dee at Bala,52.91,-3.58,293843,335899,262.83,376,Wales,"200 to 1,000",Over 300
+67005,Ceiriog at Brynkinalt Weir,52.93,-3.05,329516,337471,111.72,386,Wales,50 to 200,Over 300
+67006,Alwen at Druid,52.98,-3.43,304085,343474,185.48,356,Wales,50 to 200,Over 300
+67008,Alyn at Pont-y-Capel,53.08,-2.99,333780,354100,225.66,233,Wales,"200 to 1,000",200 to 300
+67010,Gelyn at Cynefail,52.96,-3.72,284562,341677,12.76,424,Wales,Under 50,Over 300
+67015,Dee at Manley Hall,52.97,-2.97,334954,341845,1008.72,339,Wales,"Over 1,000",Over 300
+67018,Dee at New Inn,52.86,-3.67,287662,330475,53.38,387,Wales,50 to 200,Over 300
+67025,Clywedog at Bowling Bank,53.03,-2.9,339739,348458,103.61,164,Wales,50 to 200,100 to 200
+67033,Dee at Chester Suspension Bridge,53.19,-2.88,341299,366241,1800.73,242,Wales,"Over 1,000",200 to 300
+68001,Weaver at Ashbrook,53.17,-2.49,367342,363766,622.69,79,North-west England,"200 to 1,000",Under 100
+68003,Dane at Rudheath,53.24,-2.5,366728,371558,412.45,144,North-west England,"200 to 1,000",100 to 200
+68004,Wistaston Brook at Marshfield Bridge,53.09,-2.49,367281,354867,90.09,82,North-west England,50 to 200,Under 100
+68005,Weaver at Audlem,52.98,-2.52,365183,342644,201.38,89,North-west England,"200 to 1,000",Under 100
+68020,Gowy at Bridge Trafford,53.23,-2.83,344691,370651,148.66,52,North-west England,50 to 200,Under 100
+69002,Irwell at Adelphi Weir,53.49,-2.27,382183,399288,552.18,212,North-west England,"200 to 1,000",200 to 300
+69007,Mersey at Ashton Weir,53.44,-2.34,377512,393746,667.28,242,North-west England,"200 to 1,000",200 to 300
+69012,Bollin at Wilmslow,53.33,-2.23,384779,381479,68.38,183,North-west England,50 to 200,100 to 200
+69015,Etherow at Compstall,53.41,-2.06,396109,390356,149.4,342,North-west England,50 to 200,Over 300
+69017,Goyt at Marple Bridge,53.4,-2.06,396108,389243,184.23,309,North-west England,50 to 200,Over 300
+69023,Roch at Blackford Bridge,53.57,-2.29,380892,408194,190.46,218,North-west England,50 to 200,200 to 300
+69027,Tame at Portwood,53.42,-2.14,390793,391476,146.0,259,North-west England,50 to 200,200 to 300
+69030,Sankey Brook at Causey Bridges,53.43,-2.62,358903,392758,147.74,51,North-west England,50 to 200,Under 100
+69032,Alt at Kirkby,53.48,-2.92,339042,398536,96.61,35,North-west England,50 to 200,Under 100
+69043,Irk at Collyhurst Weir,53.49,-2.23,384837,399279,72.3,116,North-west England,50 to 200,100 to 200
+70002,Douglas at Wanes Blades Bridge,53.61,-2.79,347829,412895,189.78,97,North-west England,50 to 200,Under 100
+7001,Findhorn at Shenachie,57.38,-3.95,282857,833854,415.59,560,East Scotland,"200 to 1,000",Over 300
+7002,Findhorn at Forres,57.6,-3.64,302084,857850,781.77,442,East Scotland,"200 to 1,000",Over 300
+7003,Lossie at Sheriffmills,57.65,-3.35,319525,863034,216.66,192,East Scotland,"200 to 1,000",100 to 200
+7005,Divie at Dunphail,57.51,-3.66,300644,847861,164.63,316,East Scotland,50 to 200,Over 300
+7006,Lossie at Torwinny,57.52,-3.45,313248,848686,20.62,346,East Scotland,Under 50,Over 300
+71001,Ribble at Samlesbury,53.77,-2.62,359232,430585,1144.7,220,North-west England,"Over 1,000",200 to 300
+71004,Calder at Whalley Weir,53.82,-2.41,373106,436047,317.44,221,North-west England,"200 to 1,000",200 to 300
+71006,Ribble at Henthorn,53.85,-2.42,372467,439389,446.17,238,North-west England,"200 to 1,000",200 to 300
+71008,Hodder at Hodder Place,53.85,-2.45,370494,439401,258.14,245,North-west England,"200 to 1,000",200 to 300
+71014,Darwen at Blue Bridge,53.74,-2.66,356565,427271,136.2,163,North-west England,50 to 200,100 to 200
+72002,Wyre at St Michaels,53.86,-2.82,346166,440732,273.75,146,North-west England,"200 to 1,000",100 to 200
+72004,Lune at Caton,54.08,-2.72,352992,465138,985.38,275,North-west England,"200 to 1,000",200 to 300
+72005,Lune at Killington,54.31,-2.58,362361,490644,219.24,317,North-west England,"200 to 1,000",Over 300
+72007,Brock at upstream of A6,53.86,-2.74,351427,440674,31.51,196,North-west England,Under 50,100 to 200
+72009,Wenning at Wennington,54.13,-2.59,361543,470622,139.37,231,North-west England,50 to 200,200 to 300
+72014,Conder at Galgate,53.99,-2.79,348300,455173,28.99,131,North-west England,Under 50,100 to 200
+72015,Lune at Lunes Bridge,54.42,-2.6,361164,502895,140.83,318,North-west England,50 to 200,Over 300
+73005,Kent at Sedgwick,54.28,-2.76,350614,487418,212.24,234,North-west England,"200 to 1,000",200 to 300
+73009,Sprint at Sprint Mill,54.36,-2.75,351360,496312,34.69,334,North-west England,Under 50,Over 300
+73010,Leven at Newby Bridge,54.27,-2.97,336926,486473,247.97,229,North-west England,"200 to 1,000",200 to 300
+73011,Mint at Mint Bridge,54.34,-2.73,352636,494073,65.44,231,North-west England,50 to 200,200 to 300
+73014,Brathay at Jeffy Knotts,54.42,-2.99,335858,503181,56.57,291,North-west England,50 to 200,200 to 300
+73015,Keer at High Keer Weir,54.14,-2.73,352406,471820,30.04,93,North-west England,Under 50,Under 100
+74001,Duddon at Duddon Hall,54.3,-3.24,319401,490086,85.25,315,North-west England,50 to 200,Over 300
+74005,Ehen at Braystones,54.44,-3.53,300868,506033,129.51,219,North-west England,50 to 200,200 to 300
+74006,Calder at Calder Hall,54.43,-3.49,303439,504864,43.89,284,North-west England,Under 50,200 to 300
+74007,Esk at Cropple How,54.37,-3.34,313042,497993,70.04,318,North-west England,50 to 200,Over 300
+75003,Derwent at Ouse Bridge,54.68,-3.24,320147,532366,363.04,334,North-west England,"200 to 1,000",Over 300
+75004,Cocker at Southwaite Bridge,54.64,-3.35,312969,528047,116.16,300,North-west England,50 to 200,200 to 300
+75017,Ellen at Bullgill,54.73,-3.41,309298,538137,102.57,164,North-west England,50 to 200,100 to 200
+76003,Eamont at Udford,54.67,-2.66,357532,530748,407.0,333,North-west England,"200 to 1,000",Over 300
+76005,Eden at Temple Sowerby,54.65,-2.61,360737,528493,618.22,283,North-west England,"200 to 1,000",200 to 300
+76007,Eden at Sheepmount,54.9,-2.95,339176,556555,2276.0,248,North-west England,"Over 1,000",200 to 300
+76008,Irthing at Greenholme,54.91,-2.8,348808,557547,333.42,225,North-west England,"200 to 1,000",200 to 300
+76011,Coal Burn at Coalburn,55.09,-2.48,369461,577390,1.63,305,North-west England,Under 50,Over 300
+76014,Eden at Kirkby Stephen,54.48,-2.35,377420,509462,66.82,395,North-west England,50 to 200,Over 300
+77002,Esk at Canonbie,55.07,-2.95,339433,575472,495.42,279,West Scotland,"200 to 1,000",200 to 300
+77003,Liddel Water at Rowanburnfoot,55.07,-2.92,341349,575446,319.29,266,West Scotland,"200 to 1,000",200 to 300
+77004,Kirtle Water at Mossknowe,55.01,-3.12,328471,568956,69.93,142,West Scotland,50 to 200,100 to 200
+78003,Annan at Brydekirk,55.02,-3.27,318898,570233,925.0,226,West Scotland,"200 to 1,000",200 to 300
+78004,Kinnel Water at Redhall,55.17,-3.45,307737,587148,76.17,243,West Scotland,50 to 200,200 to 300
+78006,Annan at Woodfoot,55.29,-3.42,309920,600461,218.02,352,West Scotland,"200 to 1,000",Over 300
+79002,Nith at Friars Carse,55.15,-3.69,292397,585266,797.7,294,West Scotland,"200 to 1,000",200 to 300
+79003,Nith at Hall Bridge,55.39,-4.08,268344,612640,153.01,330,West Scotland,50 to 200,Over 300
+79004,Scar Water at Capenoch,55.23,-3.82,284346,594376,142.69,319,West Scotland,50 to 200,Over 300
+79005,Cluden Water at Fiddlers Ford,55.1,-3.68,292901,579687,237.21,216,West Scotland,"200 to 1,000",200 to 300
+79006,Nith at Drumlanrig,55.27,-3.8,285732,598793,469.03,328,West Scotland,"200 to 1,000",Over 300
+80001,Urr at Dalbeattie,54.93,-3.84,282194,561030,197.07,155,West Scotland,50 to 200,100 to 200
+80002,Dee at Glenlochar,54.96,-3.98,273319,564613,810.39,258,West Scotland,"200 to 1,000",200 to 300
+80003,White Laggan Burn at Loch Dee,55.07,-4.4,246852,577692,5.74,440,West Scotland,Under 50,Over 300
+80004,Green Burn at Loch Dee,55.08,-4.38,248167,578761,2.64,373,West Scotland,Under 50,Over 300
+80005,Dargall Lane at Loch Dee,55.08,-4.43,244975,578871,2.07,474,West Scotland,Under 50,Over 300
+80006,Blackwater at Loch Dee,55.09,-4.39,247566,579895,15.72,382,West Scotland,Under 50,Over 300
+8004,Avon at Delnashaugh,57.4,-3.36,318371,835217,540.7,525,East Scotland,"200 to 1,000",Over 300
+8005,Spey at Boat of Garten,57.25,-3.75,294508,819058,1261.31,522,East Scotland,"Over 1,000",Over 300
+8006,Spey at Boat o Brig,57.55,-3.14,331871,851672,2852.4,460,East Scotland,"Over 1,000",Over 300
+8009,Dulnain at Balnaan Bridge,57.3,-3.7,297663,824546,272.2,461,East Scotland,"200 to 1,000",Over 300
+8011,Livet at Minmore,57.34,-3.33,320043,828503,102.78,445,East Scotland,50 to 200,Over 300
+8013,Feshie at Feshie Bridge,57.12,-3.9,285055,804832,229.63,618,East Scotland,"200 to 1,000",Over 300
+81002,Cree at Newton Stewart,54.96,-4.48,241310,565633,366.21,238,West Scotland,"200 to 1,000",200 to 300
+81003,Luce at Airyhemming,54.9,-4.84,217996,559836,170.7,182,West Scotland,50 to 200,100 to 200
+81004,Bladnoch at Low Malzie,54.86,-4.52,238349,554600,329.07,105,West Scotland,"200 to 1,000",100 to 200
+81006,Water of Minnoch at Minnoch Bridge,55.04,-4.56,236515,574717,139.01,323,West Scotland,50 to 200,Over 300
+81007,Water of Fleet at Rusko,54.91,-4.2,259060,559471,77.4,195,West Scotland,50 to 200,100 to 200
+82001,Girvan at Robstone,55.26,-4.81,221531,599804,243.63,193,West Scotland,"200 to 1,000",100 to 200
+82003,Stinchar at Balnowlart,55.11,-4.97,210655,583540,324.54,201,West Scotland,"200 to 1,000",200 to 300
+83003,Ayr at Catrine,55.5,-4.34,252289,625402,167.25,281,West Scotland,50 to 200,200 to 300
+83004,Lugar Water at Langholm,55.47,-4.36,250913,622107,203.82,255,West Scotland,"200 to 1,000",200 to 300
+83006,Ayr at Mainholm,55.46,-4.59,236336,621512,579.04,219,West Scotland,"200 to 1,000",200 to 300
+83007,Lugton Water at Eglinton Castle,55.64,-4.68,231420,641752,56.94,99,West Scotland,50 to 200,Under 100
+83009,Garnock at Kilwinning,55.65,-4.69,230833,642889,175.26,159,West Scotland,50 to 200,100 to 200
+83010,Irvine at Newmilns,55.61,-4.33,253332,637619,75.48,232,West Scotland,50 to 200,200 to 300
+83013,Irvine at Glenfield,55.6,-4.49,243216,636856,211.9,167,West Scotland,"200 to 1,000",100 to 200
+84001,Kelvin at Killermont,55.91,-4.31,255704,670956,335.22,138,West Scotland,"200 to 1,000",100 to 200
+84004,Clyde at Sills of Clyde,55.66,-3.71,292518,642046,742.28,343,West Scotland,"200 to 1,000",Over 300
+84005,Clyde at Blairston,55.8,-4.07,270338,658241,1699.36,279,West Scotland,"Over 1,000",200 to 300
+84008,Rotten Calder Water at Redlees,55.82,-4.11,267898,660542,55.41,192,West Scotland,50 to 200,100 to 200
+84009,Nethan at Kirkmuirhill,55.67,-3.89,281225,643453,67.08,291,West Scotland,50 to 200,200 to 300
+84012,White Cart Water at Hawkhead,55.84,-4.4,249810,663359,236.26,146,West Scotland,"200 to 1,000",100 to 200
+84013,Clyde at Daldowie,55.83,-4.12,267306,661674,1901.23,265,West Scotland,"Over 1,000",200 to 300
+84014,Avon Water at Fairholm,55.74,-3.99,275160,651417,263.06,245,West Scotland,"200 to 1,000",200 to 300
+84016,Luggie Water at Condorrat,55.93,-4.02,273894,672614,35.34,139,West Scotland,Under 50,100 to 200
+84017,Black Cart Water at Milliken Park,55.83,-4.54,241004,662559,103.16,175,West Scotland,50 to 200,100 to 200
+84018,Clyde at Tulliford Mill,55.64,-3.76,289316,639899,938.38,330,West Scotland,"200 to 1,000",Over 300
+84019,North Calder Water at Calderpark,55.84,-4.11,267966,662767,129.33,151,West Scotland,50 to 200,100 to 200
+84020,Glazert Water at Milton of Campsie,55.96,-4.15,265877,676197,51.92,274,West Scotland,50 to 200,200 to 300
+84022,Duneaton at Maidencots,55.52,-3.7,292765,626452,111.68,340,West Scotland,50 to 200,Over 300
+84026,Allander Water at Milngavie,55.93,-4.31,255779,673181,30.65,187,West Scotland,Under 50,100 to 200
+84030,White Cart Water at Overlee,55.79,-4.27,257766,657521,106.42,198,West Scotland,50 to 200,100 to 200
+85001,Leven at Linnbrane,55.99,-4.58,239164,680453,786.09,238,West Scotland,"200 to 1,000",200 to 300
+85002,Endrick Water at Gaidrew,56.05,-4.43,248753,686790,219.06,192,West Scotland,"200 to 1,000",100 to 200
+85003,Falloch at Glen Falloch,56.34,-4.72,231970,719728,79.92,446,West Scotland,50 to 200,Over 300
+85004,Luss Water at Luss,56.1,-4.64,235890,692833,35.49,348,West Scotland,Under 50,Over 300
+88001,Carradale at Dippen,55.58,-5.5,179493,637378,58.84,186,West Scotland,50 to 200,100 to 200
+89002,Linne nam Beathach at Victoria Bridge,56.54,-4.81,227319,742203,49.85,437,West Scotland,Under 50,Over 300
+89003,Orchy at Glen Orchy,56.45,-4.85,224444,732291,249.93,408,West Scotland,"200 to 1,000",Over 300
+89005,Lochy at Inverlochy,56.4,-4.92,219895,726909,47.03,425,West Scotland,Under 50,Over 300
+89007,Abhainn a' Bhealaich at Braevallich,56.22,-5.3,195493,707948,23.55,327,West Scotland,Under 50,Over 300
+90003,Nevis at Claggan,56.82,-5.09,211514,774092,69.2,511,West Scotland,50 to 200,Over 300
+9002,Deveron at Muiresk,57.54,-2.49,370764,850091,961.43,244,East Scotland,"200 to 1,000",200 to 300
+9003,Isla at Grange,57.54,-2.85,349213,850304,179.97,208,East Scotland,50 to 200,200 to 300
+9004,Bogie at Redcraig,57.42,-2.8,352049,836909,182.43,297,East Scotland,50 to 200,200 to 300
+9005,Allt Deveron at Cabrach,57.35,-3.03,338117,829303,68.07,439,East Scotland,50 to 200,Over 300
+92001,Shiel at Shielfoot,56.76,-5.82,166612,769669,255.12,259,West Scotland,"200 to 1,000",200 to 300
+93001,Carron at New Kelso,57.43,-5.43,194189,842937,139.21,356,West Scotland,50 to 200,Over 300
+94001,Ewe at Poolewe,57.76,-5.6,185939,880173,441.2,311,West Scotland,"200 to 1,000",Over 300
+95001,Inver at Little Assynt,58.17,-5.15,214825,924455,138.46,292,West Scotland,50 to 200,200 to 300
+96001,Halladale at Halladale,58.48,-3.9,289305,956208,193.73,175,West Scotland,50 to 200,100 to 200
+96002,Naver at Apigill,58.48,-4.21,271232,956761,474.02,224,West Scotland,"200 to 1,000",200 to 300
+96004,Strathmore at Allnabad,58.35,-4.64,245597,943199,105.35,325,West Scotland,50 to 200,Over 300
+97002,Thurso at Halkirk,58.52,-3.49,313309,960058,414.48,149,West Scotland,"200 to 1,000",100 to 200

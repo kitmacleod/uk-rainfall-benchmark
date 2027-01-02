@@ -22,6 +22,14 @@ These follow at a later stage:
 - Flood peaks
 - Live systems, where delays and gaps matter
 
+## What comes next
+
+1. Add ERA5 and its relatives, which many people use, and use them to tell frontal from convective rain.
+2. Add Ireland to the squares, first with ERA5 and then with Met Éireann's gauge product.
+3. Add radar, and gauges that no product used. That makes it possible to say which product is better, and where.
+4. Add the Met Office's UKV model, for 2022 to 2025.
+5. Run the rain through river models, starting with the GR models and HBV.
+
 ## Suggest your own question
 
 [Suggest a question]({{< var suggest >}}){.btn .btn-primary}

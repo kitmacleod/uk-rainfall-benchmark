@@ -63,4 +63,5 @@ Gauge data will be checked with [RainfallQC](https://github.com/NERC-CEH/Rainfal
 - Contains modified Copernicus Climate Change Service information, 2027. Neither the European Commission nor ECMWF is responsible for any use of it. [ERA5](https://doi.org/10.24381/cds.adbb2d47) and [ERA5-Land](https://doi.org/10.24381/cds.e2161bac).
 
 - Contains data from CAMELS-GB v2, [doi.org/10.5285/9a46d428-958f-4ac1-86eb-94eee70c0955](https://doi.org/10.5285/9a46d428-958f-4ac1-86eb-94eee70c0955), under the Open Government Licence v3.
+- The lettering is [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/) by the Braille Institute, under the SIL Open Font Licence. The page design follows [Water futures](https://kitmacleod.github.io/uk-ireland-water-futures/).
 - The coastline is from [Natural Earth](https://www.naturalearthdata.com), in the public domain.

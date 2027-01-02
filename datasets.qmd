@@ -14,18 +14,18 @@ No rainfall dataset is free of error. The column "Uses gauges" matters most, bec
 | [HadUK-Grid](https://doi.org/10.1002/gdj3.78) | Gauges | 1 km, daily | 1891 to 2025 | Yes |
 | [CEH-GEAR1hr](https://doi.org/10.1016/j.jhydrol.2018.07.034) | Gauges. Splits CEH-GEAR's daily totals into hours | 1 km, hourly | 1990 to 2016 | Yes |
 | [GRaD-GB](https://doi.org/10.1016/j.jhydrol.2026.134954) | Radar and gauges | 1 km, hourly | 2006 to 2023 | Yes, about 1,500 |
+| [Met Office radar](https://dap.ceda.ac.uk/badc/ukmo-nimrod/data/composite/uk-1km/) | Radar, with one gauge factor for each radar | 1 km, 5 minutes | 2004 to now, steady from 2006 | Lightly, for that factor |
+| [ERA5](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) | Weather model with observations | About 31 km, hourly | 1940 to now | No British or Irish gauges directly |
 
-All four are read as catchment averages from [CAMELS-GB v2](https://doi.org/10.5194/essd-18-4345-2026).
+The first four are read as catchment averages from [CAMELS-GB v2](https://doi.org/10.5194/essd-18-4345-2026), and CEH-GEAR and HadUK-Grid also as grids. Radar (Open Government Licence) and ERA5 (Copernicus licence, free) cover both islands.
 
 ## Next
 
 | Product | Made from | Grid and step | Period | Access and licence |
 | --- | --- | --- | --- | --- |
-| [ERA5](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) | Weather model with observations | About 31 km, hourly | 1940 to now | Copernicus. Free, after accepting its licence |
 | [ERA5-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land) | ERA5, on a finer grid | About 9 km, hourly | 1950 to now | Copernicus, as above |
 | [CERRA-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-cerra-land) | Weather model and gauges | 5.5 km, daily rain | 1984 to 2025 | Copernicus, as above |
 | [UKV, in the NAME archive](https://catalogue.ceda.ac.uk/uuid/a1e5dd132fad4e129669e71adeed1ab1/) | Met Office weather model for the UK | 1.5 km, hourly | July 2017 to now | CEDA. Open Government Licence |
-| [Met Office radar](https://dap.ceda.ac.uk/badc/ukmo-nimrod/data/composite/uk-1km/) | Radar | 1 km, 5 minutes | 2004 to now, steady from 2006 | CEDA. Open Government Licence |
 | [EURADCLIM](https://www.knmi.nl/research/observations-data-technology/projects/euradclim-the-european-climatological-high-resolution-gauge-adjusted-radar-rainfall-dataset) | Radar and gauges | 2 km, hourly | 2013 to 2025 | Copernicus. CC BY 4.0 |
 | CEH-GEAR, 15 minutes | Gauges, with [RainfallGridder](https://github.com/NERC-CEH/RainfallGridder) | 1 km, 15 minutes | To confirm | In development at UKCEH |
 

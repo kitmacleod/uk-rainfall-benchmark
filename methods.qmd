@@ -68,6 +68,16 @@ The page on [years and scale](grid.qmd) uses squares instead of catchments ([rec
 
 CEH-GEAR is stored in blocks of 365 days, and the block for 2016 includes two locked months. They are dropped as the block is read.
 
+## Radar and ERA5
+
+Radar and ERA5 cover both islands, and are compared for October 2006 to September 2016.
+
+- **Radar:** the Met Office composite gives a rate every 5 minutes on a 1 km grid. The rates are averaged into 5 km squares and then into hours. An hour needs at least 10 of its 12 rates.
+- **ERA5:** each 5 km square takes the value of the ERA5 cell at its centre. ERA5 cells are about 28 by 17 km here, so neighbouring squares often share one value. That makes ERA5 smoother than the others, and its heaviest rain lighter.
+- **Days:** hours are added up from 09:00 to 09:00 UTC. A day with any missing hour is left out for both products.
+- **Independence:** radar amounts are [adjusted to hourly gauges](https://dap.ceda.ac.uk/badc/ukmo-nimrod/doc/nimrod_radar_processing.pdf), with one factor for each radar, at most once a week. Some of those gauges are also in the gauge products. ERA5 does not use these gauges directly.
+- **Ireland** is compared with radar and ERA5 only, until Met Éireann's gauge product can be added. Radar sees less well far from a radar site and behind hills.
+
 ## Uncertainty
 
 Tables give the median catchment and the middle 80% of catchments. The 95% range for a median comes from resampling the nine regions 1,000 times, because neighbouring catchments share weather. Nine is few, so treat these ranges as rough. Groups with fewer than 10 catchments are left out.

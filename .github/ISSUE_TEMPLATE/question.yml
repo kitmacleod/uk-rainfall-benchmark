@@ -1,0 +1,29 @@
+name: Suggest a question
+description: Ask which rainfall data suits your purpose, or suggest something to test
+title: "Question: "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Please leave out private details, such as an address.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to know?
+      placeholder: Which hourly rainfall data is best for summer storms in small upland rivers?
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Where?
+      placeholder: A river, town, region or country
+  - type: input
+    id: years
+    attributes:
+      label: Which years?
+      placeholder: For example, 1990 to 2010, or now
+  - type: input
+    id: use
+    attributes:
+      label: What will you use the answer for?

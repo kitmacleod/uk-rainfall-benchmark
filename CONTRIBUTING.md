@@ -1,6 +1,6 @@
 # How to contribute
 
-To say that a result does not match what you see, or to suggest a dataset, [open an issue](https://github.com/kitmacleod/uk-rainfall-benchmark/issues).
+To say that a result does not match what you see, or to suggest a dataset, [open an issue](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/issues).
 
 ## Making a change
 

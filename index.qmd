@@ -1,10 +1,10 @@
 ---
 title: "Which rainfall data, for which question?"
-subtitle: "An open comparison of rainfall datasets for Great Britain"
+subtitle: "An open comparison of rainfall datasets for the UK and Ireland"
 toc: false
 ---
 
-Rainfall datasets for Great Britain do not agree, and the best one depends on the question. This project compares them by season, scale, place and type of rain. It will say which to use, which are as good as each other, and which to avoid.
+Rainfall datasets for the UK and Ireland do not agree, and the best one depends on the question. This project compares them by season, scale, place and type of rain. It will say which to use, which are as good as each other, and which to avoid.
 
 ::: {.callout-note title="First results, 1 January 2027"}
 Four products have been compared with each other, for 671 catchments over ten years.
@@ -18,6 +18,7 @@ This shows where products disagree, not which one is right. [See the results and
 
 ## Where things are
 
+- [Questions](questions.qmd): what this sets out to answer, and how to suggest your own
 - [Results](results.qmd): the findings, and a map you can explore
 - [Datasets](datasets.qmd): what is compared now, and what comes next
 - [Methods](methods.qmd): how it is done, and what it cannot show
@@ -31,4 +32,4 @@ This shows where products disagree, not which one is right. [See the results and
 3. Add the Met Office's UKV model, for 2022 to 2025.
 4. Run the rain through river models, starting with the GR models and HBV.
 
-To suggest a dataset, or say that a result does not match what you see, [open an issue](https://github.com/kitmacleod/uk-rainfall-benchmark/issues).
+To suggest a dataset, or say that a result does not match what you see, [open an issue](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/issues).

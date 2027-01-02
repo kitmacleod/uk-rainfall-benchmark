@@ -1,6 +1,6 @@
 # 0006. Use GR models and HBV first, then TOPMODEL
 
-**Status:** Proposed, 1 January 2027. Revised after Kit Macleod's review
+**Status:** Accepted by Kit Macleod, 2 January 2027, for a later stage. Rain against rain comes first
 
 ## Context
 The GR models are open source and widely used, so results with them mean more to other hydrologists than results with TOPMODEL. [airGR](https://hydrogr.github.io/airGR/) has daily models (GR4J, GR5J and GR6J), hourly ones (GR4H and GR5H) and a snow module. HBV and TOPMODEL already run in the UK hydrology model, at a daily step only.

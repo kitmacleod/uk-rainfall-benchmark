@@ -3,14 +3,13 @@
   const root = document.getElementById("explorer");
   if (!root) return;
   const base = root.dataset.base;
-  const [scores, summary, places, land] = await Promise.all([
-    d3.csv(`${base}results/agreement-by-catchment.csv`, d3.autoType),
+  const [summary, places, land] = await Promise.all([
     d3.csv(`${base}results/agreement-summary.csv`, d3.autoType),
     d3.csv(`${base}results/catchments.csv`, d3.autoType),
     d3.json(`${base}assets/great-britain.json`),
   ]);
   const place = new Map(places.map((d) => [d.gauge, d]));
-  const NAMES = {ceh_gear: "CEH-GEAR", haduk_grid: "HadUK-Grid", grad_gb: "GRaD-GB", ceh_gear1hr: "CEH-GEAR1hr"};
+  const NAMES = {ceh_gear: "CEH-GEAR", haduk_grid: "HadUK-Grid", era5: "ERA5", era5_land: "ERA5-Land", grad_gb: "GRaD-GB", ceh_gear1hr: "CEH-GEAR1hr"};
   const MEASURES = {
     total_diff_pct: ["Difference in total rain", "%", "day hour"],
     mismatch_pct: ["Rain that does not match", "%", "day hour"],
@@ -19,11 +18,11 @@
     wet_intensity_diff_pct: ["Difference in rain per wet hour", "%", "hour"],
     heaviest_diff_pct: ["Difference in the heaviest hours", "%", "hour"],
   };
-  const PAIRS = [...d3.group(scores, (d) => `${d.step}|${d.a}|${d.b}`).keys()];
+  const PAIRS = [...d3.group(summary, (d) => `${d.step}|${d.a}|${d.b}`).keys()];
   const WHEN = ["All year|All days", "Winter|All days", "Spring|All days", "Summer|All days", "Autumn|All days",
-    "All year|Widespread", "All year|Mixed", "All year|Patchy"];
+    "All year|Mostly frontal", "All year|Mixed origin", "All year|Mostly convective", "All year|Widespread", "All year|Mixed", "All year|Patchy"];
   const pairName = (k) => { const [s, a, b] = k.split("|"); return `${NAMES[a]} against ${NAMES[b]}, ${s === "day" ? "daily" : "hourly"}`; };
-  const whenName = (k) => { const [s, d] = k.split("|"); return d === "All days" ? s : `${d} rain`; };
+  const whenName = (k) => { const [s, d] = k.split("|"); return d === "All days" ? s : d === "Mixed origin" ? "Frontal and convective rain" : `${d} rain`; };
   const ORDER = {
     region: ["East Scotland", "West Scotland", "North-east England", "North-west England", "Midlands and Severn",
       "Wales", "East England", "South-east England", "South-west England"],
@@ -49,12 +48,19 @@
   const grid = d3.select(root).append("div").attr("class", "ex-grid");
   const map = grid.append("figure").attr("class", "ex-map"), side = grid.append("div");
   const table = d3.select(root).append("details");
+  const files = new Map();
+  const load = (key) => {  // scores for one pair of products, fetched once
+    if (!files.has(key)) files.set(key, d3.csv(`${base}results/by-catchment/${key.replaceAll("|", "-")}.csv`, d3.autoType));
+    return files.get(key);
+  };
   const dark = () => document.body.classList.contains("quarto-dark");
 
   const heading = (text) => d3.create("p").attr("class", "ex-heading").text(text).node();
 
-  function draw() {
-    const step = pair.value.split("|")[0];
+  async function draw() {
+    const key = pair.value, step = key.split("|")[0];
+    const scores = await load(key);
+    if (key !== pair.value) return;  // the choice changed while this was loading
     measure.fill(Object.keys(MEASURES).filter((m) => MEASURES[m][2].includes(step)), measure.value);
     const [, a, b] = pair.value.split("|"), m = measure.value, [season, days] = when.value.split("|");
     const mine = (d) => d.step === step && d.a === a && d.b === b && d.season === season && d.days === days;

@@ -3,26 +3,29 @@ project:
   output-dir: _site
   render:
     - index.qmd
+    - questions.qmd
     - results.qmd
     - methods.qmd
     - datasets.qmd
     - changelog.qmd
     - docs/adr/*.md
   resources:
-    - results/*.csv
+    - results/**/*.csv
     - assets/*.json
     - assets/*.js
     - assets/vendor/*
 
 website:
   title: "Which rainfall data, for which question?"
-  description: "An open comparison of rainfall datasets for Great Britain"
-  site-url: https://kitmacleod.github.io/uk-rainfall-benchmark/
-  repo-url: https://github.com/kitmacleod/uk-rainfall-benchmark
+  description: "An open comparison of rainfall datasets for the UK and Ireland"
+  site-url: https://kitmacleod.github.io/uk-ireland-rainfall-benchmark/
+  repo-url: https://github.com/kitmacleod/uk-ireland-rainfall-benchmark
   page-navigation: false
   search: true
   navbar:
     left:
+      - text: Questions
+        href: questions.qmd
       - text: Results
         href: results.qmd
       - text: Datasets
@@ -35,7 +38,7 @@ website:
         href: changelog.qmd
   page-footer:
     left: "Code under the MIT licence. Data keep their own licences."
-    right: "[Code on GitHub](https://github.com/kitmacleod/uk-rainfall-benchmark)"
+    right: "[Code on GitHub](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark)"
 
 format:
   html:

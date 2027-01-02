@@ -1,6 +1,6 @@
 # 0010. Rate every dataset by scale, season, rain type and place
 
-**Status:** Proposed, 1 January 2027, from Kit Macleod's review
+**Status:** Accepted by Kit Macleod, 2 January 2027
 
 ## Context
 One average can hide a product that is good in winter and poor in summer. Frontal rain is widespread and fairly even. Convective rain is local and short, so gauges can miss it and coarse models blur it. Radar sees it but can misjudge its amount.
@@ -16,7 +16,9 @@ Report every rain-against-rain measure by:
 | Rain type | Mostly frontal, mixed, mostly convective |
 | Place | Nine regions, and a map |
 
-Rain type will come from the share of ERA5 rain that its convection scheme produces, checked against [Lamb weather types](https://crudata.uea.ac.uk/cru/data/lwt/). Until ERA5 is in place, days are sorted only into *widespread* and *patchy*, from how many catchments in a region are wet.
+Rain type comes from the share of ERA5 rain that its convection scheme produces, averaged over a region for a day. Under one third is *mostly frontal*, and two thirds or more is *mostly convective*. The limits were set before any results were seen. The sorting is checked against [Lamb weather types](https://crudata.uea.ac.uk/cru/data/lwt/).
+
+Days are also sorted into *widespread*, *mixed* and *patchy*, from how many catchments in a region are wet.
 
 ## Alternative not used
 Using season alone for rain type is simple, but British summers have many fronts and showers also fall in winter.

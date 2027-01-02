@@ -33,6 +33,17 @@ UKV has two other archives. The Met Office's [copy on AWS](https://registry.open
 
 UKV and ERA5 rain are short forecasts from weather models. They do not use British rain gauges directly, which makes them useful independent evidence. UKV does draw on radar, so it is not independent of radar products.
 
+### For Ireland
+
+ERA5, UKV and the Met Office radar cover the whole island. Gauge products stop at the border, so these are needed too ([record 0012](docs/adr/0012-ireland.md)):
+
+| Product | Made from | Grid and step | Period | Access |
+| --- | --- | --- | --- | --- |
+| [Met Éireann daily rain](https://cli.fusio.net/cli/grids_daily) | Gauges | 1 km, daily | 1941 to 2023 | Open to download. Licence to confirm |
+| HadUK-Grid and CEH-GEAR, for Northern Ireland | Gauges | 1 km, daily | As above | Open |
+| [All-island daily rain](https://meetingorganizer.copernicus.org/EGU26/EGU26-13895.html), Maynooth University | Gauges from both countries | 1 km, daily | 1980 to 2020 | No download found. To be requested |
+| [MÉRA](https://data.gov.ie/dataset/m-ra-met-ireann-reanalysis-climate-reanalysis) | Weather model with observations | 2.5 km | 1981 to 2015 | CC BY 4.0, on request |
+
 Satellite products (IMERG, PARDIG and MSWEP) come later.
 
 ## To test against
@@ -47,6 +58,9 @@ Satellite products (IMERG, PARDIG and MSWEP) come later.
 Gauge data will be checked with [RainfallQC](https://github.com/NERC-CEH/RainfallQC) from UKCEH. Gauges also catch too little rain in wind, so none of these is the truth.
 
 ## Credits
+
+- **Tom Keel, UK Centre for Ecology & Hydrology**, wrote [RainfallQC](https://github.com/Thomasjkeel/RainfallQC) ([doi.org/10.5281/zenodo.22083293](https://doi.org/10.5281/zenodo.22083293)), which will check the gauges used here. Also by Tom Keel: [RainfallGridder](https://github.com/Thomasjkeel/RainfallGridder) and the [rain radar notebooks](https://github.com/Thomasjkeel/access-FDRI-catchment-rain-radar) that the first radar test will follow.
+- Contains modified Copernicus Climate Change Service information, 2027. Neither the European Commission nor ECMWF is responsible for any use of it. [ERA5](https://doi.org/10.24381/cds.adbb2d47) and [ERA5-Land](https://doi.org/10.24381/cds.e2161bac).
 
 - Contains data from CAMELS-GB v2, [doi.org/10.5285/9a46d428-958f-4ac1-86eb-94eee70c0955](https://doi.org/10.5285/9a46d428-958f-4ac1-86eb-94eee70c0955), under the Open Government Licence v3.
 - The coastline is from [Natural Earth](https://www.naturalearthdata.com), in the public domain.

@@ -29,7 +29,7 @@ HEADER = 4 + 512 + 4  # bytes, with the lengths that Fortran writes before and a
 
 
 def decode(raw):
-    """Time, rain rate in mm per hour, and the centre of the north-west cell, from a Nimrod file."""
+    """Time, rain rate in 1/32 mm per hour, and the centre of the north-west cell, from a Nimrod file."""
     small = np.frombuffer(raw, ">i2", 31, 4)
     real = np.frombuffer(raw, ">f4", 28, 4 + 62)
     when = datetime(*(int(v) for v in small[:5]))
@@ -40,27 +40,27 @@ def decode(raw):
     if row_step != 1000 or col_step != 1000:
         raise ValueError("Not a 1 km grid")
     value = np.frombuffer(raw, ">i2", rows * cols, HEADER + 4).reshape(rows, cols)
-    rate = np.where(value < 0, np.nan, value / np.float32(32))
-    return when, rate.astype("float32"), east, north
+    return when, value, east, north
 
 
-def to_squares(rate, east, north):
-    """Average 1 km cells into the 5 km squares. Squares with too few cells are gaps."""
+def to_squares(value, east, north):
+    """Average 1 km cells, in 1/32 mm per hour, into 5 km squares in mm per hour.
+
+    `east` and `north` are the centre of the first, north-west cell. Negative values are gaps, and so
+    are squares with too few cells.
+    """
     rows, cols = len(Y) * 5, len(X) * 5
-    full = np.full((rows, cols), np.nan, "float32")
-    # Row 0 of `full` is the southernmost kilometre of the grid.
     left = round((east - 500 - (X[0] - SIZE // 2)) / 1000)
-    top = round((north - 500 - (Y[0] - SIZE // 2)) / 1000)
-    source = rate[::-1]  # now from south to north
-    bottom = top - len(source) + 1
+    top = round((north - 500 - (Y[0] - SIZE // 2)) / 1000)  # counted from the south of the grid
+    bottom = top - len(value) + 1
     r0, r1 = max(0, bottom), min(rows, top + 1)
-    c0, c1 = max(0, left), min(cols, left + rate.shape[1])
-    full[r0:r1, c0:c1] = source[r0 - bottom : r1 - bottom, c0 - left : c1 - left]
+    c0, c1 = max(0, left), min(cols, left + value.shape[1])
+    full = np.full((rows, cols), -1, "int16")
+    full[r0:r1, c0:c1] = value[::-1][r0 - bottom : r1 - bottom, c0 - left : c1 - left]
     parts = full.reshape(len(Y), 5, len(X), 5)
-    good = np.isfinite(parts)
-    count = good.sum(axis=(1, 3))
-    total = np.where(good, parts, 0).sum(axis=(1, 3))
-    return np.where(count >= MIN_CELLS, total / np.maximum(count, 1), np.nan)
+    count = (parts >= 0).sum(axis=3, dtype="int8").sum(axis=1)
+    total = np.maximum(parts, 0).sum(axis=3, dtype="int32").sum(axis=1)
+    return np.where(count >= MIN_CELLS, total / np.maximum(count, 1) / 32, np.nan)
 
 
 def day_rates(day):
@@ -79,8 +79,8 @@ def day_rates(day):
             if packed[:2] != b"\x1f\x8b":  # a few files hold something else, and count as gaps
                 print("Not a radar file:", member.name, packed[:8], flush=True)
                 continue
-            when, rate, east, north = decode(gzip.decompress(packed))
-            out[when] = to_squares(rate, east, north)
+            when, value, east, north = decode(gzip.decompress(packed))
+            out[when] = to_squares(value, east, north)
     return out
 
 
@@ -138,7 +138,7 @@ def main(data, first, last):
         days = water_year(start)
         # The last rain day ends at 09:00 on 1 October. For 2016 that day is locked, apart from
         # these hours, so the file is not read and the last rain day is left out (docs/adr/0005).
-        with ProcessPoolExecutor() as pool:
+        with ProcessPoolExecutor(6) as pool:  # some are waiting for files while others work
             paths = list(pool.map(one_day, days, repeat(days_folder)))
         hours = pd.date_range(days[0] + pd.Timedelta(hours=1), days[-1] + pd.Timedelta(days=1), freq="h")
         join(paths, hours).to_netcdf(out, encoding={"rain": {"zlib": True, "complevel": 2}})

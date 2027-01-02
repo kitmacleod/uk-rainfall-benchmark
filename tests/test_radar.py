@@ -16,9 +16,9 @@ def test_a_rate_on_the_hour_belongs_to_the_hour_that_it_ends():
 
 def test_cells_land_in_the_right_square():
     # One wet 5 km square in the south-west corner of the grid, in a radar grid that starts further out.
-    rate = np.zeros((20, 20), "float32")
+    rate = np.zeros((20, 20), "int16")
     east, north = X[0] - 2000 - 5000, Y[0] + 2000 + 10000  # centres of the north-west cell
-    rate[10:15, 5:10] = 3
+    rate[10:15, 5:10] = 3 * 32
     squares = radar.to_squares(rate, east, north)
     assert squares[0, 0] == 3
     assert squares[1, 0] == 0

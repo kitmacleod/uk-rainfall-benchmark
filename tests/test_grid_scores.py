@@ -19,7 +19,7 @@ def test_wettest_run_of_days():
     rain = np.array([[0, 1], [5, 1], [6, np.nan], [0, 1], [9, 1]], dtype=float)
     most, when = gs.wettest(rain, 2)
     assert most[0] == 11 and when[0] == 1
-    assert np.isnan(most[1]) and when[1] == -1
+    assert np.isnan(most[1]) and when[1] == -1  # half of its runs have a gap
 
 
 def test_larger_squares_average_their_parts_and_need_most_of_them():

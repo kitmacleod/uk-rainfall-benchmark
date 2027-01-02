@@ -163,6 +163,41 @@ def haduk_year(start):
     return to_dataset(days, values, np.isfinite(values))
 
 
+def era5_rain(raw):
+    """Hourly ERA5 rain in mm on its own grid, from every file that has arrived. Labelled by the end."""
+    parts = []
+    for path in sorted(Path(raw).glob("era5_*.nc")):
+        with xr.open_dataset(path) as data:
+            parts.append((data["tp"] * 1000).load())
+    return xr.concat(parts, "valid_time").sortby("valid_time")
+
+
+def era5_on_squares(rain):
+    """Give each 5 km square the value of the ERA5 cell that holds its centre."""
+    to_degrees = Transformer.from_crs("EPSG:27700", "EPSG:4326", always_xy=True)
+    lon, lat = (v.ravel() for v in to_degrees.transform(*np.meshgrid(X, Y)))
+    east, north = rain.longitude.values, rain.latitude.values  # north runs downwards
+    col = np.rint((lon - east[0]) / (east[1] - east[0])).astype(int)
+    row = np.rint((lat - north[0]) / (north[1] - north[0])).astype(int)
+    inside = (col >= 0) & (col < len(east)) & (row >= 0) & (row < len(north))
+    flat = rain.values.reshape(len(rain), -1)
+    cell = np.where(inside, row * len(east) + col, 0)
+    return np.where(inside, flat[:, cell], np.nan).astype("float32")
+
+
+def rain_days(rain, hours, days):
+    """Daily totals from hourly rain. A rain day is the hours labelled 10:00 to 09:00 of the next day.
+
+    A day with any missing hour is missing.
+    """
+    out = np.full((len(days), rain.shape[1]), np.nan, "float32")
+    for i, day in enumerate(days):
+        at = hours.get_indexer(pd.date_range(day + pd.Timedelta(hours=10), periods=24, freq="h"))
+        if (at >= 0).all():
+            out[i] = rain[at].sum(axis=0)
+    return out
+
+
 PRODUCTS = {"gear": gear_year, "haduk": haduk_year}
 
 

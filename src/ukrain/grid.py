@@ -12,6 +12,7 @@ Run: uv run python -m ukrain.grid data 1961 2015   (the years in which each wate
 import io
 import json
 import sys
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -38,14 +39,16 @@ HADUK = (
 )
 
 
-def fetch(url, tries=4):
+def fetch(url, tries=6):
+    """Read a file, waiting longer after each failure. A file that is not there fails at once."""
     for attempt in range(tries):
         try:
             with urllib.request.urlopen(url, timeout=120) as response:
                 return response.read()
-        except OSError:
-            if attempt == tries - 1:
+        except OSError as error:
+            if attempt == tries - 1 or getattr(error, "code", None) == 404:
                 raise
+            time.sleep(5 * 2**attempt)
 
 
 def water_year(start):

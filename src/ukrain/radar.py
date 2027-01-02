@@ -71,7 +71,7 @@ def day_rates(day):
     except OSError as error:
         if getattr(error, "code", None) == 404:
             return {}
-        raise
+        raise RuntimeError(f"Could not read {name}: {error}") from None  # can pass between processes
     out = {}
     with tarfile.open(fileobj=io.BytesIO(raw)) as tar:
         for member in tar:

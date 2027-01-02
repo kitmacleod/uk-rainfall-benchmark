@@ -1,17 +1,27 @@
 What changed in each version, newest first. [How versions are numbered](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/blob/main/CONTRIBUTING.md#versions).
 
-## Not yet released
+## 0.2.0 (in progress)
+
+Ireland, longer records and a redesigned website.
 
 ### Added
 
-- Ireland and a 10 km grid are now in scope ([record 0012](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/blob/main/docs/adr/0012-ireland.md)).
+- The results are now on the front page: choose a question, and see the map, charts and a short answer together. Each view has its own address, so it can be shared.
 - Comparison of HadUK-Grid and CEH-GEAR on squares of 5, 10, 25 and 50 km, by decade from 1961 to 2016, with Northern Ireland and with the wettest day and five days of each year.
+- Ireland and a 10 km grid are now in scope ([record 0012](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/blob/main/docs/adr/0012-ireland.md)).
 - Page of questions, with a way to suggest your own.
 - Credits for the rainfall tools by Tom Keel at UKCEH.
+- Visits are counted with GoatCounter, without cookies.
 
 ### Changed
 
+- Navigation is on the left of every page, and the design matches Water futures.
 - The project is now called uk-ireland-rainfall-benchmark, and the website has moved to match.
+
+### Still to come in this version
+
+- Ireland on the 10 km squares, starting with ERA5.
+- ERA5 and ERA5-Land compared with the other products.
 
 ## 0.1.0 (1 January 2027)
 

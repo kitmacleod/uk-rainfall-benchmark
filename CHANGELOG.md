@@ -17,6 +17,7 @@ Ireland, longer records and a redesigned website.
 
 - Navigation is on the left of every page, and the design matches Water futures.
 - The project is now called uk-ireland-rainfall-benchmark, and the website has moved to match.
+- Scores for each catchment are now one file for each pair of products, in `results/by-catchment/`.
 
 ### Still to come in this version
 

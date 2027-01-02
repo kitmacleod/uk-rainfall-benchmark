@@ -22,12 +22,15 @@ You need [uv](https://docs.astral.sh/uv/) and about 3 GB of disk. The first down
 ```
 uv sync
 uv run python -m ukrain.camels data        # download and cut, about 15 minutes
+uv run python -m ukrain.era5 data          # ERA5, which can wait hours in a queue
 uv run python -m ukrain.agreement data results
 uv run python -m ukrain.grid data 1961 2015   # squares: reads about 15 GB and keeps 1.5 GB, about 20 minutes
 uv run python -m ukrain.grid_scores data results
 uv run python -m ukrain.tables             # rebuild the tables on the results page
 uv run pytest
 ```
+
+ERA5 needs a free [Copernicus account](https://cds.climate.copernicus.eu). Accept the licence on each dataset's page, and put your key in the environment variable `CDSAPI_KEY`.
 
 To preview the website, install [Quarto](https://quarto.org) 1.11.10 and run `quarto preview`. A push to `main` publishes the site.
 

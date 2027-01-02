@@ -3,7 +3,7 @@
   const root = document.getElementById("explorer");
   root.classList.add("js");
 
-  const NAMES = {ceh_gear: "CEH-GEAR", haduk_grid: "HadUK-Grid", grad_gb: "GRaD-GB", ceh_gear1hr: "CEH-GEAR1hr"};
+  const NAMES = {ceh_gear: "CEH-GEAR", haduk_grid: "HadUK-Grid", grad_gb: "GRaD-GB", ceh_gear1hr: "CEH-GEAR1hr", era5: "ERA5", era5_land: "ERA5-Land"};
   const MEASURES = {
     total_diff_pct: "Difference in total rain",
     mismatch_pct: "Rain that does not match",
@@ -22,9 +22,12 @@
       catchments("Radar and gauges: GRaD-GB against CEH-GEAR", "day", "grad_gb", "ceh_gear", "total_diff_pct", ["when", "region"]),
       catchments("Radar and gauges: GRaD-GB against HadUK-Grid", "day", "grad_gb", "haduk_grid", "total_diff_pct", ["when", "region"]),
       catchments("Gauges only: HadUK-Grid against CEH-GEAR", "day", "haduk_grid", "ceh_gear", "total_diff_pct", ["when", "region"]),
+      catchments("Weather model: ERA5 against CEH-GEAR", "day", "era5", "ceh_gear", "total_diff_pct", ["when", "region"]),
+      catchments("Weather model: ERA5-Land against CEH-GEAR", "day", "era5_land", "ceh_gear", "total_diff_pct", ["when", "region"]),
     ],
     intense: [
       catchments("Heaviest hours: GRaD-GB against CEH-GEAR1hr", "hour", "grad_gb", "ceh_gear1hr", "heaviest_diff_pct", ["when", "region"]),
+      catchments("Heaviest hours: ERA5 against CEH-GEAR1hr", "hour", "era5", "ceh_gear1hr", "heaviest_diff_pct", ["when", "region"]),
       catchments("Rain per wet hour: GRaD-GB against CEH-GEAR1hr", "hour", "grad_gb", "ceh_gear1hr", "wet_intensity_diff_pct", ["when", "region"]),
       catchments("Number of wet hours: GRaD-GB against CEH-GEAR1hr", "hour", "grad_gb", "ceh_gear1hr", "wet_hours_pct_diff_pct", ["when", "region"]),
       squares("Wettest day of the year: HadUK-Grid against CEH-GEAR", "wettest_day_diff_pct", ["decade", "place"]),
@@ -32,6 +35,7 @@
     ],
     area: [
       catchments("Every hour: GRaD-GB against CEH-GEAR1hr", "hour", "grad_gb", "ceh_gear1hr", "correlation", ["area", "height"]),
+      catchments("Every hour: ERA5 against CEH-GEAR1hr", "hour", "era5", "ceh_gear1hr", "correlation", ["area", "height"]),
       catchments("Every day: GRaD-GB against CEH-GEAR", "day", "grad_gb", "ceh_gear", "mismatch_pct", ["area", "height"]),
       squares("Every day: HadUK-Grid against CEH-GEAR, in squares", "mismatch_pct", ["size", "place"]),
     ],
@@ -43,7 +47,8 @@
   };
   const WHEN = {
     "All year|All days": "All year", "Winter|All days": "Winter", "Spring|All days": "Spring", "Summer|All days": "Summer",
-    "Autumn|All days": "Autumn", "All year|Widespread": "Widespread rain", "All year|Mixed": "Mixed rain", "All year|Patchy": "Patchy rain",
+    "Autumn|All days": "Autumn", "All year|Mostly frontal": "Mostly frontal rain",
+    "All year|Mixed origin": "Frontal and convective rain", "All year|Mostly convective": "Mostly convective rain", "All year|Widespread": "Widespread rain", "All year|Mixed": "Mixed rain", "All year|Patchy": "Patchy rain",
   };
   const PERIODS = {
     "All years": "1961 to 2016", "1960s": "1961 to 1971", "1970s": "1971 to 1981", "1980s": "1981 to 1991",
@@ -144,7 +149,7 @@
   }
 
   async function catchmentData(c) {
-    const [scores, summary, places] = await Promise.all(["agreement-by-catchment", "agreement-summary", "catchments"].map((f) => load(`results/${f}.csv`)));
+    const [scores, summary, places] = await Promise.all([`by-catchment/${c.step}-${c.a}-${c.b}`, "agreement-summary", "catchments"].map((f) => load(`results/${f}.csv`)));
     const place = new Map(places.map((d) => [d.gauge, d])), [season, days] = state.when.split("|");
     const same = (d) => d.step === c.step && d.a === c.a && d.b === c.b;
     const now = (d) => d.season === season && d.days === days;
@@ -158,7 +163,7 @@
         .sort((p, q) => order.indexOf(p.label) - order.indexOf(q.label))];
     }
     const all = mine.find((d) => d.group === "Everywhere" && now(d));
-    const rows = scores.filter((d) => same(d) && now(d) && d[c.measure] != null).map((d) => ({...place.get(d.gauge), v: d[c.measure]}));
+    const rows = scores.filter((d) => now(d) && d[c.measure] != null).map((d) => ({...place.get(d.gauge), v: d[c.measure]}));
     return {groups, all: all && {...all, n: all.catchments}, rows, every: rows.map((d) => d.v), thing: "catchments", time: `${WHEN[state.when]}, October 2006 to September 2016`};
   }
   async function squareData(c) {

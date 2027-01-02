@@ -7,6 +7,7 @@ description = "Which rainfall data, for which question? Comparing rainfall datas
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "netcdf4>=1.7.6",
     "h5netcdf>=1.9.0",
     "h5py>=3.16.0",
     "numcodecs>=0.18.0",
@@ -14,6 +15,8 @@ dependencies = [
     "pandas>=2.2",
     "pyarrow>=17",
     "pyproj>=3.8.0",
+    "pyshp>=3.2.1",
+    "shapely>=2.2.0",
     "xarray>=2026.12.0",
 ]
 

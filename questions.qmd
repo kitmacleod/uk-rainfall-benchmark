@@ -1,0 +1,29 @@
+---
+title: Questions
+description: What this project sets out to answer, and how far it has got
+---
+
+## About rain
+
+| Question | So far |
+| --- | --- |
+| **1. How much rain falls here?** Totals for months, seasons and years | [First results](results.qmd) for Great Britain |
+| **2. How well does each dataset capture intense rain?** The heaviest hours and days, and wet periods of several days | Started: the heaviest hours are in the [results](results.qmd). Events and wet periods come with radar |
+| **3. How small an area can I trust it for?** | Started: results by catchment size. Grids come next |
+| **4. Which dataset performs best in which years?** One may do best in the 1980s and another in the 1990s | Not yet started |
+
+Each question is asked by season, region, scale and type of rain. Saying which dataset is *best* needs rain gauges that the datasets did not use. Until those are added, results show only where datasets disagree.
+
+## About its uses
+
+These follow at a later stage:
+
+- Daily river flow, droughts and low flows
+- Flood peaks
+- Live systems, where delays and gaps matter
+
+## Suggest your own question
+
+[Suggest a question]({{< var suggest >}}){.btn .btn-primary}
+
+Say what you want to know, where, for which years, and what the answer is for. You need a free GitHub account, and your question will be public. If the scores can already answer it, you get a reply. If not, it helps decide what to test next.

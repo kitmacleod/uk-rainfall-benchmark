@@ -1,8 +1,16 @@
-What changed in each version, newest first. [How versions are numbered](https://github.com/kitmacleod/uk-rainfall-benchmark/blob/main/CONTRIBUTING.md#versions).
+What changed in each version, newest first. [How versions are numbered](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/blob/main/CONTRIBUTING.md#versions).
 
 ## Not yet released
 
-Nothing yet.
+### Added
+
+- Ireland and a 10 km grid are now in scope ([record 0012](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/blob/main/docs/adr/0012-ireland.md)).
+- Page of questions, with a way to suggest your own.
+- Credits for the rainfall tools by Tom Keel at UKCEH.
+
+### Changed
+
+- The project is now called uk-ireland-rainfall-benchmark, and the website has moved to match.
 
 ## 0.1.0 (1 January 2027)
 

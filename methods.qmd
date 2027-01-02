@@ -62,4 +62,4 @@ Tables give the median catchment and the middle 80% of catchments. The 95% range
 
 ## Repeat it
 
-The commands are in the [README](https://github.com/kitmacleod/uk-rainfall-benchmark#run-it). Each downloaded file is checked against its published checksum.
+The commands are in the [README](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark#run-it). Each downloaded file is checked against its published checksum.

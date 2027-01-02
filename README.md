@@ -1,11 +1,12 @@
-# UK rainfall benchmark
+# UK and Ireland rainfall benchmark
 
-Which rainfall data should you use for which question? This project compares gauge, radar, weather-model and satellite rainfall for Great Britain, and will recommend products for each use, season, scale and type of rain.
+Which rainfall data should you use for which question? This project compares gauge, radar, weather-model and satellite rainfall for the UK and Ireland, and will recommend products for each use, season, scale and type of rain.
 
-**Website:** <https://kitmacleod.github.io/uk-rainfall-benchmark/>
+**Website:** <https://kitmacleod.github.io/uk-ireland-rainfall-benchmark/>
 
 **Status:** version 0.1.0 compares four products with each other, for 671 catchments from October 2006 to September 2016. It shows where they disagree. It does not yet say which is right, because that needs gauges that the products did not use.
 
+- [Questions](questions.qmd), and how to [suggest your own](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/issues/new?template=question.yml)
 - [Results](results.qmd), also as [CSV files](results/)
 - [Datasets](datasets.qmd): what is tested now and what comes next
 - [Methods](methods.qmd)
@@ -26,6 +27,10 @@ uv run pytest
 ```
 
 To preview the website, install [Quarto](https://quarto.org) 1.11.10 and run `quarto preview`. A push to `main` publishes the site.
+
+## Thanks
+
+This project builds on the work of Tom Keel at the UK Centre for Ecology & Hydrology: [RainfallQC](https://github.com/Thomasjkeel/RainfallQC), [RainfallGridder](https://github.com/Thomasjkeel/RainfallGridder) and [notebooks for rain radar](https://github.com/Thomasjkeel/access-FDRI-catchment-rain-radar). [How they are used](docs/adr/0011-build-on-ukceh-tools.md).
 
 ## Licence
 

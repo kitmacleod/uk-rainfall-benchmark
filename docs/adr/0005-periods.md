@@ -1,6 +1,6 @@
 # 0005. Use fixed periods, and keep one locked
 
-**Status:** Accepted by Kit Macleod, 1 January 2027. The recent period was added later that day and is proposed
+**Status:** Accepted by Kit Macleod, 1 January 2027. The recent period was accepted on 2 January 2027
 
 ## Context
 CEH-GEAR1hr ends in 2016, the radar archive is steady from 2006, and EURADCLIM starts in 2013. Open archives of the Met Office's UKV model start in 2016 or 2017.

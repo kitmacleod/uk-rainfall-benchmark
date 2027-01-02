@@ -29,3 +29,20 @@ def test_larger_squares_average_their_parts_and_need_most_of_them():
     out = gs.to_blocks(rain.reshape(1, -1), 2)[0]
     assert out[0] == 3
     assert np.isnan(out[1])
+
+
+def test_storms_are_averaged_over_the_years_that_both_products_have():
+    year = np.array([[22.0], [20], [44], [40], [1]])
+    gap = np.full((5, 1), np.nan)
+    got = gs.storm_scores(np.stack([year, gap]))
+    assert np.isclose(got["wettest_day_diff_pct"][0], 10)
+    assert np.isnan(gs.storm_scores(np.stack([year, gap, gap]))["wettest_day_diff_pct"][0])
+
+
+def test_a_radar_fault_takes_its_neighbours_with_it():
+    rain = np.ones((2, len(gs.Y), len(gs.X)), "float32")
+    rain[0, 50, 50] = 93
+    out = gs.without_faults(rain.reshape(2, -1)).reshape(rain.shape)
+    assert np.isnan(out[0, 30:71, 30:71]).all()
+    assert out[0, 29, 50] == 1
+    assert (out[1] == 1).all()

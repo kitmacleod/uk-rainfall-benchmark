@@ -4,6 +4,11 @@ check,setting,value
 "CEH-GEAR1hr day minus CEH-GEAR, mean size, mm",first hour labelled 09:00,0.2
 "CEH-GEAR1hr day minus CEH-GEAR, mean size, mm",first hour labelled 10:00,0.0084
 "CEH-GEAR1hr day minus CEH-GEAR, mean size, mm",first hour labelled 11:00,0.2127
+"ERA5 v CEH-GEAR1hr, correlation",ERA5 moved +0 h,0.6063
+"ERA5 v CEH-GEAR1hr, correlation",ERA5 moved +1 h,0.5485
+"ERA5 v CEH-GEAR1hr, correlation",ERA5 moved +2 h,0.4496
+"ERA5 v CEH-GEAR1hr, correlation",ERA5 moved -1 h,0.5662
+"ERA5 v CEH-GEAR1hr, correlation",ERA5 moved -2 h,0.4596
 "GRaD-GB day v CEH-GEAR, correlation",first hour labelled 07:00,0.9323
 "GRaD-GB day v CEH-GEAR, correlation",first hour labelled 08:00,0.9537
 "GRaD-GB day v CEH-GEAR, correlation",first hour labelled 09:00,0.969

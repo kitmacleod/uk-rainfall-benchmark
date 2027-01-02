@@ -140,7 +140,7 @@ def main(data, first, last):
         days = water_year(start)
         # The last rain day ends at 09:00 on 1 October. For 2016 that day is locked, apart from
         # these hours, so the file is not read and the last rain day is left out (docs/adr/0005).
-        with ProcessPoolExecutor(6) as pool:  # some are waiting for files while others work
+        with ProcessPoolExecutor(4) as pool:
             paths = list(pool.map(one_day, days, repeat(days_folder)))
         hours = pd.date_range(days[0] + pd.Timedelta(hours=1), days[-1] + pd.Timedelta(days=1), freq="h")
         join(paths, hours).to_netcdf(out, encoding={"rain": {"zlib": True, "complevel": 2}})

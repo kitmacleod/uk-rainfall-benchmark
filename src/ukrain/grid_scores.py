@@ -27,6 +27,7 @@ YEARS = {str(y): range(y, y + 1) for y in range(1961, 2016)}
 BLOCKS = {5: 1, 10: 2, 25: 5, 50: 10}  # km across: number of 5 km squares across
 MAIN_SIZE = 10
 MIN_CELLS = 20  # of the 25 cells of 1 km in a square, so that coasts are compared fairly
+MOST_IN_AN_HOUR = 92  # mm. The UK record at one gauge, so a 5 km square with more is a radar fault
 MIN_FULL = 0.75  # share of a larger square that must have data
 NORTHERN_IRELAND, IRELAND = "Northern Ireland", "Ireland"
 ALL_SEASONS = ("All year", "Winter", "Spring", "Summer", "Autumn")
@@ -62,6 +63,17 @@ def places(catchments, outlines=None):
     return region
 
 
+def without_faults(rain, reach=20):
+    """Leave out radar hours with an impossible amount, and everything within `reach` squares (100 km).
+
+    A fault in one radar spreads, so its neighbours that hour cannot be trusted either.
+    """
+    rain = rain.reshape(len(rain), len(Y), len(X)).copy()
+    for hour, row, col in np.argwhere(rain > MOST_IN_AN_HOUR):
+        rain[hour, max(0, row - reach) : row + reach + 1, max(0, col - reach) : col + reach + 1] = np.nan
+    return rain.reshape(len(rain), -1)
+
+
 class Products:
     """Daily rain on the 5 km squares, as (days, squares), one water year at a time."""
 
@@ -84,6 +96,7 @@ class Products:
 
     def radar(self, start):
         rain, _, hours = self._file("radar", start)
+        rain = without_faults(rain)
         if (self.folder / "grid" / f"radar_{start + 1}.nc").exists() and start + 1 < 2016:
             more, _, later = self._file("radar", start + 1)  # the last rain day ends in the next year
             rain, hours = np.concatenate([rain, more[:9]]), hours.append(later[:9])
@@ -157,12 +170,16 @@ def storms(a, b):
 
 
 def storm_scores(years):
-    """Scores from `storms` for several years, as (years, 5, squares)."""
-    day_a, day_b, five_a, five_b, same = np.moveaxis(years, 1, 0)
+    """Scores from `storms` for several years, as (years, 5, squares). At least half must be known."""
+    gap = np.isnan(years).any(axis=1, keepdims=True)
+    enough = (~gap).mean(axis=0) >= 0.5
+    with np.errstate(invalid="ignore", divide="ignore"):
+        mean = np.where(gap, 0, years).sum(axis=0) / (~gap).sum(axis=0)
+    day_a, day_b, five_a, five_b, same = np.where(enough, mean, np.nan)
     return {
-        "wettest_day_diff_pct": 100 * (day_a.mean(axis=0) / day_b.mean(axis=0) - 1),
-        "wettest_five_diff_pct": 100 * (five_a.mean(axis=0) / five_b.mean(axis=0) - 1),
-        "same_wettest_day_pct": 100 * same.mean(axis=0),
+        "wettest_day_diff_pct": 100 * (day_a / day_b - 1),
+        "wettest_five_diff_pct": 100 * (five_a / five_b - 1),
+        "same_wettest_day_pct": 100 * same,
     }
 
 

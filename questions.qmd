@@ -8,9 +8,9 @@ description: What this project sets out to answer, and how far it has got
 | Question | So far |
 | --- | --- |
 | **1. How much rain falls here?** Totals for months, seasons and years | [First results](results.qmd) for Great Britain |
-| **2. How well does each dataset capture intense rain?** The heaviest hours and days, and wet periods of several days | Started: the heaviest hours are in the [results](results.qmd). Events and wet periods come with radar |
-| **3. How small an area can I trust it for?** | Started: results by catchment size. Grids come next |
-| **4. Which dataset performs best in which years?** One may do best in the 1980s and another in the 1990s | Not yet started |
+| **2. How well does each dataset capture intense rain?** The heaviest hours and days, and wet periods of several days | Started: the heaviest hours are in the [results](results.qmd). For [the wettest day and five days of each year](grid.qmd), the two gauge products agree closely. Radar comes next |
+| **3. How small an area can I trust it for?** | Started: results by [catchment size](results.qmd), and for [squares of 5 to 50 km](grid.qmd) |
+| **4. Which dataset performs best in which years?** One may do best in the 1980s and another in the 1990s | Started: [two gauge products, 1961 to 2016](grid.qmd). They differ by about 1% in every decade |
 
 Each question is asked by season, region, scale and type of rain. Saying which dataset is *best* needs rain gauges that the datasets did not use. Until those are added, results show only where datasets disagree.
 

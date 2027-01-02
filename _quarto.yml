@@ -5,12 +5,13 @@ project:
     - index.qmd
     - questions.qmd
     - results.qmd
+    - grid.qmd
     - methods.qmd
     - datasets.qmd
     - changelog.qmd
     - docs/adr/*.md
   resources:
-    - results/*.csv
+    - results/**/*.csv
     - assets/*.json
     - assets/*.js
     - assets/vendor/*
@@ -28,6 +29,8 @@ website:
         href: questions.qmd
       - text: Results
         href: results.qmd
+      - text: Years and scale
+        href: grid.qmd
       - text: Datasets
         href: datasets.qmd
       - text: Methods

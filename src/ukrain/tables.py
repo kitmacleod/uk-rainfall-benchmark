@@ -17,7 +17,7 @@ def split_name(season: str, days: str) -> str:
 
 
 def pct(v: float) -> str:
-    return f"{v:+.1f}%".replace("-", "−")
+    return "0.0%" if abs(v) < 0.05 else f"{v:+.1f}%".replace("-", "−")
 
 
 def spread(r: pd.Series) -> str:
@@ -70,7 +70,30 @@ def build(results: Path) -> dict[str, str]:
         ["Rain that day, mm", "GRaD-GB against CEH-GEAR", "Share of all rain", "Share of the extra rain"],
         [[r.value, pct(r.total_diff_pct), f"{r.share_of_rain_pct:.0f}%",
           f"{r.share_of_extra_pct:.0f}%".replace("-", "−")] for r in size.itertuples()])
-    return out
+    return out | grid_tables(results / "grid" / "haduk_grid-ceh_gear-summary.csv")
+
+
+def grid_tables(path: Path) -> dict[str, str]:
+    """HadUK-Grid against CEH-GEAR on squares, by decade and by size of square."""
+    s = pd.read_csv(path).rename(columns={"median": "median_"})
+    s = s[(s.region == "Everywhere") & (s.season == "All year")]
+
+    def row(name: str, chosen: pd.DataFrame) -> list[str]:
+        r = chosen.set_index("measure")
+        return [name, spread(r.loc["total_diff_pct"]), pct(r.loc["wettest_day_diff_pct"].median_),
+                pct(r.loc["wettest_five_diff_pct"].median_), f"{r.loc['mismatch_pct'].median_:.1f}%",
+                f"{r.loc['correlation'].median_:.3f}"]
+
+    header = ["Difference in total rain", "On the wettest day", "In the wettest five days",
+              "Rain that does not match", "Correlation"]
+    decades = {"1960s": "1961 to 1971", "1970s": "1971 to 1981", "1980s": "1981 to 1991", "1990s": "1991 to 2001",
+               "2000s": "2001 to 2011", "2010s": "2011 to 2016"}
+    return {
+        "grid-decades": markdown(["October to September", *header], [
+            row(name, s[(s.size_km == 10) & (s.period == d)]) for d, name in decades.items()]),
+        "grid-sizes": markdown(["Square", *header], [
+            row(f"{k} km", s[(s.size_km == k) & (s.period == "All years")]) for k in (5, 10, 25, 50)]),
+    }
 
 
 def main(results: Path, check: bool) -> int:

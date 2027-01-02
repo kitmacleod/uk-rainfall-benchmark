@@ -5,6 +5,7 @@ What changed in each version, newest first. [How versions are numbered](https://
 ### Added
 
 - Ireland and a 10 km grid are now in scope ([record 0012](https://github.com/kitmacleod/uk-ireland-rainfall-benchmark/blob/main/docs/adr/0012-ireland.md)).
+- Comparison of HadUK-Grid and CEH-GEAR on squares of 5, 10, 25 and 50 km, by decade from 1961 to 2016, with Northern Ireland and with the wettest day and five days of each year.
 - Page of questions, with a way to suggest your own.
 - Credits for the rainfall tools by Tom Keel at UKCEH.
 

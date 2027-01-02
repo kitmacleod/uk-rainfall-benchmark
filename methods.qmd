@@ -56,6 +56,18 @@ Results are split by season, region, catchment area, average height and type of 
 
 The table shows the share of days of each kind. Patchy days are not the same as convective ones. The edge of a front also gives patchy rain, and a day of many showers can wet a whole region. ERA5 separates convective rain from the rest, and will replace this.
 
+## Squares
+
+The page on [years and scale](grid.qmd) uses squares instead of catchments ([record 0012](docs/adr/0012-ireland.md)).
+
+- **Grid:** the British National Grid, which also reaches across Ireland. HadUK-Grid is read at 5 km, as published. CEH-GEAR's 1 km cells are averaged into the same squares, including its separate grid for Northern Ireland. Larger squares are averages of these.
+- **Coasts:** a 5 km square counts only if CEH-GEAR covers at least 20 of its 25 cells. A larger square needs three quarters of its parts.
+- **Years** run from October to September. The last decade stops at September 2016, because later years are locked.
+- **Wettest day and five days:** the largest in each year for each product, averaged over the years before comparing. The two need not fall on the same dates.
+- **Regions:** each square takes the region of the nearest river gauge. Northern Ireland is its own region. The Isle of Man is left out.
+
+CEH-GEAR is stored in blocks of 365 days, and the block for 2016 includes two locked months. They are dropped as the block is read.
+
 ## Uncertainty
 
 Tables give the median catchment and the middle 80% of catchments. The 95% range for a median comes from resampling the nine regions 1,000 times, because neighbouring catchments share weather. Nine is few, so treat these ranges as rough. Groups with fewer than 10 catchments are left out.
